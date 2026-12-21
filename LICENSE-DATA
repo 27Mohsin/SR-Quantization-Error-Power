@@ -1,0 +1,17 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+This notice covers the authors' original results in expected/ and the original claim table in archive/abstract_claim_ledger.csv.
+It also covers original measurements and summaries by the study authors in
+multiseed_evidence/ and reproducibility_package/ to the extent that the
+authors control the relevant rights. It excludes third-party material,
+including raw service responses, provider records and upstream datasets.
+See THIRD_PARTY.md for the scope of these exclusions.
+
+Attribution
+Additive Quantization Error Power and Compiled-Cycle Screening for Super-Resolution on Mobile NPUs
+Ikram, Mohsin and Timofte, Radu and Ignatov, Dmitry
+https://github.com/27Mohsin/SR-Quantization-Error-Power
+
+When sharing or adapting the licensed material, credit the creators, link
+to the source and license and indicate changes. The full terms apply.
+https://creativecommons.org/licenses/by/4.0/legalcode
