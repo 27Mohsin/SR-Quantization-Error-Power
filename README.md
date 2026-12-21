@@ -1,41 +1,68 @@
 # Additive Quantization Error Power and Compiled-Cycle Screening for Super-Resolution on Mobile NPUs
 
-Graph-specific quantization error power, held-out ordering, deployment costs and target-specific compiled-cycle screening.
+How well does a floating-point ranking predict which super-resolution model will perform best after quantization? This repository evaluates two predictors for mobile deployment. One uses graph-specific error power to estimate image quality. The other uses existing cycle counts to compare latency on five Snapdragon targets.
 
-## Rebuild from the saved measurements
+| Evaluation | Result | Recorded evidence |
+|---|---|---|
+| INT8 quality across 24 held-out cases | Mean absolute error of 0.0084 dB with error power versus 0.0191 dB with transferred decibel loss | [Quality predictions](expected/floor_model_prediction_crossset.csv) |
+| Pairwise INT8 ordering | 28 of 36 correct with the model versus 14 of 36 using FP32 order | [Held-out comparisons](expected/ranking_survival_heldout.csv) |
+| Latency with target-specific calibration | 3.21% mean absolute percentage error across 20 cases | [Calibration results](expected/cycle_latency_within_target_loo.csv) |
+| Direction of latency changes | All 10 observed directions matched the cycle ratios. The audit statistically resolved 8 of the 10 contrasts. | [Cycle ratios and audit](expected/cycle_sign_forecast.csv) |
 
-Tested with Python 3.12 on Linux. From this directory, use a fresh environment.
+The 111.9 service hours refer to the original 200-job profiling audit. The cycle analysis assumes access to existing profiles. Acquiring new profiles may take additional device time.
+
+## Reproduce the analysis
+
+The repository runs independently from saved measurements. It requires no device account, model download or companion checkout. Training, conversion and device profiling are outside the scope of this release.
+
+Tested with Python 3.12 on Linux. For a private checkout, use an account with repository access.
 
 ```sh
-python3 -m venv .venv
+git clone https://github.com/27Mohsin/SR-Quantization-Error-Power.git
+cd SR-Quantization-Error-Power
+python3.12 -m venv .venv
 . .venv/bin/activate
 python3 -m pip install -r requirements.txt
-python3 -I verify_results.py --inputs
 sh run_all.sh
 ```
 
-The runner executes the scripts in list in order. Each run replaces generated results, figures and logs inside this copy. The expected directory contains frozen reference values and is never used as a source for the analysis. To recheck after a run, use `python3 -I verify_results.py`. On failure inspect logs for the named script. No sibling repository, device account, dataset download or model file is needed for analysis.
+The [runner](run_all.sh) verifies input hashes, runs the [analysis scripts](analysis/) in the [listed order](list) and checks the results. Reruns replace generated files in `results/`, `figures/` and `logs/`. If a step fails, inspect its log in `logs/`.
 
-## Evidence map
+**Expected final output**
 
-| Output | Source in results/ or analysis/ |
+```text
+PASS 165 reference files
+Figure files present
+```
+
+For a quick integrity check before installing dependencies, run `python3 -I verify_results.py --inputs` from the repository root. After a rebuild, run `python3 -I verify_results.py` to repeat the comparison without rerunning the analysis.
+
+## Find a paper result
+
+Links below open the archived reference files. Regenerated tables use the same filenames under `results/`.
+
+| Paper item | Source |
 |---|---|
-| Table I | ptq_noise_floor_cross_dataset.csv, eps_variance_three_way.csv |
-| Table II | ranking_inversion.csv |
-| Table III | prediction_ledger.csv, ranking_survival_heldout.csv, cycle_sign_forecast.csv |
-| Figures 1–3 | make_lead_figures.py, run last to select the four-panel budget plot |
-| Supplemental results | ablation_effects.csv, repeated_job_contrasts.csv and other results identified in supplement Sections S-V and S-VII |
+| Table I | [Error power by dataset](expected/ptq_noise_floor_cross_dataset.csv) and [variance components](expected/eps_variance_three_way.csv) |
+| Table II | [Six pairwise contrasts](expected/ranking_inversion.csv) |
+| Table III | [Prediction ledger](expected/prediction_ledger.csv) and the held-out comparisons linked above |
+| Figures 1–3 | [Main figure script](analysis/make_lead_figures.py) |
+| Supplement | [Ablation effects](expected/ablation_effects.csv), [repeated jobs](expected/repeated_job_contrasts.csv) and [all reference results](expected/) |
 
-The 24-cell mean absolute errors are 0.00839 and 0.01912 dB. The held-out sign counts are 28/36 and 14/36. All 10 cycle signs matched but only 8 audit contrasts were resolved. Service hours describe audit cost. Zero incremental profiling in the cost table assumes existing cycles. The ten-image experiment and the normal approximation use different estimators. Historical sweeps stay separate from the locked evaluation. Fig. S-12 uses the archived ledger in archive/ as input. This ledger reflects an earlier abstract and is not a compliance test of current wording. Additional exploratory plots may be generated.
+The ten-image moment estimator recovered the four-model ordering in 91.7% of draws. The [sample-size calculation](expected/screen_sizing_rule.csv) concerns a different estimator, the arithmetic mean of paired differences. It gives about 8,232 images for B1 versus B2. See [sampling results](expected/screen_estimator_by_budget.csv).
 
-## Scope and checks
+Keep the script order intact. The main figure script generates the four-panel version of Figure 3 after an earlier plotting script uses the same filename. Supplementary Figure S-12 reads an [archived ledger](archive/abstract_claim_ledger.csv) from an earlier abstract.
 
-The package contains 258 input CSV and JSON files and 165 reference outputs. SHA256SUMS protects release inputs and scripts. CSV order, JSON structure and strings are checked. Numeric comparison allows relative differences of 1e-8 and absolute differences of 1e-12, with 1e-7 relative tolerance for functional-form fits in floor_model_validation.json due to solver precision. Figure presence is checked separately. Rendering varies with fonts and platform. The checks do not validate every sentence of the manuscript.
+## Measurement protocol and shared data
 
-The 78 rows in SHARED_SHA256.txt identify identical files in the companion QDP package. Both studies reuse the same four model variants and measurements. Their results are correlated. The two archives support independent execution, not independent experimental replication. Personal home paths were replaced by RESEARCH_HOME in both copies. Historical paths and provider identifiers are provenance metadata.
+The primary evaluation uses four residual network variants and training seeds 42, 123 and 2026. The fixed 3× protocol uses 1280 × 720 inputs, 3840 × 2160 targets and RGB quality evaluation with a three-pixel border shave and no external padding. Device labels include representative targets. Historical sweeps use a separate protocol and are analyzed separately.
 
-The protocol uses three seeds, RGB evaluation, no external padding and a three-pixel shave. Adapted benchmarks use fixed mobile dimensions. Preserve provider labels, including proxy targets. This archive supports reanalysis only. It excludes weights, model binaries, training images and calibration images. It does not rerun training, conversion or profiling.
+The [controlled experiments](reproducibility_package/) and [multi-seed evidence](multiseed_evidence/) contain 258 input files. The [shared manifest](SHARED_SHA256.txt) identifies 78 files also used by the [companion study](https://github.com/27Mohsin/QDP-Super-Resolution). Both studies draw on the same experimental series. Their results are correlated. The companion repository may require separate access.
 
-## Citation and rights
+Weights, exported model binaries, source images and calibration images are excluded. Archived paths are provenance metadata. Personal home directories are represented by `RESEARCH_HOME`.
 
-See CITATION.cff for proposed contributor order. Publication identifiers are pending. No reuse license is granted by this draft. Confirm author, institution and third-party permissions before distribution.
+## Verification and citation
+
+[SHA256SUMS](SHA256SUMS) covers the tracked inputs, reference results, scripts and documentation. The [verifier](verify_results.py) compares CSV rows in order and checks JSON structure and values. Numeric tolerances are 1e-8 relative and 1e-12 absolute, with a relative tolerance of 1e-7 for the functional-form fits in floor_model_validation.json. It checks the PNG signatures of [the 19 required figures](figures.txt). Fonts and rendering can vary across platforms.
+
+See [CITATION.cff](CITATION.cff) for software citation details. Publication identifiers and licensing are pending author review. This draft grants no reuse license.
