@@ -1,0 +1,5 @@
+held_out_model,r2_floor_only,r2_with_transferred_content_term,mae_db_floor_only,mae_db_with_content_term
+B1,0.8562,0.9488,0.00560,0.00561
+B2,0.8775,0.9410,0.00809,0.00833
+Baseline,0.9634,0.9686,0.00844,0.00818
+GlobalSkip,0.9436,0.9820,0.00805,0.00635

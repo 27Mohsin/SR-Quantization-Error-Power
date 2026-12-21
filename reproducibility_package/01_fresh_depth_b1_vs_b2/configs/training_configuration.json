@@ -1,0 +1,52 @@
+{
+  "study_name": "TitanV12_Controlled_Depth_B1_vs_B2_Study",
+  "description": "Strictly controlled depth sweep comparing 1-block (B1) vs 2-block (B2) architectures with identical training, quantization, and evaluation protocols.",
+  "seed": 42,
+  "epochs": 100,
+  "batch_size": 64,
+  "learning_rate": 0.0008125272540593433,
+  "optimizer": "Adam(betas=(0.9, 0.999), eps=1e-8)",
+  "scheduler": "CosineAnnealingLR(T_max=100, eta_min=1e-6)",
+  "loss": "CharbonnierLoss(eps=1e-3)",
+  "gradient_clipping": 1.0,
+  "train_crop": "LR 128x128 / HR 384x384",
+  "validation_crop": "LR 256x256 / HR 768x768 center crop",
+  "dataset": "DIV2K x3",
+  "train_split": "800 images (0001-0800)",
+  "validation_split": "100 images (0801-0900)",
+  "transform": "norm_64",
+  "quantization_calibration": {
+    "dataset": "DIV2K train",
+    "samples": 50,
+    "seed": 42,
+    "manifest": "div2k_train_50_seed42_manifest.json",
+    "manifest_sha256": "892587b738e6ba5356d0f3372a5e913ded056c73459d5a357e422b943f20e9c9"
+  },
+  "evaluation_protocol": {
+    "dataset": "DIV2K validation 0801-0900 (100 images)",
+    "lr_input": "1280x720 bicubic RGB NHWC (no padding)",
+    "hr_ground_truth": "3840x2160 bicubic RGB NHWC (no padding)",
+    "border_shave_pixels": 3,
+    "color_space": "RGB",
+    "psnr_metric": "per_image_rgb_mse_shaved_3px_10*log10(1/MSE)_arithmetic_mean",
+    "ssim_metric": "ab/nn/util/ssim_module.py (window=11, sigma=1.5, channel=3, data_range=1.0)"
+  },
+  "models": {
+    "B1": {
+      "model_id": "TitanV12_DepthB1_FreshControl",
+      "blocks": 1,
+      "channels": 64,
+      "parameters": 20992,
+      "source_file": "models/TitanV12_DepthB1_FreshControl.py",
+      "best_epoch": 100
+    },
+    "B2": {
+      "model_id": "TitanV12_DepthB2_FreshControl",
+      "blocks": 2,
+      "channels": 64,
+      "parameters": 38528,
+      "source_file": "models/TitanV12_DepthB2_FreshControl.py",
+      "best_epoch": 99
+    }
+  }
+}

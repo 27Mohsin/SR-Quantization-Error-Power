@@ -1,0 +1,3 @@
+placement,parameters_fixed,eps_multiplier_per_skip,n_cells,note
+"nested s0->s4, s2->s6, s4->s8",143744,2.1160,1,"archived protocol, single seed"
+full body s0->s8,143744,0.8555,9,"locked protocol, 3 sets x 3 seeds"

@@ -1,0 +1,157 @@
+{
+  "protocol": {
+    "n_jobs": 200,
+    "n_cells": 20,
+    "n_jobs_per_cell": 10,
+    "quantity": "profiler-reported inference peak memory, one value per job",
+    "source": "reproducibility_package/0{1,2}_*/profiling_and_aihub/all_jobs.json",
+    "output_pixels": 8294400
+  },
+  "reproducibility": {
+    "peak_memory": {
+      "icc1": 0.4913,
+      "between_job_cv_pct_median": 10.12,
+      "between_job_cv_pct_min": 2.15,
+      "between_job_cv_pct_max": 23.69
+    },
+    "mean_latency": {
+      "icc1": 0.9975,
+      "between_job_cv_pct_median": 1.41
+    },
+    "memory_over_latency_cv": 7.2,
+    "reading": "peak memory sits below every latency location statistic in the ICC ladder"
+  },
+  "estimator_choice": {
+    "minimum": {
+      "split_half_r": 0.9866,
+      "median_half_to_half_rel_diff_pct": 0.713,
+      "max_half_to_half_rel_diff_pct": 4.609
+    },
+    "p25": {
+      "split_half_r": 0.7789,
+      "median_half_to_half_rel_diff_pct": 0.487,
+      "max_half_to_half_rel_diff_pct": 36.443
+    },
+    "median": {
+      "split_half_r": 0.5218,
+      "median_half_to_half_rel_diff_pct": 2.102,
+      "max_half_to_half_rel_diff_pct": 37.778
+    },
+    "mean": {
+      "split_half_r": 0.7992,
+      "median_half_to_half_rel_diff_pct": 4.502,
+      "max_half_to_half_rel_diff_pct": 25.661
+    },
+    "maximum": {
+      "split_half_r": 0.7553,
+      "median_half_to_half_rel_diff_pct": 4.106,
+      "max_half_to_half_rel_diff_pct": 22.887
+    }
+  },
+  "preferred_estimator": "minimum",
+  "bytes_per_output_pixel": {
+    "minimum": {
+      "B1": 28.99,
+      "B2": 29.29,
+      "Baseline": 31.65,
+      "GlobalSkip": 31.6,
+      "spread": 1.0918
+    },
+    "p25": {
+      "B1": 29.26,
+      "B2": 29.7,
+      "Baseline": 32.13,
+      "GlobalSkip": 32.69,
+      "spread": 1.1171
+    },
+    "median": {
+      "B1": 30.26,
+      "B2": 30.92,
+      "Baseline": 33.79,
+      "GlobalSkip": 36.35,
+      "spread": 1.2012
+    },
+    "mean": {
+      "B1": 31.48,
+      "B2": 31.87,
+      "Baseline": 35.26,
+      "GlobalSkip": 36.83,
+      "spread": 1.17
+    },
+    "maximum": {
+      "B1": 37.65,
+      "B2": 38.13,
+      "Baseline": 42.69,
+      "GlobalSkip": 43.78,
+      "spread": 1.1627
+    }
+  },
+  "class_separation": {
+    "minimum": {
+      "n_targets_class_separated": 5,
+      "n_targets": 5,
+      "separation_ratio_range": [
+        1.023,
+        1.173
+      ],
+      "n_distinct_full_orderings": 4
+    },
+    "p25": {
+      "n_targets_class_separated": 5,
+      "n_targets": 5,
+      "separation_ratio_range": [
+        1.018,
+        1.16
+      ],
+      "n_distinct_full_orderings": 3
+    },
+    "median": {
+      "n_targets_class_separated": 5,
+      "n_targets": 5,
+      "separation_ratio_range": [
+        1.011,
+        1.183
+      ],
+      "n_distinct_full_orderings": 3
+    },
+    "mean": {
+      "n_targets_class_separated": 4,
+      "n_targets": 5,
+      "separation_ratio_range": [
+        1.028,
+        1.157
+      ],
+      "n_distinct_full_orderings": 4
+    },
+    "maximum": {
+      "n_targets_class_separated": 3,
+      "n_targets": 5,
+      "separation_ratio_range": [
+        1.049,
+        1.303
+      ],
+      "n_distinct_full_orderings": 4
+    }
+  },
+  "job_budget": {
+    "rule": "n >= 2 (2.80 CV / d)^2 jobs per arm for 80% power at alpha = 0.05 on a relative difference d",
+    "peak_memory": {
+      "2%": 402,
+      "5%": 65,
+      "10%": 17,
+      "20%": 5
+    },
+    "mean_latency": {
+      "2%": 8,
+      "5%": 2,
+      "10%": 1,
+      "20%": 1
+    },
+    "ten_jobs_resolve_memory_pct": 12.67
+  },
+  "host_contention_check": {
+    "within_cell_pearson_median": -0.08,
+    "wilcoxon_p": 0.5458755493164062,
+    "reading": "a job's peak memory and its mean latency do not move together within a cell, so the memory noise is not simply a busy device"
+  }
+}

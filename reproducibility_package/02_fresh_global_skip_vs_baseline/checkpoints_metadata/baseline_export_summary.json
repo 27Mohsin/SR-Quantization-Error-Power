@@ -1,0 +1,35 @@
+{
+  "model_id": "TitanV12NoKD_FreshSkipControl",
+  "onnx_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_GlobalSkip_study/TitanV12NoKD_FreshSkipControl/model_720p.onnx",
+  "onnx_sha256": "d8fd03737cc55dbdd81a21e13b5cafb791aa0b516256c72c651b2e7f19aadca1",
+  "onnx_size_bytes": 587925,
+  "saved_model_dir": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_GlobalSkip_study/TitanV12NoKD_FreshSkipControl/saved_model",
+  "fp32_tflite_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_GlobalSkip_study/TitanV12NoKD_FreshSkipControl/model_fp32.tflite",
+  "fp32_tflite_sha256": "30041d6cbf3777dc88e1be02b94165208a12038feea17188be9a61c971b2223e",
+  "fp32_tflite_size_bytes": 589704,
+  "int8_tflite_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_GlobalSkip_study/TitanV12NoKD_FreshSkipControl/model_int8.tflite",
+  "int8_tflite_sha256": "b6e51d9cd513145f6d0ac885d5348e8911b02eaba4a209b2b61e34f54b14d307",
+  "int8_tflite_size_bytes": 226744,
+  "input_metadata": {
+    "shape": [
+      1,
+      720,
+      1280,
+      3
+    ],
+    "dtype": "int8",
+    "scale": 0.003921568859368563,
+    "zero_point": -128
+  },
+  "output_metadata": {
+    "shape": [
+      1,
+      2160,
+      3840,
+      3
+    ],
+    "dtype": "int8",
+    "scale": 0.003921568859368563,
+    "zero_point": -128
+  }
+}

@@ -1,0 +1,11 @@
+statistic,kind,icc1,split_half_r,within_cell_cv_pct_median,within_cell_cv_pct_max
+minimum,location,0.9988,0.9998,0.926,2.209
+mean,location,0.9975,0.9996,1.412,3.175
+median,location,0.9974,0.9996,1.525,4.631
+p95,location,0.9919,0.9986,2.263,5.163
+p99,location,0.9909,0.9986,2.452,5.706
+maximum,location,0.9874,0.9979,3.669,6.642
+cv,dispersion,0.9085,0.9808,11.248,25.153
+std,dispersion,0.7749,0.9483,11.532,27.851
+iqr,dispersion,0.7419,0.9398,19.601,43.871
+p99_over_mean,dispersion,0.6839,0.9157,2.361,3.479

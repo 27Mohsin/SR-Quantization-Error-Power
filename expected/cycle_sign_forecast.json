@@ -1,0 +1,155 @@
+{
+  "n_cells": 10,
+  "n_sign_agreements": 10,
+  "sign_agreement_rate": 1.0,
+  "n_cells_audit_resolved": 8,
+  "magnitude_r2": 0.3837438209224769,
+  "magnitude_slope": 0.8935627815999762,
+  "magnitude_spearman": 0.6484848484848483,
+  "magnitude_spearman_p": 0.04254012768448949,
+  "magnitude_mean_abs_residual_pp": 3.3755959215958233,
+  "crossings": {
+    "B1 - B2": {
+      "cycle_ratio_crossing_between_generations": null,
+      "audited_crossing_between_generations": null,
+      "crossing_located_correctly": 1,
+      "cycle_ratio_span": 1.0265429160818311,
+      "overlap_ratio_span": 1.0252526792536594
+    },
+    "GlobalSkip - Baseline": {
+      "cycle_ratio_crossing_between_generations": [
+        2,
+        3
+      ],
+      "audited_crossing_between_generations": [
+        2,
+        3
+      ],
+      "crossing_located_correctly": 1,
+      "cycle_ratio_span": 1.0868575680809278,
+      "overlap_ratio_span": 1.131838104292673
+    }
+  },
+  "cells": [
+    {
+      "contrast": "B1 - B2",
+      "soc": "SM8450",
+      "generation": 1,
+      "cycle_ratio": 0.9233556446478323,
+      "overlap_ratio": 0.9897362453634814,
+      "forecast_pct": -7.664435535216773,
+      "profiled_latency_ratio": 0.9310462272037651,
+      "audited_pct": -6.524393073032153,
+      "sign_agrees": 1,
+      "audit_resolved": 1
+    },
+    {
+      "contrast": "B1 - B2",
+      "soc": "SM8550",
+      "generation": 2,
+      "cycle_ratio": 0.9445773399274495,
+      "overlap_ratio": 0.9851543542355947,
+      "forecast_pct": -5.542266007255048,
+      "profiled_latency_ratio": 0.9617548297065108,
+      "audited_pct": -3.469749947934675,
+      "sign_agrees": 1,
+      "audit_resolved": 1
+    },
+    {
+      "contrast": "B1 - B2",
+      "soc": "SM8650",
+      "generation": 3,
+      "cycle_ratio": 0.9478641960374048,
+      "overlap_ratio": 0.9815523944489536,
+      "forecast_pct": -5.213580396259521,
+      "profiled_latency_ratio": 0.9677526714290808,
+      "audited_pct": -2.5034987762762806,
+      "sign_agrees": 1,
+      "audit_resolved": 1
+    },
+    {
+      "contrast": "B1 - B2",
+      "soc": "SM8750",
+      "generation": 4,
+      "cycle_ratio": 0.947658570114681,
+      "overlap_ratio": 1.0063392222366343,
+      "forecast_pct": -5.234142988531898,
+      "profiled_latency_ratio": 0.9406095007938403,
+      "audited_pct": -4.144907161340972,
+      "sign_agrees": 1,
+      "audit_resolved": 1
+    },
+    {
+      "contrast": "B1 - B2",
+      "soc": "SM8850",
+      "generation": 5,
+      "cycle_ratio": 0.9348802452727868,
+      "overlap_ratio": 1.005918634332334,
+      "forecast_pct": -6.511975472721321,
+      "profiled_latency_ratio": 0.9456253176091262,
+      "audited_pct": -0.3793267241676723,
+      "sign_agrees": 1,
+      "audit_resolved": 0
+    },
+    {
+      "contrast": "GlobalSkip - Baseline",
+      "soc": "SM8450",
+      "generation": 1,
+      "cycle_ratio": 0.9455031881923243,
+      "overlap_ratio": 1.114576761859554,
+      "forecast_pct": -5.449681180767573,
+      "profiled_latency_ratio": 0.8626556070912764,
+      "audited_pct": -15.168679796899498,
+      "sign_agrees": 1,
+      "audit_resolved": 1
+    },
+    {
+      "contrast": "GlobalSkip - Baseline",
+      "soc": "SM8550",
+      "generation": 2,
+      "cycle_ratio": 0.9475496485060801,
+      "overlap_ratio": 1.092485598515977,
+      "forecast_pct": -5.245035149391986,
+      "profiled_latency_ratio": 0.8690984314855063,
+      "audited_pct": -12.434275457336863,
+      "sign_agrees": 1,
+      "audit_resolved": 1
+    },
+    {
+      "contrast": "GlobalSkip - Baseline",
+      "soc": "SM8650",
+      "generation": 3,
+      "cycle_ratio": 1.0276272957314734,
+      "overlap_ratio": 0.9962880036875392,
+      "forecast_pct": 2.762729573147338,
+      "profiled_latency_ratio": 1.02952306360526,
+      "audited_pct": 1.6260631907098366,
+      "sign_agrees": 1,
+      "audit_resolved": 1
+    },
+    {
+      "contrast": "GlobalSkip - Baseline",
+      "soc": "SM8750",
+      "generation": 4,
+      "cycle_ratio": 1.026704786966677,
+      "overlap_ratio": 1.0218508814733822,
+      "forecast_pct": 2.6704786966676997,
+      "profiled_latency_ratio": 1.0036796558859205,
+      "audited_pct": 3.2898626503951256,
+      "sign_agrees": 1,
+      "audit_resolved": 1
+    },
+    {
+      "contrast": "GlobalSkip - Baseline",
+      "soc": "SM8850",
+      "generation": 5,
+      "cycle_ratio": 1.0233661966002592,
+      "overlap_ratio": 0.984749283163685,
+      "forecast_pct": 2.336619660025918,
+      "profiled_latency_ratio": 1.0369586412151068,
+      "audited_pct": 0.30651889740613836,
+      "sign_agrees": 1,
+      "audit_resolved": 0
+    }
+  ]
+}

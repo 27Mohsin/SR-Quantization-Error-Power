@@ -1,0 +1,44 @@
+{
+  "model_id": "TitanV12_GlobalSkip_FreshControl",
+  "has_global_skip": true,
+  "fp32_metrics": {
+    "rgb_psnr_db": 28.9825,
+    "rgb_ssim": 0.812365
+  },
+  "int8_metrics": {
+    "rgb_psnr_db": 28.9294,
+    "rgb_ssim": 0.80794
+  },
+  "ptq_degradation_delta": {
+    "psnr_db": -0.0531,
+    "ssim": -0.004425
+  },
+  "quantization_format": "pure_integer_int8",
+  "calibration_manifest": {
+    "path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/calibration/div2k_train_50_seed42_manifest.json",
+    "sha256": "892587b738e6ba5356d0f3372a5e913ded056c73459d5a357e422b943f20e9c9",
+    "samples": 50
+  },
+  "input_quantization": {
+    "shape": [
+      1,
+      720,
+      1280,
+      3
+    ],
+    "dtype": "int8",
+    "scale": 0.003921568859368563,
+    "zero_point": -128
+  },
+  "output_quantization": {
+    "shape": [
+      1,
+      2160,
+      3840,
+      3
+    ],
+    "dtype": "int8",
+    "scale": 0.003921568859368563,
+    "zero_point": -128
+  }
+}

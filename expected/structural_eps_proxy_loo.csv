@@ -1,0 +1,5 @@
+held_out,exponent_from_other_three,predicted_eps,measured_eps,abs_error_pct
+B1,0.7890,6.580248e-06,7.008362e-06,6.11
+B2,0.7342,8.567322e-06,8.142357e-06,5.22
+Baseline,0.6846,1.525625e-05,1.766087e-05,13.62
+GlobalSkip,0.8159,1.777230e-05,1.553355e-05,14.41

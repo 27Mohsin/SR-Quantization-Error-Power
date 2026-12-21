@@ -1,0 +1,168 @@
+{
+  "protocol": {
+    "n_jobs": 200,
+    "n_cells": 20,
+    "n_jobs_per_cell": 10,
+    "n_quantities": 13,
+    "resolution_quoted_pct": 2.0,
+    "sources": [
+      "results/latency_statistic_reproducibility.csv",
+      "results/partition_reproducibility.csv",
+      "results/memory_reproducibility.json"
+    ]
+  },
+  "rows": [
+    {
+      "quantity": "accelerator partition time",
+      "kind": "accelerator",
+      "icc1": 0.9997,
+      "split_half_r": 0.9998,
+      "between_job_cv_pct_median": 0.246,
+      "between_job_cv_pct_max": 1.01,
+      "resolved_by_ten_jobs_pct": 0.31,
+      "jobs_for_2pct": 1
+    },
+    {
+      "quantity": "minimum latency",
+      "kind": "latency location",
+      "icc1": 0.9988,
+      "split_half_r": 0.9998,
+      "between_job_cv_pct_median": 0.926,
+      "between_job_cv_pct_max": 2.209,
+      "resolved_by_ten_jobs_pct": 1.16,
+      "jobs_for_2pct": 4
+    },
+    {
+      "quantity": "mean latency",
+      "kind": "latency location",
+      "icc1": 0.9975,
+      "split_half_r": 0.9996,
+      "between_job_cv_pct_median": 1.412,
+      "between_job_cv_pct_max": 3.175,
+      "resolved_by_ten_jobs_pct": 1.77,
+      "jobs_for_2pct": 8
+    },
+    {
+      "quantity": "median latency",
+      "kind": "latency location",
+      "icc1": 0.9974,
+      "split_half_r": 0.9997,
+      "between_job_cv_pct_median": 1.525,
+      "between_job_cv_pct_max": 4.631,
+      "resolved_by_ten_jobs_pct": 1.91,
+      "jobs_for_2pct": 10
+    },
+    {
+      "quantity": "p95 latency",
+      "kind": "latency location",
+      "icc1": 0.9919,
+      "split_half_r": 0.9981,
+      "between_job_cv_pct_median": 2.263,
+      "between_job_cv_pct_max": 5.163,
+      "resolved_by_ten_jobs_pct": 2.83,
+      "jobs_for_2pct": 21
+    },
+    {
+      "quantity": "p99 latency",
+      "kind": "latency location",
+      "icc1": 0.9909,
+      "split_half_r": 0.999,
+      "between_job_cv_pct_median": 2.452,
+      "between_job_cv_pct_max": 5.706,
+      "resolved_by_ten_jobs_pct": 3.07,
+      "jobs_for_2pct": 24
+    },
+    {
+      "quantity": "maximum latency",
+      "kind": "latency location",
+      "icc1": 0.9874,
+      "split_half_r": 0.9981,
+      "between_job_cv_pct_median": 3.669,
+      "between_job_cv_pct_max": 6.642,
+      "resolved_by_ten_jobs_pct": 4.59,
+      "jobs_for_2pct": 53
+    },
+    {
+      "quantity": "latency CV",
+      "kind": "latency dispersion",
+      "icc1": 0.9085,
+      "split_half_r": 0.9726,
+      "between_job_cv_pct_median": 11.248,
+      "between_job_cv_pct_max": 25.153,
+      "resolved_by_ten_jobs_pct": 14.09,
+      "jobs_for_2pct": 496
+    },
+    {
+      "quantity": "latency SD",
+      "kind": "latency dispersion",
+      "icc1": 0.7749,
+      "split_half_r": 0.9389,
+      "between_job_cv_pct_median": 11.532,
+      "between_job_cv_pct_max": 27.851,
+      "resolved_by_ten_jobs_pct": 14.44,
+      "jobs_for_2pct": 522
+    },
+    {
+      "quantity": "latency IQR",
+      "kind": "latency dispersion",
+      "icc1": 0.7419,
+      "split_half_r": 0.9052,
+      "between_job_cv_pct_median": 19.601,
+      "between_job_cv_pct_max": 43.871,
+      "resolved_by_ten_jobs_pct": 24.54,
+      "jobs_for_2pct": 1507
+    },
+    {
+      "quantity": "p99 / mean",
+      "kind": "latency dispersion",
+      "icc1": 0.6839,
+      "split_half_r": 0.9382,
+      "between_job_cv_pct_median": 2.361,
+      "between_job_cv_pct_max": 3.479,
+      "resolved_by_ten_jobs_pct": 2.96,
+      "jobs_for_2pct": 22
+    },
+    {
+      "quantity": "delegated partition time",
+      "kind": "host",
+      "icc1": 0.6121,
+      "split_half_r": 0.9002,
+      "between_job_cv_pct_median": 5.444,
+      "between_job_cv_pct_max": 17.377,
+      "resolved_by_ten_jobs_pct": 6.82,
+      "jobs_for_2pct": 117
+    },
+    {
+      "quantity": "peak memory",
+      "kind": "host",
+      "icc1": 0.4913,
+      "split_half_r": 0.7992,
+      "between_job_cv_pct_median": 10.117,
+      "between_job_cv_pct_max": 23.69,
+      "resolved_by_ten_jobs_pct": 12.67,
+      "jobs_for_2pct": 402
+    }
+  ],
+  "ordering": [
+    "accelerator partition time",
+    "minimum latency",
+    "mean latency",
+    "median latency",
+    "p95 latency",
+    "p99 latency",
+    "maximum latency",
+    "latency CV",
+    "latency SD",
+    "latency IQR",
+    "p99 / mean",
+    "delegated partition time",
+    "peak memory"
+  ],
+  "boundary": {
+    "lowest_icc_among_accelerator_and_location": 0.9874,
+    "highest_icc_among_host_and_dispersion": 0.9085,
+    "separated": true,
+    "cv_ratio": 7.0
+  },
+  "rule": "an accelerator-side or location quantity may be reported from a small number of jobs; a host-side or dispersion quantity needs its job count sized first"
+}

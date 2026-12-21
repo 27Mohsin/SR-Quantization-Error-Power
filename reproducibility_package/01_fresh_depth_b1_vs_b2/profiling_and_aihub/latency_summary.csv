@@ -1,0 +1,6 @@
+SoC,Device,Classification,B1_N_Succ,B1_Mean_ms,B1_Std_ms,B1_Median_ms,B1_Min_ms,B1_Max_ms,B1_CV_pct,B2_N_Succ,B2_Mean_ms,B2_Std_ms,B2_Median_ms,B2_Min_ms,B2_Max_ms,B2_CV_pct,Mean_Delta_ms,Pct_Delta,Welch_p_val,Cohen_d,Delta_Larger_Than_Variability,Interpretation
+SM8650,Samsung Galaxy S24 (Family),CANONICAL,10/10,44.553,0.654,44.456,43.677,46.129,1.47,10/10,45.697,0.507,45.7,44.893,46.558,1.11,-1.144,-2.5,4.1706e-04,-1.9551,True,B1 stable faster
+SM8550,Samsung Galaxy S23 (Family),CANONICAL,10/10,60.279,0.818,60.21,59.181,61.509,1.36,10/10,62.446,0.449,62.517,61.586,63.087,0.72,-2.167,-3.47,3.7281e-06,-3.2842,True,B1 stable faster
+SM8450,Samsung Galaxy S22 (Family),CANONICAL,10/10,65.879,0.774,65.993,64.568,67.267,1.17,10/10,70.478,1.168,70.721,68.536,72.515,1.66,-4.599,-6.53,2.0709e-08,-4.6418,True,B1 stable faster
+SM8750,Samsung Galaxy S25 (Family),PROXY,10/10,41.265,0.81,41.468,40.027,42.645,1.96,10/10,43.05,1.029,42.886,41.875,44.371,2.39,-1.785,-4.15,4.7166e-04,-1.9277,True,B1 stable faster
+SM8850,Samsung Galaxy S26 (Family),PROXY,10/10,30.893,0.645,31.053,29.807,31.776,2.09,10/10,31.011,0.62,30.82,30.272,32.141,2.0,-0.118,-0.38,6.8235e-01,-0.1865,False,similar / within variability

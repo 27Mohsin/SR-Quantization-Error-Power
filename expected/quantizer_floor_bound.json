@@ -1,0 +1,102 @@
+{
+  "output_step": 0.003921568859368563,
+  "output_step_reciprocal": 254.9999849195601,
+  "eps_min": 1.281558526564104e-06,
+  "eps_min_noise_psnr_db": 58.92261555548068,
+  "assumption": "uniform rounding error on one output step (high-resolution quantization approximation)",
+  "export_records": {
+    "Baseline": {
+      "input_scale": 0.003921568859368563,
+      "input_zero_point": -128,
+      "output_scale": 0.003921568859368563,
+      "output_zero_point": -128,
+      "format": "pure_integer_int8",
+      "calibration_samples": 50,
+      "relative_path": "reproducibility_package/02_fresh_global_skip_vs_baseline/checkpoints_metadata/baseline_quantization_summary.json"
+    },
+    "GlobalSkip": {
+      "input_scale": 0.003921568859368563,
+      "input_zero_point": -128,
+      "output_scale": 0.003921568859368563,
+      "output_zero_point": -128,
+      "format": "pure_integer_int8",
+      "calibration_samples": 50,
+      "relative_path": "reproducibility_package/02_fresh_global_skip_vs_baseline/checkpoints_metadata/skip_quantization_summary.json"
+    }
+  },
+  "per_model": [
+    {
+      "model": "B1",
+      "dataset": "DIV2K",
+      "eps": 7.0083620602613e-06,
+      "noise_psnr_db": 51.54383470094555,
+      "eps_over_eps_min": 5.468624268804113,
+      "headroom_db": 7.378780854535131,
+      "quantization_efficiency": 0.18286134699443915,
+      "measured_ptq_loss_db": 0.023881999999999425,
+      "attainable_ptq_loss_db": 0.0043769178099783024,
+      "loss_reducible_by_factor": 5.456351029839834
+    },
+    {
+      "model": "B2",
+      "dataset": "DIV2K",
+      "eps": 8.142356737104528e-06,
+      "noise_psnr_db": 50.892498740074636,
+      "eps_over_eps_min": 6.353480210485919,
+      "headroom_db": 8.030116815406044,
+      "quantization_efficiency": 0.15739405284517588,
+      "measured_ptq_loss_db": 0.02765300000000083,
+      "attainable_ptq_loss_db": 0.004364110434629273,
+      "loss_reducible_by_factor": 6.336457432555766
+    },
+    {
+      "model": "Baseline",
+      "dataset": "DIV2K",
+      "eps": 1.7660869211336876e-05,
+      "noise_psnr_db": 47.529879256510014,
+      "eps_over_eps_min": 13.780774615644113,
+      "headroom_db": 11.39273629897067,
+      "quantization_efficiency": 0.07256486140226016,
+      "measured_ptq_loss_db": 0.06018287999999922,
+      "attainable_ptq_loss_db": 0.004395336912838803,
+      "loss_reducible_by_factor": 13.69243841676953
+    },
+    {
+      "model": "GlobalSkip",
+      "dataset": "DIV2K",
+      "eps": 1.5533549471818823e-05,
+      "noise_psnr_db": 48.087292950834055,
+      "eps_over_eps_min": 12.120827219233384,
+      "headroom_db": 10.835322604646628,
+      "quantization_efficiency": 0.0825026198222837,
+      "measured_ptq_loss_db": 0.05304555999999582,
+      "attainable_ptq_loss_db": 0.004401003227024803,
+      "loss_reducible_by_factor": 12.053060918988702
+    }
+  ],
+  "per_evaluation_set": [
+    {
+      "dataset": "DIV2K",
+      "mean_fp32_psnr_db": 28.96598475,
+      "attainable_ptq_loss_db": 0.004384317494245281
+    },
+    {
+      "dataset": "Set5",
+      "mean_fp32_psnr_db": 29.28166783333333,
+      "attainable_ptq_loss_db": 0.004714696954378638
+    },
+    {
+      "dataset": "Urban100",
+      "mean_fp32_psnr_db": 23.842589195,
+      "attainable_ptq_loss_db": 0.0013480756671547414
+    }
+  ],
+  "eps_over_eps_min_range": [
+    5.468624268804113,
+    13.780774615644113
+  ],
+  "quantization_efficiency_range": [
+    0.07256486140226016,
+    0.18286134699443915
+  ]
+}

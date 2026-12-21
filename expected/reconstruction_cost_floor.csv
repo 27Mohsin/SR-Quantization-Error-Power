@@ -1,0 +1,6 @@
+soc,generation_index,nominal_clock_ghz,resize_cycles_per_output_pixel,exit_add_cycles_per_output_pixel,clip_relu_cycles_per_output_pixel,resize_over_exit_add,resize_over_clip_relu,resize_cycles_cv,resize_model_to_model_spread,one_pass_add_ms,one_pass_clip_ms,resize_ms
+SM8450,1,1.4976,18.6125,0.2663,0.7843,69.90,23.73,0.00223,1.00276,1.475,4.344,103.08
+SM8550,2,1.4976,18.3591,0.2881,0.7813,63.72,23.50,0.00451,1.01041,1.596,4.327,101.68
+SM8650,3,1.8432,15.7916,0.2426,0.7243,65.09,21.80,0.00462,1.00736,1.092,3.260,71.06
+SM8750,4,1.8432,18.6054,0.2889,0.7256,64.39,25.64,0.00359,1.00683,1.300,3.265,83.72
+SM8850,5,2.1120,16.5394,0.2921,0.8093,56.63,20.44,0.00658,1.00468,1.147,3.178,64.95

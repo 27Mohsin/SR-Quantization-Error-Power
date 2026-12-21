@@ -1,0 +1,107 @@
+{
+  "capacity_axes": [
+    {
+      "axis": "width",
+      "variable": "channels",
+      "range": "16-128",
+      "range_factor": 8.0,
+      "eps_exponent": 0.6259607255928575,
+      "eps_r2": 0.9645748412675353,
+      "eps_factor_end_to_end": 3.143557530764034,
+      "fp32_mse_exponent": -0.07724103248181781,
+      "fp32_mse_r2": 0.9711011640525705,
+      "int8_mse_exponent": -0.04857641229901323,
+      "int8_mse_r2": 0.9516186877829864,
+      "latency_exponent_min": 0.655004503828205,
+      "latency_exponent_max": 0.7397729139153798,
+      "fp32_psnr_gain_db": 0.7126999999999981,
+      "int8_psnr_gain_db": 0.4843000000000046,
+      "int8_retention_of_fp32_gain": 0.6795285533885308,
+      "eps_added_per_db_fp32_gained": 3.0176963830240385e-05,
+      "sensitivity_to_quality_exponent_ratio": 8.103992210878406,
+      "eps_values": [
+        1.0033377603887506e-05,
+        1.1168770927117973e-05,
+        1.9909420131276586e-05,
+        3.381171493802243e-05,
+        3.154049972569977e-05
+      ],
+      "noise_psnr_db": [
+        49.985528428718354,
+        49.51994616404485,
+        47.009413887648634,
+        44.709328011587594,
+        45.011314300180686
+      ]
+    },
+    {
+      "axis": "depth",
+      "variable": "blocks",
+      "range": "2-20",
+      "range_factor": 10.0,
+      "eps_exponent": 0.7979938580549085,
+      "eps_r2": 0.9742008528833717,
+      "eps_factor_end_to_end": 5.2816390080640545,
+      "fp32_mse_exponent": -0.05361804352446606,
+      "fp32_mse_r2": 0.9405266415644314,
+      "int8_mse_exponent": -0.014115899627447833,
+      "int8_mse_r2": 0.7848732342629691,
+      "latency_exponent_min": 0.30567772573589497,
+      "latency_exponent_max": 0.46248594619767947,
+      "fp32_psnr_gain_db": 0.5361000000000047,
+      "int8_psnr_gain_db": 0.17430000000000234,
+      "int8_retention_of_fp32_gain": 0.3251259093452729,
+      "eps_added_per_db_fp32_gained": 6.782065499216344e-05,
+      "sensitivity_to_quality_exponent_ratio": 14.882935027101125,
+      "eps_values": [
+        8.49176053208155e-06,
+        1.1046786715201572e-05,
+        2.970757508176505e-05,
+        4.399111014669749e-05,
+        4.4850413673380685e-05
+      ],
+      "noise_psnr_db": [
+        50.710022614516305,
+        49.56764031010547,
+        45.271327965837074,
+        43.56635078157228,
+        43.48233546928963
+      ]
+    }
+  ],
+  "depth_over_width_eps_cost_per_db": 2.247431364324341,
+  "nested_skip_law": {
+    "per_skip_factor": 2.107822014435061,
+    "per_skip_factor_db": 3.2383393604137845,
+    "per_skip_factor_geometric_mean": 2.115988168320142,
+    "r2": 0.9934991594149231,
+    "p_value": 0.0032557201493840235,
+    "end_to_end_factor": 9.474137969410743,
+    "end_to_end_db": 9.765397049557398,
+    "eps_values": [
+      2.225509399070519e-05,
+      5.4804998778882285e-05,
+      0.00011156819783354359,
+      0.00021084783099014487
+    ],
+    "noise_psnr_db": [
+      46.525705672067375,
+      42.61179827590891,
+      39.52459582044326,
+      36.76030862250998
+    ],
+    "n_points": 4,
+    "parameters_held_fixed": 143744
+  },
+  "exit_sqnr_consistency": {
+    "exit_sqnr_db": {
+      "C0": 10.04,
+      "C3": -0.82
+    },
+    "sqnr_degradation_db": 10.86,
+    "eps_ratio_db": 9.765397049557398,
+    "absolute_disagreement_db": 1.0946029504426011,
+    "n_endpoints": 2,
+    "note": "two recorded endpoints; a consistency check, not a fit"
+  }
+}

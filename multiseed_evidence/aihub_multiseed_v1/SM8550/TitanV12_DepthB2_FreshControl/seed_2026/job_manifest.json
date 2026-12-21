@@ -1,0 +1,17 @@
+{
+  "model": "TitanV12_DepthB2_FreshControl",
+  "seed": 2026,
+  "soc": "SM8550",
+  "device": "Samsung Galaxy S23 (Family)",
+  "model_sha256": "d4ec1c199017c35ca79057e5b5d56f008ecdf346f021da27c3d916be4e37d756",
+  "aihub_model_id": "mn41lyvo0",
+  "options": "",
+  "state": "profile_collected",
+  "created_utc": "2026-11-14T10:28:01.955605+00:00",
+  "job_id": "jpen881op",
+  "job_url": "https://workbench.aihub.qualcomm.com/jobs/jpen881op/",
+  "submitted_utc": "2026-11-14T10:28:02.661927+00:00",
+  "raw_profile_sha256": "9b1bedceed6ed1f5828e8d2a4a06f34de86471e1d96c83130da99bc4ab1c83ad",
+  "raw_profile_path": "results/controlled_search/multi_seed_experiments/aihub_multiseed_v1/SM8550/TitanV12_DepthB2_FreshControl/seed_2026/profiler_raw_sm8550.json",
+  "collected_utc": "2026-11-15T14:47:00.736021+00:00"
+}

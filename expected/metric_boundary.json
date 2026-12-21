@@ -1,0 +1,365 @@
+{
+  "per_image_ssim_models": [
+    {
+      "model": "B1",
+      "delta": 0.0023583499999999934,
+      "gain": 1.0085078187577532,
+      "r2_additive_model": 0.0,
+      "r2_proportional_model": -3.6278804899809103,
+      "mae_additive": 0.000622763999999995,
+      "mae_proportional": 0.0013977791889355552,
+      "loss_min": 0.0006350000000000522,
+      "loss_max": 0.004489999999999994
+    },
+    {
+      "model": "B2",
+      "delta": 0.002765129999999991,
+      "gain": 1.009848440713796,
+      "r2_additive_model": 0.0,
+      "r2_proportional_model": -3.5823332057725557,
+      "mae_additive": 0.0007495178000000005,
+      "mae_proportional": 0.0016647555544602695,
+      "loss_min": 0.00031800000000004047,
+      "loss_max": 0.004817999999999989
+    },
+    {
+      "model": "Baseline",
+      "delta": 0.004997750000000003,
+      "gain": 1.0187202390485743,
+      "r2_additive_model": 0.0,
+      "r2_proportional_model": -4.610869374957754,
+      "mae_additive": 0.001088620000000008,
+      "mae_proportional": 0.00277038678753405,
+      "loss_min": 0.0018169999999999575,
+      "loss_max": 0.010504999999999987
+    },
+    {
+      "model": "GlobalSkip",
+      "delta": 0.004425250000000002,
+      "gain": 1.016380138455704,
+      "r2_additive_model": 0.0,
+      "r2_proportional_model": -5.009296230433305,
+      "mae_additive": 0.0009568099999999979,
+      "mae_proportional": 0.0024932079766076896,
+      "loss_min": 0.001719000000000026,
+      "loss_max": 0.007584000000000035
+    }
+  ],
+  "per_image_psnr_floor_for_contrast": [
+    {
+      "model": "B1",
+      "eps": 3.998140843183644e-06,
+      "r2_floor_model": 0.8465953290837559
+    },
+    {
+      "model": "B2",
+      "eps": 5.195845808673817e-06,
+      "r2_floor_model": 0.8764133674964143
+    },
+    {
+      "model": "Baseline",
+      "eps": 9.802399306016241e-06,
+      "r2_floor_model": 0.9626972465015058
+    },
+    {
+      "model": "GlobalSkip",
+      "eps": 7.108667820240443e-06,
+      "r2_floor_model": 0.9107723959017061
+    }
+  ],
+  "graph_level_transfer": {
+    "graph_level_fit_div2k": {
+      "slope": 240.02992031922275,
+      "intercept": 0.0007355501256821346,
+      "r2": 0.9976952712883665,
+      "p": 0.0011530290938623897,
+      "spearman": 1.0
+    },
+    "n_held_out_cells": 24,
+    "mae_eps_law": 0.001356754559863692,
+    "mae_carried_div2k_loss": 0.001099220000000002,
+    "worst_eps_law": 0.0034036392036785835,
+    "spearman_eps_vs_ssim_loss": 0.6426086956521738,
+    "spearman_p": 0.0007085884504465825,
+    "per_set": {
+      "Set5": {
+        "n_cells": 12,
+        "mae_eps_law": 0.002291861598092901,
+        "mae_carried": 0.0018874300000000024,
+        "mean_signed_error_eps_law": -0.002291861598092901
+      },
+      "Urban100": {
+        "n_cells": 12,
+        "mae_eps_law": 0.0004216475216344835,
+        "mae_carried": 0.0003110100000000015,
+        "mean_signed_error_eps_law": -3.275788734182749e-05
+      }
+    }
+  },
+  "held_out_cells": [
+    {
+      "dataset": "Set5",
+      "model": "B1",
+      "seed": "42",
+      "eps": 6.620320848174785e-06,
+      "measured_ssim_loss": 0.0036444,
+      "predicted_from_eps": 0.0023246252113572176,
+      "carried_div2k_loss": 0.0023583499999999934,
+      "error_eps_law": -0.0013197747886427823,
+      "error_carried": -0.0012860500000000065
+    },
+    {
+      "dataset": "Set5",
+      "model": "B1",
+      "seed": "123",
+      "eps": 8.059490906385134e-06,
+      "measured_ssim_loss": 0.0039292,
+      "predicted_from_eps": 0.0026700690857552585,
+      "carried_div2k_loss": 0.0023583499999999934,
+      "error_eps_law": -0.0012591309142447413,
+      "error_carried": -0.0015708500000000064
+    },
+    {
+      "dataset": "Set5",
+      "model": "B1",
+      "seed": "2026",
+      "eps": 5.650185309856275e-06,
+      "measured_ssim_loss": 0.0037562,
+      "predicted_from_eps": 0.0020917636553957793,
+      "carried_div2k_loss": 0.0023583499999999934,
+      "error_eps_law": -0.0016644363446042206,
+      "error_carried": -0.0013978500000000065
+    },
+    {
+      "dataset": "Set5",
+      "model": "B2",
+      "seed": "42",
+      "eps": 8.155027822062287e-06,
+      "measured_ssim_loss": 0.004494,
+      "predicted_from_eps": 0.00269300080401279,
+      "carried_div2k_loss": 0.002765129999999991,
+      "error_eps_law": -0.0018009991959872097,
+      "error_carried": -0.0017288700000000086
+    },
+    {
+      "dataset": "Set5",
+      "model": "B2",
+      "seed": "123",
+      "eps": 7.5075056251247985e-06,
+      "measured_ssim_loss": 0.004598,
+      "predicted_from_eps": 0.0025375761026769565,
+      "carried_div2k_loss": 0.002765129999999991,
+      "error_eps_law": -0.002060423897323043,
+      "error_carried": -0.0018328700000000086
+    },
+    {
+      "dataset": "Set5",
+      "model": "B2",
+      "seed": "2026",
+      "eps": 1.0248912530851475e-05,
+      "measured_ssim_loss": 0.0048474,
+      "predicted_from_eps": 0.0031955957838210977,
+      "carried_div2k_loss": 0.002765129999999991,
+      "error_eps_law": -0.0016518042161789022,
+      "error_carried": -0.002082270000000009
+    },
+    {
+      "dataset": "Set5",
+      "model": "Baseline",
+      "seed": "42",
+      "eps": 1.183601686299894e-05,
+      "measured_ssim_loss": 0.0069638,
+      "predicted_from_eps": 0.003576548310204747,
+      "carried_div2k_loss": 0.004997750000000003,
+      "error_eps_law": -0.003387251689795253,
+      "error_carried": -0.001966049999999997
+    },
+    {
+      "dataset": "Set5",
+      "model": "Baseline",
+      "seed": "123",
+      "eps": 2.0173543999948236e-05,
+      "measured_ssim_loss": 0.0081996,
+      "predicted_from_eps": 0.005577804284546044,
+      "carried_div2k_loss": 0.004997750000000003,
+      "error_eps_law": -0.0026217957154539553,
+      "error_carried": -0.0032018499999999965
+    },
+    {
+      "dataset": "Set5",
+      "model": "Baseline",
+      "seed": "2026",
+      "eps": 1.2590974769395233e-05,
+      "measured_ssim_loss": 0.0071614,
+      "predicted_from_eps": 0.0037577607963214165,
+      "carried_div2k_loss": 0.004997750000000003,
+      "error_eps_law": -0.0034036392036785835,
+      "error_carried": -0.002163649999999997
+    },
+    {
+      "dataset": "Set5",
+      "model": "GlobalSkip",
+      "seed": "42",
+      "eps": 1.0910167672676567e-05,
+      "measured_ssim_loss": 0.0062364,
+      "predicted_from_eps": 0.003354316802824051,
+      "carried_div2k_loss": 0.004425250000000002,
+      "error_eps_law": -0.0028820831971759484,
+      "error_carried": -0.0018111499999999975
+    },
+    {
+      "dataset": "Set5",
+      "model": "GlobalSkip",
+      "seed": "123",
+      "eps": 9.38858557903181e-06,
+      "measured_ssim_loss": 0.0056786,
+      "predicted_from_eps": 0.002989091574127344,
+      "carried_div2k_loss": 0.004425250000000002,
+      "error_eps_law": -0.002689508425872656,
+      "error_carried": -0.0012533499999999977
+    },
+    {
+      "dataset": "Set5",
+      "model": "GlobalSkip",
+      "seed": "2026",
+      "eps": 1.3675621280025358e-05,
+      "measured_ssim_loss": 0.0067796,
+      "predicted_from_eps": 0.004018108411842488,
+      "carried_div2k_loss": 0.004425250000000002,
+      "error_eps_law": -0.002761491588157512,
+      "error_carried": -0.002354349999999998
+    },
+    {
+      "dataset": "Urban100",
+      "model": "B1",
+      "seed": "42",
+      "eps": 5.106997311814243e-06,
+      "measured_ssim_loss": 0.00216386,
+      "predicted_from_eps": 0.0019613822835073923,
+      "carried_div2k_loss": 0.0023583499999999934,
+      "error_eps_law": -0.00020247771649260782,
+      "error_carried": 0.00019448999999999335
+    },
+    {
+      "dataset": "Urban100",
+      "model": "B1",
+      "seed": "123",
+      "eps": 8.855447171198828e-06,
+      "measured_ssim_loss": 0.00238544,
+      "predicted_from_eps": 0.002861122404576076,
+      "carried_div2k_loss": 0.0023583499999999934,
+      "error_eps_law": 0.00047568240457607604,
+      "error_carried": -2.709000000000652e-05
+    },
+    {
+      "dataset": "Urban100",
+      "model": "B1",
+      "seed": "2026",
+      "eps": 8.234830698581296e-06,
+      "measured_ssim_loss": 0.00223916,
+      "predicted_from_eps": 0.0027121558821048925,
+      "carried_div2k_loss": 0.0023583499999999934,
+      "error_eps_law": 0.00047299588210489253,
+      "error_carried": 0.00011918999999999342
+    },
+    {
+      "dataset": "Urban100",
+      "model": "B2",
+      "seed": "42",
+      "eps": 7.122360930532021e-06,
+      "measured_ssim_loss": 0.00263117,
+      "predicted_from_eps": 0.0024451298523224807,
+      "carried_div2k_loss": 0.002765129999999991,
+      "error_eps_law": -0.00018604014767751925,
+      "error_carried": 0.00013395999999999113
+    },
+    {
+      "dataset": "Urban100",
+      "model": "B2",
+      "seed": "123",
+      "eps": 6.0113744726726995e-06,
+      "measured_ssim_loss": 0.00278959,
+      "predicted_from_eps": 0.0021784598613667724,
+      "carried_div2k_loss": 0.002765129999999991,
+      "error_eps_law": -0.0006111301386332278,
+      "error_carried": -2.4460000000009127e-05
+    },
+    {
+      "dataset": "Urban100",
+      "model": "B2",
+      "seed": "2026",
+      "eps": 9.416334415889016e-06,
+      "measured_ssim_loss": 0.0028914,
+      "predicted_from_eps": 0.00299575212522713,
+      "carried_div2k_loss": 0.002765129999999991,
+      "error_eps_law": 0.00010435212522712971,
+      "error_carried": -0.00012627000000000905
+    },
+    {
+      "dataset": "Urban100",
+      "model": "Baseline",
+      "seed": "42",
+      "eps": 1.3064335961919873e-05,
+      "measured_ssim_loss": 0.00420165,
+      "predicted_from_eps": 0.003871381645645318,
+      "carried_div2k_loss": 0.004997750000000003,
+      "error_eps_law": -0.0003302683543546822,
+      "error_carried": 0.0007961000000000027
+    },
+    {
+      "dataset": "Urban100",
+      "model": "Baseline",
+      "seed": "123",
+      "eps": 2.1655171838026212e-05,
+      "measured_ssim_loss": 0.00491613,
+      "predicted_from_eps": 0.005933439296462643,
+      "carried_div2k_loss": 0.004997750000000003,
+      "error_eps_law": 0.0010173092964626427,
+      "error_carried": 8.162000000000273e-05
+    },
+    {
+      "dataset": "Urban100",
+      "model": "Baseline",
+      "seed": "2026",
+      "eps": 1.255419902025743e-05,
+      "measured_ssim_loss": 0.00453846,
+      "predicted_from_eps": 0.0037489335161861896,
+      "carried_div2k_loss": 0.004997750000000003,
+      "error_eps_law": -0.0007895264838138107,
+      "error_carried": 0.0004592900000000028
+    },
+    {
+      "dataset": "Urban100",
+      "model": "GlobalSkip",
+      "seed": "42",
+      "eps": 1.262151982637811e-05,
+      "measured_ssim_loss": 0.00382731,
+      "predicted_from_eps": 0.0037650925239151624,
+      "carried_div2k_loss": 0.004425250000000002,
+      "error_eps_law": -6.221747608483761e-05,
+      "error_carried": 0.0005979400000000021
+    },
+    {
+      "dataset": "Urban100",
+      "model": "GlobalSkip",
+      "seed": "123",
+      "eps": 9.486516241343466e-06,
+      "measured_ssim_loss": 0.00355737,
+      "predicted_from_eps": 0.0030125978631988194,
+      "carried_div2k_loss": 0.004425250000000002,
+      "error_eps_law": -0.0005447721368011804,
+      "error_carried": 0.0008678800000000023
+    },
+    {
+      "dataset": "Urban100",
+      "model": "GlobalSkip",
+      "seed": "2026",
+      "eps": 1.5201721380610905e-05,
+      "measured_ssim_loss": 0.00412142,
+      "predicted_from_eps": 0.004384418097385195,
+      "carried_div2k_loss": 0.004425250000000002,
+      "error_eps_law": 0.0002629980973851949,
+      "error_carried": 0.00030383000000000233
+    }
+  ]
+}

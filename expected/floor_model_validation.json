@@ -1,0 +1,212 @@
+{
+  "functional_form": {
+    "per_model": {
+      "B1": {
+        "additive_eps": 4.388000581795052e-06,
+        "additive_r2": 0.8562273111897817,
+        "additive_mae_db": 0.005601302607822406,
+        "affine_gain": 0.9994551291053024,
+        "affine_eps": 4.535310327209858e-06,
+        "affine_r2": 0.8587115793248477,
+        "affine_mae_db": 0.004432060693857481,
+        "delta_r2": 0.00248426813506597,
+        "f_statistic": 1.7231297233919356,
+        "f_p_value": 0.19235651233412587,
+        "gain_deviation_from_unity": 0.0005448708946975689
+      },
+      "B2": {
+        "additive_eps": 5.359492110875854e-06,
+        "additive_r2": 0.877521730682572,
+        "additive_mae_db": 0.008092431395020463,
+        "affine_gain": 0.9988430687972594,
+        "affine_eps": 5.673906994203362e-06,
+        "affine_r2": 0.8849522894650392,
+        "affine_mae_db": 0.00609738847083114,
+        "delta_r2": 0.007430558782467234,
+        "f_statistic": 6.329502406399499,
+        "f_p_value": 0.013499481776769184,
+        "gain_deviation_from_unity": 0.0011569312027406298
+      },
+      "Baseline": {
+        "additive_eps": 9.59430119606565e-06,
+        "additive_r2": 0.9634210363988062,
+        "additive_mae_db": 0.008443039450610555,
+        "affine_gain": 1.001687627907116,
+        "affine_eps": 9.141841896749604e-06,
+        "affine_r2": 0.969865292064952,
+        "affine_mae_db": 0.00816002235498209,
+        "delta_r2": 0.006444255666145815,
+        "f_statistic": 20.957132109708954,
+        "f_p_value": 1.3797707838270057e-05,
+        "gain_deviation_from_unity": 0.0016876279071160738
+      },
+      "GlobalSkip": {
+        "additive_eps": 8.3186417718391e-06,
+        "additive_r2": 0.9436463857981878,
+        "additive_mae_db": 0.00804769556708155,
+        "affine_gain": 1.0016884580283565,
+        "affine_eps": 7.871293420272274e-06,
+        "affine_r2": 0.9520797538448781,
+        "affine_mae_db": 0.007271289920700679,
+        "delta_r2": 0.00843336804669026,
+        "f_statistic": 17.246782620863275,
+        "f_p_value": 7.014770417790306e-05,
+        "gain_deviation_from_unity": 0.0016884580283564876
+      }
+    },
+    "verdict": {
+      "fitted_gain_range": [
+        0.9988430687972594,
+        1.0016884580283565
+      ],
+      "max_gain_deviation_from_unity": 0.0016884580283564876,
+      "max_delta_r2_from_the_second_parameter": 0.00843336804669026,
+      "reading": "freeing the multiplicative gain moves it by at most 0.17% from unity and buys at most 0.0084 of explained variance, so the additive floor is the measured functional form and not a one-parameter simplification"
+    }
+  },
+  "residual_structure": {
+    "per_model": {
+      "B1": {
+        "r2_floor_only": 0.8562273111897817,
+        "r2_with_transferred_content_term": 0.9487582221082917,
+        "mae_db_floor_only": 0.005601302607822406,
+        "mae_db_with_transferred_content_term": 0.005614548349209219,
+        "estimated_on": [
+          "B2",
+          "Baseline",
+          "GlobalSkip"
+        ]
+      },
+      "B2": {
+        "r2_floor_only": 0.877521730682572,
+        "r2_with_transferred_content_term": 0.9409646282717061,
+        "mae_db_floor_only": 0.008092431395020463,
+        "mae_db_with_transferred_content_term": 0.008333816209903122,
+        "estimated_on": [
+          "B1",
+          "Baseline",
+          "GlobalSkip"
+        ]
+      },
+      "Baseline": {
+        "r2_floor_only": 0.9634210363988062,
+        "r2_with_transferred_content_term": 0.9686143031247095,
+        "mae_db_floor_only": 0.008443039450610555,
+        "mae_db_with_transferred_content_term": 0.008176720294646115,
+        "estimated_on": [
+          "B1",
+          "B2",
+          "GlobalSkip"
+        ]
+      },
+      "GlobalSkip": {
+        "r2_floor_only": 0.9436463857981878,
+        "r2_with_transferred_content_term": 0.98199347832421,
+        "mae_db_floor_only": 0.00804769556708155,
+        "mae_db_with_transferred_content_term": 0.006351095365685807,
+        "estimated_on": [
+          "B1",
+          "B2",
+          "Baseline"
+        ]
+      }
+    },
+    "verdict": {
+      "cross_model_residual_correlation": {
+        "matrix_order": [
+          "B1",
+          "B2",
+          "Baseline",
+          "GlobalSkip"
+        ],
+        "matrix": [
+          [
+            0.9999999999999999,
+            0.9017323991189135,
+            0.4437082616896099,
+            0.8136215006801896
+          ],
+          [
+            0.9017323991189135,
+            1.0,
+            0.49672551877816756,
+            0.6962293278644044
+          ],
+          [
+            0.44370826168961,
+            0.49672551877816756,
+            1.0,
+            0.756744036681279
+          ],
+          [
+            0.8136215006801896,
+            0.6962293278644044,
+            0.756744036681279,
+            0.9999999999999999
+          ]
+        ],
+        "off_diagonal_min": 0.4437082616896099,
+        "off_diagonal_max": 0.9017323991189135
+      },
+      "leave_one_model_out_mean_r2_before": 0.9102041160173369,
+      "leave_one_model_out_mean_r2_after": 0.9600826579572294,
+      "unexplained_variance_before": 0.08979588398266314,
+      "unexplained_variance_after": 0.03991734204277064,
+      "reading": "the residuals of the four graphs are positively correlated image by image, so the remainder is a property of the content and not fit noise; a per-image term estimated on three graphs and applied unchanged to the fourth, which never entered its estimation, cuts the unexplained variance from 9.0% to 4.0% while adding no per-graph parameter"
+    }
+  },
+  "held_out_prediction": {
+    "n_held_out_cells": 24,
+    "held_out_description": "every (dataset, configuration, seed) cell of adapted Set5 and adapted Urban100; the floor was fitted only on the locked DIV2K images of seed 42",
+    "floor_predictor": {
+      "mean_abs_error_db": 0.008389644673298205,
+      "median_abs_error_db": 0.005961748170877357,
+      "max_abs_error_db": 0.038474723904052155
+    },
+    "db_loss_transfer_predictor": {
+      "mean_abs_error_db": 0.01912280208333339,
+      "max_abs_error_db": 0.04698905000000053
+    },
+    "accuracy_gain_factor": 2.2793339680041154,
+    "per_dataset": {
+      "Set5": {
+        "mean_abs_error_floor_db": 0.012725939046856816,
+        "max_abs_error_floor_db": 0.038474723904052155,
+        "mean_abs_error_db_loss_transfer_db": 0.008376329999999635
+      },
+      "Urban100": {
+        "mean_abs_error_floor_db": 0.004053350299739596,
+        "max_abs_error_floor_db": 0.012639143587882984,
+        "mean_abs_error_db_loss_transfer_db": 0.029869274166667143
+      }
+    }
+  },
+  "calibration_size_transfer": {
+    "5": {
+      "mean_abs_error_db": 0.007848113998256797,
+      "p95_of_draws_db": 0.01228201047930525,
+      "n_draws": 500
+    },
+    "10": {
+      "mean_abs_error_db": 0.007866836349825051,
+      "p95_of_draws_db": 0.013518683835046721,
+      "n_draws": 500
+    },
+    "20": {
+      "mean_abs_error_db": 0.008022518535593744,
+      "p95_of_draws_db": 0.01256712570619672,
+      "n_draws": 500
+    },
+    "50": {
+      "mean_abs_error_db": 0.008300398781809356,
+      "p95_of_draws_db": 0.010240955355489521,
+      "n_draws": 500
+    }
+  },
+  "fitted_eps": {
+    "B1": 4.388000581795052e-06,
+    "B2": 5.359492110875854e-06,
+    "Baseline": 9.59430119606565e-06,
+    "GlobalSkip": 8.3186417718391e-06
+  }
+}

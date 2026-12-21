@@ -1,0 +1,17 @@
+{
+  "model": "TitanV12_DepthB1_FreshControl",
+  "seed": 2026,
+  "soc": "SM8450",
+  "device": "Samsung Galaxy S22 (Family)",
+  "model_sha256": "a50b173fd1f38573c16fe60d12c6e07556ff624aedf8798a1ab870fb5573c2b8",
+  "aihub_model_id": "mnwe89gvr",
+  "options": "",
+  "state": "profile_collected",
+  "created_utc": "2026-11-14T10:27:57.644785+00:00",
+  "job_id": "jgnwoo2kg",
+  "job_url": "https://workbench.aihub.qualcomm.com/jobs/jgnwoo2kg/",
+  "submitted_utc": "2026-11-14T10:27:58.325124+00:00",
+  "raw_profile_sha256": "43f605bfd3219637240c6d60530bba035e7faea047812a314a9b3c72d0aafdfe",
+  "raw_profile_path": "results/controlled_search/multi_seed_experiments/aihub_multiseed_v1/SM8450/TitanV12_DepthB1_FreshControl/seed_2026/profiler_raw_sm8450.json",
+  "collected_utc": "2026-11-15T14:46:54.724044+00:00"
+}

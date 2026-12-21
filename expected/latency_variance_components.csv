@@ -1,0 +1,6 @@
+component,share_of_log_latency_variance
+device,0.6641
+configuration,0.2948
+configuration x device,0.9757
+profiling job (seed) within cell,0.0015
+sample to sample,0.0228

@@ -1,0 +1,5 @@
+model,params,n_profiles,latency_sm8650_ms,inference_peak_mib,first_load_peak_mib,first_load_s,warm_load_ms,warm_load_peak_mib
+B1,20992,10,44.42,257.4,510.4,9.78,246.4,272.6
+B2,38528,10,45.12,264.5,564.8,10.96,254.5,291.7
+Baseline,143744,10,65.12,291.2,927.0,18.67,314.0,380.5
+GlobalSkip,143744,10,65.96,301.9,937.8,19.51,307.0,354.3

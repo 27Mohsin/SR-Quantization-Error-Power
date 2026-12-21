@@ -1,0 +1,15 @@
+factor,axis,axis_label,unit,n_readings,pooled_effect,n_sign_reversed,sign_error_rate_pct,median_magnitude_error_pct
+global_skip,fp32_psnr_single_seed,"FP32 PSNR, one retraining per arm","one (evaluation set, seed) reading",9,-0.000340,3,33.333333,450.207038
+global_skip,int8_psnr_single_seed,"INT8 PSNR, one retraining per arm","one (evaluation set, seed) reading",9,0.008394,3,33.333333,51.716334
+global_skip,latency_SM8450_single_job,"mean latency, SM8450, one job per arm","one (job, job) reading",100,-19.036190,0,0.000000,17.563494
+global_skip,latency_SM8550_single_job,"mean latency, SM8550, one job per arm","one (job, job) reading",100,-12.531770,0,0.000000,4.817556
+global_skip,latency_SM8650_single_job,"mean latency, SM8650, one job per arm","one (job, job) reading",100,1.060294,11,11.000000,39.715022
+global_skip,latency_SM8750_single_job,"mean latency, SM8750, one job per arm","one (job, job) reading",100,1.888686,9,9.000000,54.897691
+global_skip,latency_SM8850_single_job,"mean latency, SM8850, one job per arm","one (job, job) reading",100,0.132262,43,43.000000,310.635708
+depth_b1_b2,fp32_psnr_single_seed,"FP32 PSNR, one retraining per arm","one (evaluation set, seed) reading",9,-0.002537,4,44.444444,102.031252
+depth_b1_b2,int8_psnr_single_seed,"INT8 PSNR, one retraining per arm","one (evaluation set, seed) reading",9,-0.005977,1,11.111111,62.967676
+depth_b1_b2,latency_SM8450_single_job,"mean latency, SM8450, one job per arm","one (job, job) reading",100,4.598235,0,0.000000,22.128708
+depth_b1_b2,latency_SM8550_single_job,"mean latency, SM8550, one job per arm","one (job, job) reading",100,2.166706,0,0.000000,30.911162
+depth_b1_b2,latency_SM8650_single_job,"mean latency, SM8650, one job per arm","one (job, job) reading",100,1.144034,9,9.000000,40.447312
+depth_b1_b2,latency_SM8750_single_job,"mean latency, SM8750, one job per arm","one (job, job) reading",100,1.784365,5,5.000000,53.084431
+depth_b1_b2,latency_SM8850_single_job,"mean latency, SM8850, one job per arm","one (job, job) reading",100,0.117631,48,48.000000,419.561170

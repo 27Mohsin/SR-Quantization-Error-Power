@@ -1,0 +1,223 @@
+{
+  "inputs": {
+    "graph_audits": "reproducibility_package/*/checkpoints_metadata",
+    "eps_estimator": "moment estimator on locked-protocol DIV2K set means",
+    "n_configurations": 4,
+    "cost": "one graph inspection per candidate; no evaluation image, no forward pass"
+  },
+  "features": {
+    "B1": {
+      "total_operators": 16,
+      "int8_tensors": 24,
+      "arithmetic_operators": 8,
+      "convolutions": 5,
+      "parameters": 20992
+    },
+    "B2": {
+      "total_operators": 21,
+      "int8_tensors": 32,
+      "arithmetic_operators": 13,
+      "convolutions": 8,
+      "parameters": 38528
+    },
+    "Baseline": {
+      "total_operators": 51,
+      "int8_tensors": 80,
+      "arithmetic_operators": 43,
+      "convolutions": 26,
+      "parameters": 143744
+    },
+    "GlobalSkip": {
+      "total_operators": 52,
+      "int8_tensors": 81,
+      "arithmetic_operators": 44,
+      "convolutions": 26,
+      "parameters": 143744
+    }
+  },
+  "fits": [
+    {
+      "feature": "int8_tensors",
+      "falsifiable_out_of_sample": false,
+      "exponent": 0.7279698542880374,
+      "exponent_stderr": 0.06918747903873768,
+      "intercept": -14.207248354401589,
+      "r2": 0.9822547406125169,
+      "p_value": 0.008912344637207692,
+      "mean_abs_error_pct": 4.915382614043356,
+      "max_abs_error_pct": 7.049762704520705,
+      "feature_range_factor": 3.375
+    },
+    {
+      "feature": "total_operators",
+      "falsifiable_out_of_sample": true,
+      "exponent": 0.7517801659767872,
+      "exponent_stderr": 0.07301132138154176,
+      "intercept": -13.975757237696818,
+      "r2": 0.9814854755116789,
+      "p_value": 0.009300512005946948,
+      "mean_abs_error_pct": 4.928981861301544,
+      "max_abs_error_pct": 7.293311707226312,
+      "feature_range_factor": 3.25
+    },
+    {
+      "feature": "convolutions",
+      "falsifiable_out_of_sample": false,
+      "exponent": 0.5429833421127476,
+      "exponent_stderr": 0.05777628404641001,
+      "intercept": -12.786172340260286,
+      "r2": 0.9778572450747446,
+      "p_value": 0.011133353239808904,
+      "mean_abs_error_pct": 5.83801951986821,
+      "max_abs_error_pct": 7.032577354328407,
+      "feature_range_factor": 5.2
+    },
+    {
+      "feature": "arithmetic_operators",
+      "falsifiable_out_of_sample": false,
+      "exponent": 0.5281994579634862,
+      "exponent_stderr": 0.05980542565161257,
+      "intercept": -13.010535125869696,
+      "r2": 0.9750011296842868,
+      "p_value": 0.012578545055715989,
+      "mean_abs_error_pct": 6.17039677320803,
+      "max_abs_error_pct": 7.661786740864791,
+      "feature_range_factor": 5.5
+    },
+    {
+      "feature": "parameters",
+      "falsifiable_out_of_sample": false,
+      "exponent": 0.46895031511414476,
+      "exponent_stderr": 0.05653295446960027,
+      "intercept": -16.590118133145396,
+      "r2": 0.9717553221964254,
+      "p_value": 0.014223492775149674,
+      "mean_abs_error_pct": 6.585837735766192,
+      "max_abs_error_pct": 8.331419300237046,
+      "feature_range_factor": 6.847560975609756
+    }
+  ],
+  "headline_feature": {
+    "feature": "total_operators",
+    "falsifiable_out_of_sample": true,
+    "exponent": 0.7517801659767872,
+    "exponent_stderr": 0.07301132138154176,
+    "intercept": -13.975757237696818,
+    "r2": 0.9814854755116789,
+    "p_value": 0.009300512005946948,
+    "mean_abs_error_pct": 4.928981861301544,
+    "max_abs_error_pct": 7.293311707226312,
+    "feature_range_factor": 3.25
+  },
+  "best_in_sample_feature": {
+    "feature": "int8_tensors",
+    "falsifiable_out_of_sample": false,
+    "exponent": 0.7279698542880374,
+    "exponent_stderr": 0.06918747903873768,
+    "intercept": -14.207248354401589,
+    "r2": 0.9822547406125169,
+    "p_value": 0.008912344637207692,
+    "mean_abs_error_pct": 4.915382614043356,
+    "max_abs_error_pct": 7.049762704520705,
+    "feature_range_factor": 3.375
+  },
+  "headline_feature_choice": "the compiled operator count, because it is the only structural count the archived sweep also records and so the only one falsifiable out of sample",
+  "leave_one_out": [
+    {
+      "held_out": "B1",
+      "exponent_from_other_three": 0.7890244002319743,
+      "predicted_eps": 6.580247656623151e-06,
+      "measured_eps": 7.0083620602613e-06,
+      "abs_error_pct": 6.108622813105447
+    },
+    {
+      "held_out": "B2",
+      "exponent_from_other_three": 0.7342478685369253,
+      "predicted_eps": 8.567322298657582e-06,
+      "measured_eps": 8.142356737104522e-06,
+      "abs_error_pct": 5.219196054337712
+    },
+    {
+      "held_out": "Baseline",
+      "exponent_from_other_three": 0.6846065813456671,
+      "predicted_eps": 1.5256245712561245e-05,
+      "measured_eps": 1.766086921133686e-05,
+      "abs_error_pct": 13.615544455943532
+    },
+    {
+      "held_out": "GlobalSkip",
+      "exponent_from_other_three": 0.8159408056064632,
+      "predicted_eps": 1.7772297066732587e-05,
+      "measured_eps": 1.5533549471818826e-05,
+      "abs_error_pct": 14.41233762428431
+    }
+  ],
+  "class_separation": {
+    "feature": "total_operators",
+    "eps_max_compact": 8.142356737104528e-06,
+    "eps_min_large": 1.5533549471818823e-05,
+    "eps_separates": true,
+    "eps_separation_factor": 1.9077461198712655,
+    "count_max_compact": 21,
+    "count_min_large": 51,
+    "count_separates": true
+  },
+  "archived_falsification": {
+    "parameters_held_fixed": 143744,
+    "operator_count_ratio_c0_to_c3": 1.0588235294117647,
+    "predicted_eps_ratio_c0_to_c3": 1.0439071636958936,
+    "measured_eps_ratio_c0_to_c3": 9.474137969410743,
+    "underprediction_factor": 9.075651838491172,
+    "mean_abs_error_pct": 56.810946995277156,
+    "max_abs_error_pct": 88.98150768897003
+  },
+  "archived_rows": [
+    {
+      "config": "C0",
+      "n_skips": 0,
+      "total_operators": 51,
+      "measured_eps": 2.225509399070519e-05,
+      "predicted_eps": 2.225509399070519e-05,
+      "abs_error_pct": 0.0
+    },
+    {
+      "config": "C1",
+      "n_skips": 1,
+      "total_operators": 52,
+      "measured_eps": 5.4804998778882285e-05,
+      "predicted_eps": 2.258235970841438e-05,
+      "abs_error_pct": 58.79507305615357
+    },
+    {
+      "config": "C2",
+      "n_skips": 2,
+      "total_operators": 53,
+      "measured_eps": 0.00011156819783354359,
+      "predicted_eps": 2.2908066851707758e-05,
+      "abs_error_pct": 79.46720723598503
+    },
+    {
+      "config": "C3",
+      "n_skips": 3,
+      "total_operators": 54,
+      "measured_eps": 0.00021084783099014487,
+      "predicted_eps": 2.323225204562258e-05,
+      "abs_error_pct": 88.98150768897003
+    }
+  ],
+  "placement_sign": {
+    "feature": "total_operators",
+    "parameters_equal": true,
+    "count_global_skip": 52,
+    "count_baseline": 51,
+    "predicted_eps_ratio": 1.0147052049227863,
+    "measured_eps_ratio": 0.8795461472444129,
+    "predicted_sign": 1,
+    "measured_sign": -1
+  },
+  "verdict": {
+    "free_proxy_recovers_scale": true,
+    "free_proxy_recovers_placement": false,
+    "statement": "the compiled operator count buys the scale term of eps for free and is blind to placement"
+  }
+}

@@ -1,0 +1,13 @@
+dataset,level,contrast,n,mean_difference,ci95_low,ci95_high,p_holm,resolved
+Set5,seed,B1-B2,3,-0.01315,-0.02077,-0.00554,0.0352,True
+Set5,seed,GlobalSkip-Baseline,3,-0.01644,-0.04418,+0.01131,0.126,False
+Set5,seed,B1-Baseline,3,-0.05597,-0.07262,-0.03932,0.019,True
+Set5,seed,B2-Baseline,3,-0.04281,-0.05821,-0.02741,0.0207,True
+Urban100,seed,B1-B2,3,-0.00143,-0.00399,+0.00112,0.275,False
+Urban100,seed,GlobalSkip-Baseline,3,-0.00293,-0.00886,+0.00301,0.275,False
+Urban100,seed,B1-Baseline,3,-0.00619,-0.00714,-0.00523,0.00518,True
+Urban100,seed,B2-Baseline,3,-0.00475,-0.00686,-0.00265,0.0313,True
+Urban100,image,B1-B2,100,-0.00030,-0.00066,+0.00005,0.0955,False
+Urban100,image,GlobalSkip-Baseline,100,-0.00179,-0.00232,-0.00127,2.16e-09,True
+Urban100,image,B1-Baseline,100,-0.00582,-0.00737,-0.00427,1.16e-10,True
+Urban100,image,B2-Baseline,100,-0.00552,-0.00679,-0.00424,5.3e-13,True

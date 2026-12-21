@@ -1,0 +1,7 @@
+dataset,metric,deployed_ordering,eps_screen_ordering,fp32_screen_ordering,tau_eps_screen,tau_fp32_screen
+Set5,INT8 PSNR,B1|B2|GlobalSkip|Baseline,B1|B2|GlobalSkip|Baseline,Baseline|GlobalSkip|B2|B1,+1.0000,-1.0000
+Set5,INT8 SSIM,B1|B2|GlobalSkip|Baseline,B1|B2|GlobalSkip|Baseline,Baseline|B1|GlobalSkip|B2,+1.0000,-0.3333
+Set5,INT8 LPIPS,B1|B2|GlobalSkip|Baseline,B1|B2|GlobalSkip|Baseline,Baseline|B2|B1|GlobalSkip,+1.0000,-0.3333
+Urban100,INT8 PSNR,B1|B2|GlobalSkip|Baseline,B1|B2|GlobalSkip|Baseline,B1|GlobalSkip|Baseline|B2,+1.0000,+0.3333
+Urban100,INT8 SSIM,B1|B2|GlobalSkip|Baseline,B1|B2|GlobalSkip|Baseline,B1|GlobalSkip|Baseline|B2,+1.0000,+0.3333
+Urban100,INT8 LPIPS,GlobalSkip|B1|B2|Baseline,B1|B2|GlobalSkip|Baseline,GlobalSkip|Baseline|B2|B1,+0.3333,+0.0000

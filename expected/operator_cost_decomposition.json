@@ -1,0 +1,283 @@
+{
+  "protocol": {
+    "n_profiles": 40,
+    "models": [
+      "B1",
+      "B2",
+      "Baseline",
+      "GlobalSkip"
+    ],
+    "socs": [
+      "SM8450",
+      "SM8550",
+      "SM8650",
+      "SM8750",
+      "SM8850"
+    ],
+    "proxy_socs": [
+      "SM8750",
+      "SM8850"
+    ],
+    "classes": {
+      "convolution": [
+        "CONV_2D",
+        "DEPTHWISE_CONV_2D",
+        "FULLY_CONNECTED",
+        "TRANSPOSE_CONV"
+      ],
+      "resize": [
+        "RESIZE_BILINEAR",
+        "RESIZE_NEAREST_NEIGHBOR"
+      ],
+      "layout": [
+        "DEPTH_TO_SPACE",
+        "PAD",
+        "RESHAPE",
+        "SPACE_TO_DEPTH",
+        "TRANSPOSE"
+      ],
+      "elementwise": "all remaining operator types",
+      "cpu_island": "every operator whose compute unit is not NPU"
+    },
+    "caution": "Profiler per-operator times are internal operator accounting and do not sum to end-to-end job latency. Shares, not microseconds, are the comparable quantity, and the Amdahl ceilings below are upper bounds on operator-time removal, not predicted speedups.",
+    "mean_profiled_over_estimated": 2.636886485668623
+  },
+  "overall_class_shares": {
+    "convolution": {
+      "mean_share_pct": 7.532594584483138,
+      "min_share_pct": 2.8258702957285613,
+      "max_share_pct": 22.82478341805685,
+      "amdahl_ceiling_mean": 1.0814621601053283
+    },
+    "resize": {
+      "mean_share_pct": 62.52817251401336,
+      "min_share_pct": 46.14582587527744,
+      "max_share_pct": 78.39196917536641,
+      "amdahl_ceiling_mean": 2.668671551644954
+    },
+    "elementwise": {
+      "mean_share_pct": 20.195977366753134,
+      "min_share_pct": 7.56714900127814,
+      "max_share_pct": 33.915002481958076,
+      "amdahl_ceiling_mean": 1.2530696661691758
+    },
+    "layout": {
+      "mean_share_pct": 9.743255534750357,
+      "min_share_pct": 6.417648648277315,
+      "max_share_pct": 14.920724801812005,
+      "amdahl_ceiling_mean": 1.1079504428447635
+    },
+    "cpu_island": {
+      "mean_share_pct": 5.159142813782199,
+      "min_share_pct": 3.259242809002868,
+      "max_share_pct": 7.30237825594564,
+      "amdahl_ceiling_mean": 1.054397893132201
+    }
+  },
+  "per_model_class_shares": {
+    "B1": {
+      "convolution": 3.6017845008092566,
+      "resize": 76.44400986126477,
+      "elementwise": 8.163554528317151,
+      "layout": 11.790651109608813,
+      "cpu_island": 6.186647830576215,
+      "params": 20992,
+      "resize_over_convolution": 21.22392659641052
+    },
+    "B2": {
+      "convolution": 4.191624953997326,
+      "resize": 72.1281374728216,
+      "elementwise": 12.57847276439355,
+      "layout": 11.101764808787522,
+      "cpu_island": 5.822653179632912,
+      "params": 38528,
+      "resize_over_convolution": 17.20767918514201
+    },
+    "Baseline": {
+      "convolution": 12.742696620024033,
+      "resize": 50.79566189149092,
+      "elementwise": 28.551611498707636,
+      "layout": 7.910029989777405,
+      "cpu_island": 4.182340913591626,
+      "params": 143744,
+      "resize_over_convolution": 3.9862568658873965
+    },
+    "GlobalSkip": {
+      "convolution": 9.594272263101931,
+      "resize": 50.744880830476184,
+      "elementwise": 31.490270675594207,
+      "layout": 8.170576230827685,
+      "cpu_island": 4.444929331328042,
+      "params": 143744,
+      "resize_over_convolution": 5.2890807597396465
+    }
+  },
+  "per_model_per_soc_class_shares": {
+    "B1|SM8450": {
+      "convolution": 3.3155498453875607,
+      "resize": 77.9804355391223,
+      "elementwise": 8.131232417846983,
+      "layout": 10.572782197643159,
+      "cpu_island": 5.829381674629408,
+      "n_profiles": 2
+    },
+    "B1|SM8550": {
+      "convolution": 3.894469168648479,
+      "resize": 77.25326505835721,
+      "elementwise": 8.47472772659918,
+      "layout": 10.377538046395117,
+      "cpu_island": 5.259845348799,
+      "n_profiles": 2
+    },
+    "B1|SM8650": {
+      "convolution": 4.266296856846895,
+      "resize": 75.71294587768786,
+      "elementwise": 8.134820097812241,
+      "layout": 11.885937167653005,
+      "cpu_island": 6.4741106250446325,
+      "n_profiles": 2
+    },
+    "B1|SM8750": {
+      "convolution": 3.0829298329088415,
+      "resize": 78.06590351441872,
+      "elementwise": 7.57088079711159,
+      "layout": 11.280285855560843,
+      "cpu_island": 6.116413371024471,
+      "n_profiles": 2
+    },
+    "B1|SM8850": {
+      "convolution": 3.4496768002545046,
+      "resize": 73.20749931673778,
+      "elementwise": 8.50611160221576,
+      "layout": 14.83671228079195,
+      "cpu_island": 7.253488133383565,
+      "n_profiles": 2
+    },
+    "B2|SM8450": {
+      "convolution": 5.526596577191947,
+      "resize": 71.87930493810035,
+      "elementwise": 12.190582772406657,
+      "layout": 10.403515712301044,
+      "cpu_island": 6.015178918212504,
+      "n_profiles": 2
+    },
+    "B2|SM8550": {
+      "convolution": 4.144274556623591,
+      "resize": 73.37117781620361,
+      "elementwise": 12.67913106471444,
+      "layout": 9.805416562458365,
+      "cpu_island": 4.968443312464959,
+      "n_profiles": 2
+    },
+    "B2|SM8650": {
+      "convolution": 4.442625794034333,
+      "resize": 72.16436808694964,
+      "elementwise": 11.990581546539168,
+      "layout": 11.402424572476864,
+      "cpu_island": 6.2748901426192445,
+      "n_profiles": 2
+    },
+    "B2|SM8750": {
+      "convolution": 2.826373645384021,
+      "resize": 73.64123447171781,
+      "elementwise": 12.390390767561422,
+      "layout": 11.142001115336738,
+      "cpu_island": 6.223112962638698,
+      "n_profiles": 2
+    },
+    "B2|SM8850": {
+      "convolution": 4.018254196752737,
+      "resize": 69.58460205113659,
+      "elementwise": 13.64167767074607,
+      "layout": 12.755466081364604,
+      "cpu_island": 5.631640562229155,
+      "n_profiles": 2
+    },
+    "Baseline|SM8450": {
+      "convolution": 22.545841979464555,
+      "resize": 46.6242133667643,
+      "elementwise": 24.097412661557737,
+      "layout": 6.732531992213405,
+      "cpu_island": 3.853727148589563,
+      "n_profiles": 2
+    },
+    "Baseline|SM8550": {
+      "convolution": 17.509970308263647,
+      "resize": 49.41982550146517,
+      "elementwise": 26.599418780731504,
+      "layout": 6.470785409539676,
+      "cpu_island": 3.2733995125521584,
+      "n_profiles": 2
+    },
+    "Baseline|SM8650": {
+      "convolution": 9.823352639050578,
+      "resize": 51.786320282995234,
+      "elementwise": 30.212833856882067,
+      "layout": 8.177493221072123,
+      "cpu_island": 4.456116088926696,
+      "n_profiles": 2
+    },
+    "Baseline|SM8750": {
+      "convolution": 7.015676960238433,
+      "resize": 55.49769054083447,
+      "elementwise": 29.239172423447016,
+      "layout": 8.247460075480085,
+      "cpu_island": 4.559334367752841,
+      "n_profiles": 2
+    },
+    "Baseline|SM8850": {
+      "convolution": 6.81864121310296,
+      "resize": 50.65025976539543,
+      "elementwise": 32.60921977091987,
+      "layout": 9.921879250581735,
+      "cpu_island": 4.769127450136872,
+      "n_profiles": 2
+    },
+    "GlobalSkip|SM8450": {
+      "convolution": 13.632394949175925,
+      "resize": 48.61908371975568,
+      "elementwise": 29.2910713215475,
+      "layout": 8.45745000952089,
+      "cpu_island": 5.458212951769497,
+      "n_profiles": 2
+    },
+    "GlobalSkip|SM8550": {
+      "convolution": 9.489249917830207,
+      "resize": 51.55667638929745,
+      "elementwise": 32.09753223513417,
+      "layout": 6.8565414577381825,
+      "cpu_island": 3.468948609679818,
+      "n_profiles": 2
+    },
+    "GlobalSkip|SM8650": {
+      "convolution": 10.386511231787905,
+      "resize": 50.12065670626263,
+      "elementwise": 31.602660069838564,
+      "layout": 7.890171992110903,
+      "cpu_island": 4.277995624227792,
+      "n_profiles": 2
+    },
+    "GlobalSkip|SM8750": {
+      "convolution": 7.2684182073877,
+      "resize": 54.05701887994407,
+      "elementwise": 30.642410176189834,
+      "layout": 8.032152736478402,
+      "cpu_island": 4.4593351749792065,
+      "n_profiles": 2
+    },
+    "GlobalSkip|SM8850": {
+      "convolution": 7.194787009327921,
+      "resize": 49.37096845712108,
+      "elementwise": 33.817679575260954,
+      "layout": 9.616564958290043,
+      "cpu_island": 4.560154295983898,
+      "n_profiles": 2
+    }
+  },
+  "amdahl_ceilings": {
+    "remove_cpu_island": 1.054397893132201,
+    "free_all_convolutions": 1.0814621601053283,
+    "free_resize": 2.668671551644954,
+    "free_resize_and_cpu_island": 3.0947598757097574
+  }
+}

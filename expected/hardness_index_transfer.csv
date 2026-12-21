@@ -1,0 +1,5 @@
+model,r2_floor_only,r2_with_index,mae_floor_only_mdb,mae_with_index_mdb
+B1,0.8466,0.9490,6.20,5.60
+B2,0.8764,0.9376,8.16,9.09
+Baseline,0.9627,0.9575,8.13,8.06
+GlobalSkip,0.9108,0.9556,13.25,10.98

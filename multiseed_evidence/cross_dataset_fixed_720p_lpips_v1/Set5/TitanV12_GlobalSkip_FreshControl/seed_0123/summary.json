@@ -1,0 +1,16 @@
+{
+  "dataset": "Set5",
+  "model": "TitanV12_GlobalSkip_FreshControl",
+  "seed": 123,
+  "num_images": 5,
+  "protocol": "fixed_720p_resized_bicubic_RGB_shave3",
+  "metric": "LPIPS_alex_v0.1",
+  "lower_is_better": true,
+  "standard_native_benchmark": false,
+  "mean_fp32_lpips": 0.23902052342891694,
+  "mean_int8_lpips": 0.29299492239952085,
+  "checkpoint_sha256": "00ec44eb4cd2eac8424817cc6bc6f2224e0b33fa1b7f58c972d7377b05691180",
+  "tflite_sha256": "2a4ac05de6e8a9a6366de1890935ed0ff2919df0bd490f5f69ac7188432239a7",
+  "source_psnr_ssim_csv_sha256": "5405e7c22dbcbf9cf07f64f59cfec7ba72976cfc608f8a444099a0ce716da60e",
+  "lpips_csv_sha256": "87ae37f45804b96e441bb5214aa2735c2f204e290bbce5aaa53c6ead495dd38e"
+}

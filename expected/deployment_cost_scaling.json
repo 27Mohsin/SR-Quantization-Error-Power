@@ -1,0 +1,326 @@
+{
+  "memory_and_load": {
+    "per_model": {
+      "B1": {
+        "n_profiles": 10,
+        "params": 20992,
+        "inference_peak_mib": 257.402734375,
+        "inference_peak_mib_sd": 26.291964550718767,
+        "first_load_peak_mib": 510.4296875,
+        "first_load_s": 9.783611800000001,
+        "warm_load_ms": 246.4363,
+        "warm_load_peak_mib": 272.607421875,
+        "bytes_of_inference_peak_per_parameter": 12857.580487804878,
+        "latency_sm8650_ms": 44.423235000000005
+      },
+      "B2": {
+        "n_profiles": 10,
+        "params": 38528,
+        "inference_peak_mib": 264.486328125,
+        "inference_peak_mib_sd": 48.715202140915544,
+        "first_load_peak_mib": 564.830859375,
+        "first_load_s": 10.9633423,
+        "warm_load_ms": 254.5401,
+        "warm_load_peak_mib": 291.66875,
+        "bytes_of_inference_peak_per_parameter": 7198.24584717608,
+        "latency_sm8650_ms": 45.11541
+      },
+      "Baseline": {
+        "n_profiles": 10,
+        "params": 143744,
+        "inference_peak_mib": 291.2296875,
+        "inference_peak_mib_sd": 65.01910244374388,
+        "first_load_peak_mib": 926.952734375,
+        "first_load_s": 18.672754899999997,
+        "warm_load_ms": 313.9653,
+        "warm_load_peak_mib": 380.516015625,
+        "bytes_of_inference_peak_per_parameter": 2124.446660730187,
+        "latency_sm8650_ms": 65.12078500000001
+      },
+      "GlobalSkip": {
+        "n_profiles": 10,
+        "params": 143744,
+        "inference_peak_mib": 301.928125,
+        "inference_peak_mib_sd": 73.57002276042319,
+        "first_load_peak_mib": 937.819921875,
+        "first_load_s": 19.5131428,
+        "warm_load_ms": 306.981,
+        "warm_load_peak_mib": 354.325,
+        "bytes_of_inference_peak_per_parameter": 2202.4890471950134,
+        "latency_sm8650_ms": 65.961355
+      }
+    },
+    "power_laws": {
+      "latency_sm8650_ms": {
+        "exponent_in_parameter_count": 0.21167249827216458,
+        "r2": 0.9246196533599373
+      },
+      "inference_peak_memory": {
+        "exponent_in_parameter_count": 0.06562261065770662,
+        "r2": 0.9894110926398937
+      },
+      "first_load_peak_memory": {
+        "exponent_in_parameter_count": 0.32076661908334275,
+        "r2": 0.9762968006403776
+      },
+      "first_load_time": {
+        "exponent_in_parameter_count": 0.34698400995249584,
+        "r2": 0.9782252061190455
+      },
+      "warm_load_time": {
+        "exponent_in_parameter_count": 0.13126830824617788,
+        "r2": 0.9641507428528567
+      },
+      "_what_a_param_reduction_buys": {
+        "parameter_ratio_baseline_over_b1": 6.847560975609756,
+        "latency_ratio": 1.4659172165196885,
+        "inference_peak_ratio": 1.1314164482639832,
+        "first_load_peak_ratio": 1.8160243361138746,
+        "first_load_time_ratio": 1.908574796477513
+      }
+    }
+  },
+  "oom_boundary_extrapolation": {
+    "method": "first-load peak memory power law fitted on 20,992-143,744 parameters",
+    "exponent": 0.32076661908334275,
+    "caution": "An extrapolation across one to two orders of magnitude in parameter count, offered as a screening heuristic and not as a measurement.",
+    "points": [
+      {
+        "params": 1917215,
+        "full_frame_profiles_succeeded_of_5": 4,
+        "extrapolated_first_load_peak_gib": 2.0780026229855353
+      },
+      {
+        "params": 3493843,
+        "full_frame_profiles_succeeded_of_5": 1,
+        "extrapolated_first_load_peak_gib": 2.5191168849358148
+      },
+      {
+        "params": 6647099,
+        "full_frame_profiles_succeeded_of_5": 0,
+        "extrapolated_first_load_peak_gib": 3.0963329993923265
+      },
+      {
+        "params": 9800355,
+        "full_frame_profiles_succeeded_of_5": 0,
+        "extrapolated_first_load_peak_gib": 3.50696968722843
+      },
+      {
+        "params": 12953611,
+        "full_frame_profiles_succeeded_of_5": 0,
+        "extrapolated_first_load_peak_gib": 3.8352403080313144
+      }
+    ]
+  },
+  "device_generation_transfer": {
+    "speedup": {
+      "per_model_oldest_over_newest": {
+        "B1": 2.1036528082081545,
+        "B2": 2.197348843177593,
+        "Baseline": 2.886516871279445,
+        "GlobalSkip": 2.2987488687790307
+      }
+    },
+    "pair_ratio_drift": {
+      "B1/Baseline": {
+        "ratio_by_soc": {
+          "SM8450": 0.5222356162380175,
+          "SM8550": 0.5975406043376723,
+          "SM8650": 0.682166761349698,
+          "SM8750": 0.6758342641165969,
+          "SM8850": 0.7165830365030917
+        },
+        "drift_pct_oldest_to_newest": 37.21450897299528,
+        "crosses_unity": false
+      },
+      "B2/Baseline": {
+        "ratio_by_soc": {
+          "SM8450": 0.5509061676349355,
+          "SM8550": 0.6220865605470393,
+          "SM8650": 0.6927958561924582,
+          "SM8750": 0.7618182866038175,
+          "SM8850": 0.7236902562410392
+        },
+        "drift_pct_oldest_to_newest": 31.363614850760058,
+        "crosses_unity": false
+      },
+      "GlobalSkip/Baseline": {
+        "ratio_by_soc": {
+          "SM8450": 0.8302654358115641,
+          "SM8550": 0.8825674110485788,
+          "SM8650": 1.0129078603705404,
+          "SM8750": 1.0344141705841727,
+          "SM8850": 1.042556331689764
+        },
+        "drift_pct_oldest_to_newest": 25.569039336280532,
+        "crosses_unity": true
+      },
+      "B1/B2": {
+        "ratio_by_soc": {
+          "SM8450": 0.9479574688372034,
+          "SM8550": 0.9605425389872075,
+          "SM8650": 0.984657681266778,
+          "SM8750": 0.8871331602309823,
+          "SM8850": 0.99017919658769
+        },
+        "drift_pct_oldest_to_newest": 4.453968573323991,
+        "crosses_unity": false
+      }
+    }
+  },
+  "ranking_transfer_across_targets": {
+    "source": "three-seed median latency and derived score, 5 targets",
+    "kendall_w_score_ranks": 0.84,
+    "kendall_w_latency_ranks": 0.808,
+    "pairs_whose_latency_order_reverses": [
+      {
+        "pair": "B1 vs B2",
+        "sign_by_soc": {
+          "SM8450": -1.0,
+          "SM8550": -1.0,
+          "SM8650": 1.0,
+          "SM8750": -1.0,
+          "SM8850": 1.0
+        }
+      },
+      {
+        "pair": "Baseline vs GlobalSkip",
+        "sign_by_soc": {
+          "SM8450": 1.0,
+          "SM8550": 1.0,
+          "SM8650": -1.0,
+          "SM8750": -1.0,
+          "SM8850": -1.0
+        }
+      }
+    ],
+    "n_pairs": 6
+  },
+  "capacity_efficiency": {
+    "score_definition": "S = 100 * 2^(2*(PSNR_INT8 - 30)) / t_ms",
+    "iso_score_latency_factor_per_db": 4.0,
+    "width": {
+      "variable": "channels",
+      "range": [
+        16,
+        128
+      ],
+      "mean_latency_factor": 4.816786356368173,
+      "latency_doublings": 2.268070936081107,
+      "fp32_gain_db": 0.7126999999999981,
+      "int8_gain_db": 0.4843000000000046,
+      "fp32_db_per_latency_doubling": 0.31423179436858306,
+      "int8_db_per_latency_doubling": 0.21352947665596553,
+      "score_permitted_latency_factor": 1.9569406464138557,
+      "score_efficiency": 0.4062751597497417,
+      "score_positive": false,
+      "latency_power_law_by_soc": {
+        "SM8450": {
+          "exponent": 0.6636452446584501,
+          "r2": 0.9256953760096533
+        },
+        "SM8550": {
+          "exponent": 0.655004503828205,
+          "r2": 0.855672779228348
+        },
+        "SM8650": {
+          "exponent": 0.7111921471184455,
+          "r2": 0.8506940134668728
+        },
+        "SM8750": {
+          "exponent": 0.6709434829425166,
+          "r2": 0.8772271021362129
+        },
+        "SM8850": {
+          "exponent": 0.7397729139153798,
+          "r2": 0.8314862257772991
+        }
+      },
+      "label": "archived width sweep, 16 to 128 channels"
+    },
+    "depth": {
+      "variable": "blocks",
+      "range": [
+        2,
+        20
+      ],
+      "mean_latency_factor": 2.305839807288991,
+      "latency_doublings": 1.2052922886802944,
+      "fp32_gain_db": 0.5361000000000047,
+      "int8_gain_db": 0.17430000000000234,
+      "fp32_db_per_latency_doubling": 0.4447883762593341,
+      "int8_db_per_latency_doubling": 0.1446122252975234,
+      "score_permitted_latency_factor": 1.2733243858969678,
+      "score_efficiency": 0.5522171930035477,
+      "score_positive": false,
+      "latency_power_law_by_soc": {
+        "SM8450": {
+          "exponent": 0.46248594619767947,
+          "r2": 0.9850879869663973
+        },
+        "SM8550": {
+          "exponent": 0.3380875784937635,
+          "r2": 0.9714439415030904
+        },
+        "SM8650": {
+          "exponent": 0.33498129631974527,
+          "r2": 0.9728790883764565
+        },
+        "SM8750": {
+          "exponent": 0.30567772573589497,
+          "r2": 0.9675938021939459
+        },
+        "SM8850": {
+          "exponent": 0.34950581936092573,
+          "r2": 0.9761501642527872
+        }
+      },
+      "label": "archived depth sweep, 2 to 20 blocks"
+    },
+    "preferred_axis_fp32": "depth",
+    "preferred_axis_int8": "width",
+    "note": "Archived single-seed sweeps, valid within each sweep only. The comparison between the two axes uses the same five targets and the same quality protocol for both sweeps."
+  },
+  "single_vs_repeated_profiling": {
+    "pair": "B1 minus B2, seed 42",
+    "per_soc": [
+      {
+        "soc": "SM8650",
+        "single_job_delta_pct": 8.81232762771966,
+        "single_job_sign": 1.0,
+        "repeated_mean_delta_pct": -2.5034466157515927,
+        "repeated_sign": -1.0,
+        "sign_disagreement": true
+      },
+      {
+        "soc": "SM8550",
+        "single_job_delta_pct": -4.79418032655546,
+        "single_job_sign": -1.0,
+        "repeated_mean_delta_pct": -3.470198251289105,
+        "repeated_sign": -1.0,
+        "sign_disagreement": false
+      },
+      {
+        "soc": "SM8450",
+        "single_job_delta_pct": -6.705020304867286,
+        "single_job_sign": -1.0,
+        "repeated_mean_delta_pct": -6.525440563012557,
+        "repeated_sign": -1.0,
+        "sign_disagreement": false
+      },
+      {
+        "soc": "SM8750",
+        "single_job_delta_pct": -3.560067365269474,
+        "single_job_sign": -1.0
+      },
+      {
+        "soc": "SM8850",
+        "single_job_delta_pct": -4.769351055512127,
+        "single_job_sign": -1.0
+      }
+    ],
+    "targets_with_repeated_audit": 3,
+    "sign_disagreements": 1,
+    "note": "Negative means B1 faster. A single profiling job reversed the ordering of this controlled pair on one of the three audited targets, which is why every latency claim in the manuscript rests on repeated jobs."
+  }
+}

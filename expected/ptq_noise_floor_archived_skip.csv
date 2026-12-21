@@ -1,0 +1,5 @@
+config,n_skips,archived_fp32_psnr_db,archived_drop_db,eps,equivalent_noise_psnr_db,implied_drop_at_locked_scale_db
+C0,0,33.3921,0.2061,2.225509e-05,46.53,0.0758
+C1,1,33.3682,0.4884,5.480500e-05,42.61,0.1842
+C2,2,33.2606,0.9215,1.115682e-04,39.52,0.3671
+C3,3,33.1846,1.5805,2.108478e-04,36.76,0.6696

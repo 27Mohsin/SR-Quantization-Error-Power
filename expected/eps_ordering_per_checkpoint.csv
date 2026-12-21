@@ -1,0 +1,10 @@
+dataset,seed,ordering,exact_match,kendall_tau_vs_reference,class_separated,class_margin_ratio
+DIV2K,42,B1|B2|GlobalSkip|Baseline,1,+1.0000,1,1.908
+DIV2K,123,B1|B2|GlobalSkip|Baseline,1,+1.0000,1,1.346
+DIV2K,2026,B1|B2|Baseline|GlobalSkip,0,+0.6667,1,1.333
+Set5,42,B1|B2|GlobalSkip|Baseline,1,+1.0000,1,1.338
+Set5,123,B2|B1|GlobalSkip|Baseline,0,+0.6667,1,1.165
+Set5,2026,B1|B2|Baseline|GlobalSkip,0,+0.6667,1,1.229
+Urban100,42,B1|B2|GlobalSkip|Baseline,1,+1.0000,1,1.772
+Urban100,123,B2|B1|GlobalSkip|Baseline,0,+0.6667,1,1.071
+Urban100,2026,B1|B2|Baseline|GlobalSkip,0,+0.6667,1,1.333

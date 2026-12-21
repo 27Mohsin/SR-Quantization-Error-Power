@@ -1,0 +1,257 @@
+{
+  "invariant_spread_max": 1.05,
+  "invariant_types": [
+    "RELU",
+    "RESIZE_BILINEAR",
+    "TRANSPOSE"
+  ],
+  "n_operator_types": 8,
+  "ceiling_tightest_configuration": "B1",
+  "ceiling_tightest": 1.105839626927572,
+  "ceiling_loosest_configuration": "Baseline",
+  "ceiling_loosest": 1.8682050224790208,
+  "ceiling_range_over_all_cells": [
+    1.0882468800912224,
+    1.8682050224790208
+  ],
+  "mean_ceiling_oldest_target": 1.4774979664197259,
+  "mean_ceiling_newest_target": 1.3975242784758983,
+  "ceiling_tightens_with_generation": 1,
+  "mean_ceiling_min": 1.3487148379306864,
+  "mean_ceiling_max": 1.4774979664197259,
+  "by_model": {
+    "B1": {
+      "core_share_min": 0.9042902566065268,
+      "core_share_max": 0.918909135688195,
+      "search_ceiling_min": 1.0882468800912224,
+      "search_ceiling_max": 1.105839626927572
+    },
+    "B2": {
+      "core_share_min": 0.8436991504638098,
+      "core_share_max": 0.868432595109391,
+      "search_ceiling_min": 1.1514998465413846,
+      "search_ceiling_max": 1.1852566159990399
+    },
+    "Baseline": {
+      "core_share_min": 0.5352731568364197,
+      "core_share_max": 0.6428168791193107,
+      "search_ceiling_min": 1.5556529899620042,
+      "search_ceiling_max": 1.8682050224790208
+    },
+    "GlobalSkip": {
+      "core_share_min": 0.5676413392858047,
+      "core_share_max": 0.6252111513398017,
+      "search_ceiling_min": 1.5994596351281345,
+      "search_ceiling_max": 1.7616757815034763
+    }
+  },
+  "by_target": {
+    "SM8450": {
+      "generation": 1,
+      "mean_core_share": 0.7149942664354416,
+      "mean_search_ceiling": 1.4774979664197259
+    },
+    "SM8550": {
+      "generation": 2,
+      "mean_core_share": 0.7294193029012477,
+      "mean_search_ceiling": 1.4329182724942648
+    },
+    "SM8650": {
+      "generation": 3,
+      "mean_core_share": 0.7389193627281443,
+      "mean_search_ceiling": 1.4068384614792557
+    },
+    "SM8750": {
+      "generation": 4,
+      "mean_core_share": 0.7638424403141747,
+      "mean_search_ceiling": 1.3487148379306864
+    },
+    "SM8850": {
+      "generation": 5,
+      "mean_core_share": 0.7415756020882143,
+      "mean_search_ceiling": 1.3975242784758983
+    }
+  },
+  "cells": [
+    {
+      "soc": "SM8450",
+      "generation": 1,
+      "model": "B1",
+      "core_cycles": 170187068.0,
+      "total_cycles": 186330068.0,
+      "core_share": 0.9133634191557317,
+      "search_ceiling": 1.0948544456973663
+    },
+    {
+      "soc": "SM8450",
+      "generation": 1,
+      "model": "B2",
+      "core_cycles": 170255655.0,
+      "total_cycles": 201796641.5,
+      "core_share": 0.8436991504638098,
+      "search_ceiling": 1.1852566159990399
+    },
+    {
+      "soc": "SM8450",
+      "generation": 1,
+      "model": "Baseline",
+      "core_cycles": 170256082.0,
+      "total_cycles": 318073267.5,
+      "core_share": 0.5352731568364197,
+      "search_ceiling": 1.8682050224790208
+    },
+    {
+      "soc": "SM8450",
+      "generation": 1,
+      "model": "GlobalSkip",
+      "core_cycles": 170712052.5,
+      "total_cycles": 300739288.5,
+      "core_share": 0.5676413392858047,
+      "search_ceiling": 1.7616757815034763
+    },
+    {
+      "soc": "SM8550",
+      "generation": 2,
+      "model": "B1",
+      "core_cycles": 168298902.0,
+      "total_cycles": 186111595.0,
+      "core_share": 0.9042902566065268,
+      "search_ceiling": 1.105839626927572
+    },
+    {
+      "soc": "SM8550",
+      "generation": 2,
+      "model": "B2",
+      "core_cycles": 168628155.0,
+      "total_cycles": 197031611.0,
+      "core_share": 0.8558431519904692,
+      "search_ceiling": 1.168438396304579
+    },
+    {
+      "soc": "SM8550",
+      "generation": 2,
+      "model": "Baseline",
+      "core_cycles": 169738141.5,
+      "total_cycles": 300125319.5,
+      "core_share": 0.5655575537004968,
+      "search_ceiling": 1.768166640966786
+    },
+    {
+      "soc": "SM8550",
+      "generation": 2,
+      "model": "GlobalSkip",
+      "core_cycles": 168351205.0,
+      "total_cycles": 284383641.0,
+      "core_share": 0.591986249307498,
+      "search_ceiling": 1.6892284257781225
+    },
+    {
+      "soc": "SM8650",
+      "generation": 3,
+      "model": "B1",
+      "core_cycles": 146204873.5,
+      "total_cycles": 161623216.0,
+      "core_share": 0.9046031697574932,
+      "search_ceiling": 1.1054571036580392
+    },
+    {
+      "soc": "SM8650",
+      "generation": 3,
+      "model": "B2",
+      "core_cycles": 146619711.0,
+      "total_cycles": 170513051.0,
+      "core_share": 0.8598738345254288,
+      "search_ceiling": 1.1629613087970143
+    },
+    {
+      "soc": "SM8650",
+      "generation": 3,
+      "model": "Baseline",
+      "core_cycles": 146831445.5,
+      "total_cycles": 242390119.0,
+      "core_share": 0.6057649796359892,
+      "search_ceiling": 1.6508052357217993
+    },
+    {
+      "soc": "SM8650",
+      "generation": 3,
+      "model": "GlobalSkip",
+      "core_cycles": 145824190.0,
+      "total_cycles": 249086702.5,
+      "core_share": 0.5854354669936666,
+      "search_ceiling": 1.7081301977401693
+    },
+    {
+      "soc": "SM8750",
+      "generation": 4,
+      "model": "B1",
+      "core_cycles": 170443164.5,
+      "total_cycles": 185484242.0,
+      "core_share": 0.918909135688195,
+      "search_ceiling": 1.0882468800912224
+    },
+    {
+      "soc": "SM8750",
+      "generation": 4,
+      "model": "B2",
+      "core_cycles": 169977423.0,
+      "total_cycles": 195728976.5,
+      "core_share": 0.868432595109391,
+      "search_ceiling": 1.1514998465413846
+    },
+    {
+      "soc": "SM8750",
+      "generation": 4,
+      "model": "Baseline",
+      "core_cycles": 171073495.0,
+      "total_cycles": 266130994.0,
+      "core_share": 0.6428168791193107,
+      "search_ceiling": 1.5556529899620042
+    },
+    {
+      "soc": "SM8750",
+      "generation": 4,
+      "model": "GlobalSkip",
+      "core_cycles": 170831423.0,
+      "total_cycles": 273237965.5,
+      "core_share": 0.6252111513398017,
+      "search_ceiling": 1.5994596351281345
+    },
+    {
+      "soc": "SM8850",
+      "generation": 5,
+      "model": "B1",
+      "core_cycles": 158038188.5,
+      "total_cycles": 173728788.5,
+      "core_share": 0.9096833625821319,
+      "search_ceiling": 1.0992835981538727
+    },
+    {
+      "soc": "SM8850",
+      "generation": 5,
+      "model": "B2",
+      "core_cycles": 157776940.0,
+      "total_cycles": 185829992.0,
+      "core_share": 0.8490391583291894,
+      "search_ceiling": 1.177801977906277
+    },
+    {
+      "soc": "SM8850",
+      "generation": 5,
+      "model": "Baseline",
+      "core_cycles": 158320748.5,
+      "total_cycles": 258726103.5,
+      "core_share": 0.6119241404646285,
+      "search_ceiling": 1.6341894915940218
+    },
+    {
+      "soc": "SM8850",
+      "generation": 5,
+      "model": "GlobalSkip",
+      "core_cycles": 157712694.5,
+      "total_cycles": 264771548.5,
+      "core_share": 0.5956557469769075,
+      "search_ceiling": 1.6788220462494223
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+[
+  {
+    "soc": "SM8650",
+    "device_name": "Samsung Galaxy S24 (Family)",
+    "classification": "CANONICAL",
+    "int8_psnr": {
+      "b1_db": 28.9348,
+      "b2_db": 28.9183
+    },
+    "initial_single_run_reference": {
+      "b1_median_lat_ms": 49.712,
+      "b2_median_lat_ms": 45.686,
+      "b1_mobile_score": 0.459412,
+      "b2_mobile_score": 0.488589,
+      "score_delta": -0.029177
+    },
+    "repeated_run_audit": {
+      "b1_mean_latency_ms": 44.553,
+      "b2_mean_latency_ms": 45.697,
+      "b1_mobile_score_mean_lat": 0.512636,
+      "b2_mobile_score_mean_lat": 0.488499,
+      "score_delta": 0.024137,
+      "score_delta_pct": 4.94
+    },
+    "interpretation_category": "B1 stable faster"
+  },
+  {
+    "soc": "SM8550",
+    "device_name": "Samsung Galaxy S23 (Family)",
+    "classification": "CANONICAL",
+    "int8_psnr": {
+      "b1_db": 28.9348,
+      "b2_db": 28.9183
+    },
+    "initial_single_run_reference": {
+      "b1_median_lat_ms": 59.417,
+      "b2_median_lat_ms": 62.409,
+      "b1_mobile_score": 0.384373,
+      "b2_mobile_score": 0.357668,
+      "score_delta": 0.026705
+    },
+    "repeated_run_audit": {
+      "b1_mean_latency_ms": 60.279,
+      "b2_mean_latency_ms": 62.446,
+      "b1_mobile_score_mean_lat": 0.378896,
+      "b2_mobile_score_mean_lat": 0.357476,
+      "score_delta": 0.02142,
+      "score_delta_pct": 5.99
+    },
+    "interpretation_category": "B1 stable faster"
+  },
+  {
+    "soc": "SM8450",
+    "device_name": "Samsung Galaxy S22 (Family)",
+    "classification": "CANONICAL",
+    "int8_psnr": {
+      "b1_db": 28.9348,
+      "b2_db": 28.9183
+    },
+    "initial_single_run_reference": {
+      "b1_median_lat_ms": 63.407,
+      "b2_median_lat_ms": 67.964,
+      "b1_mobile_score": 0.360185,
+      "b2_mobile_score": 0.328434,
+      "score_delta": 0.031751
+    },
+    "repeated_run_audit": {
+      "b1_mean_latency_ms": 65.879,
+      "b2_mean_latency_ms": 70.478,
+      "b1_mobile_score_mean_lat": 0.346688,
+      "b2_mobile_score_mean_lat": 0.316737,
+      "score_delta": 0.029951,
+      "score_delta_pct": 9.46
+    },
+    "interpretation_category": "B1 stable faster"
+  },
+  {
+    "soc": "SM8750",
+    "device_name": "Samsung Galaxy S25 (Family)",
+    "classification": "PROXY",
+    "int8_psnr": {
+      "b1_db": 28.9348,
+      "b2_db": 28.9183
+    },
+    "initial_single_run_reference": {
+      "b1_median_lat_ms": 41.23,
+      "b2_median_lat_ms": 42.752,
+      "b1_mobile_score": 0.553924,
+      "b2_mobile_score": 0.52212,
+      "score_delta": 0.031804
+    },
+    "repeated_run_audit": {
+      "b1_mean_latency_ms": 41.265,
+      "b2_mean_latency_ms": 43.05,
+      "b1_mobile_score_mean_lat": 0.553482,
+      "b2_mobile_score_mean_lat": 0.518536,
+      "score_delta": 0.034946,
+      "score_delta_pct": 6.74
+    },
+    "interpretation_category": "B1 stable faster"
+  },
+  {
+    "soc": "SM8850",
+    "device_name": "Samsung Galaxy S26 (Family)",
+    "classification": "PROXY",
+    "int8_psnr": {
+      "b1_db": 28.9348,
+      "b2_db": 28.9183
+    },
+    "initial_single_run_reference": {
+      "b1_median_lat_ms": 28.014,
+      "b2_median_lat_ms": 29.417,
+      "b1_mobile_score": 0.815245,
+      "b2_mobile_score": 0.758802,
+      "score_delta": 0.056443
+    },
+    "repeated_run_audit": {
+      "b1_mean_latency_ms": 30.893,
+      "b2_mean_latency_ms": 31.011,
+      "b1_mobile_score_mean_lat": 0.739308,
+      "b2_mobile_score_mean_lat": 0.71984,
+      "score_delta": 0.019468,
+      "score_delta_pct": 2.7
+    },
+    "interpretation_category": "similar / within variability"
+  }
+]

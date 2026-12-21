@@ -1,0 +1,9 @@
+dataset,quantity,ordering,matches_div2k_eps_ordering,kendall_tau_vs_reference
+Set5,eps,B1|B2|GlobalSkip|Baseline,1,1.0000
+Set5,PSNR loss (dB),B1|B2|GlobalSkip|Baseline,1,1.0000
+Set5,SSIM loss,B1|B2|GlobalSkip|Baseline,1,1.0000
+Set5,LPIPS loss,B1|B2|GlobalSkip|Baseline,1,1.0000
+Urban100,eps,B1|B2|GlobalSkip|Baseline,1,1.0000
+Urban100,PSNR loss (dB),B1|B2|GlobalSkip|Baseline,1,1.0000
+Urban100,SSIM loss,B1|B2|GlobalSkip|Baseline,1,1.0000
+Urban100,LPIPS loss,B1|B2|GlobalSkip|Baseline,1,1.0000

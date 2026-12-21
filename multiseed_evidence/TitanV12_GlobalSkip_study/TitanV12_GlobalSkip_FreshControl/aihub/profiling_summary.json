@@ -1,0 +1,262 @@
+{
+  "sm8850_family": {
+    "soc": "SM8850",
+    "device_name": "Samsung Galaxy S26 (Family)",
+    "classification": "PROXY",
+    "status": "SUCCESS",
+    "latency": {
+      "mean_ms": 44.044,
+      "median_ms": 44.543,
+      "std_ms": 3.303,
+      "min_ms": 39.936,
+      "max_ms": 55.202,
+      "sample_count": 100
+    },
+    "peak_memory_mb": 326.79,
+    "operator_counts": {
+      "total": 52,
+      "npu": 49,
+      "cpu": 3,
+      "gpu": 0,
+      "npu_percentage": 94.23,
+      "is_100_percent_npu": false
+    },
+    "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_GlobalSkip_study/TitanV12_GlobalSkip_FreshControl/aihub/profiler_raw_sm8850_family.json",
+    "job_id": "jprxx3o7p",
+    "job_url": "https://workbench.aihub.qualcomm.com/jobs/jprxx3o7p/"
+  },
+  "sm8750_family": {
+    "soc": "SM8750",
+    "device_name": "Samsung Galaxy S25 (Family)",
+    "classification": "PROXY",
+    "status": "SUCCESS",
+    "latency": {
+      "mean_ms": 58.645,
+      "median_ms": 58.138,
+      "std_ms": 4.681,
+      "min_ms": 50.493,
+      "max_ms": 67.219,
+      "sample_count": 100
+    },
+    "peak_memory_mb": 271.08,
+    "operator_counts": {
+      "total": 52,
+      "npu": 49,
+      "cpu": 3,
+      "gpu": 0,
+      "npu_percentage": 94.23,
+      "is_100_percent_npu": false
+    },
+    "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_GlobalSkip_study/TitanV12_GlobalSkip_FreshControl/aihub/profiler_raw_sm8750_family.json",
+    "job_id": "jgj33nwep",
+    "job_url": "https://workbench.aihub.qualcomm.com/jobs/jgj33nwep/"
+  },
+  "sm8650_family": {
+    "soc": "SM8650",
+    "device_name": "Samsung Galaxy S24 (Family)",
+    "classification": "CANONICAL",
+    "status": "SUCCESS",
+    "latency": {
+      "mean_ms": 67.094,
+      "median_ms": 66.581,
+      "std_ms": 2.422,
+      "min_ms": 63.489,
+      "max_ms": 78.722,
+      "sample_count": 100
+    },
+    "peak_memory_mb": 395.27,
+    "operator_counts": {
+      "total": 52,
+      "npu": 49,
+      "cpu": 3,
+      "gpu": 0,
+      "npu_percentage": 94.23,
+      "is_100_percent_npu": false
+    },
+    "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_GlobalSkip_study/TitanV12_GlobalSkip_FreshControl/aihub/profiler_raw_sm8650_family.json",
+    "job_id": "jgzzzd4xg",
+    "job_url": "https://workbench.aihub.qualcomm.com/jobs/jgzzzd4xg/"
+  },
+  "sm8550_family": {
+    "soc": "SM8550",
+    "device_name": "Samsung Galaxy S23 (Family)",
+    "classification": "CANONICAL",
+    "status": "SUCCESS",
+    "latency": {
+      "mean_ms": 88.05,
+      "median_ms": 87.699,
+      "std_ms": 2.692,
+      "min_ms": 83.206,
+      "max_ms": 96.87,
+      "sample_count": 100
+    },
+    "peak_memory_mb": 204.46,
+    "operator_counts": {
+      "total": 52,
+      "npu": 49,
+      "cpu": 3,
+      "gpu": 0,
+      "npu_percentage": 94.23,
+      "is_100_percent_npu": false
+    },
+    "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_GlobalSkip_study/TitanV12_GlobalSkip_FreshControl/aihub/profiler_raw_sm8550_family.json",
+    "job_id": "j5m99xd9g",
+    "job_url": "https://workbench.aihub.qualcomm.com/jobs/j5m99xd9g/"
+  },
+  "sm8450_family": {
+    "soc": "SM8450",
+    "device_name": "Samsung Galaxy S22 (Family)",
+    "classification": "CANONICAL",
+    "status": "SUCCESS",
+    "latency": {
+      "mean_ms": 103.667,
+      "median_ms": 102.569,
+      "std_ms": 5.043,
+      "min_ms": 97.669,
+      "max_ms": 130.354,
+      "sample_count": 100
+    },
+    "peak_memory_mb": 234.89,
+    "operator_counts": {
+      "total": 52,
+      "npu": 49,
+      "cpu": 3,
+      "gpu": 0,
+      "npu_percentage": 94.23,
+      "is_100_percent_npu": false
+    },
+    "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_GlobalSkip_study/TitanV12_GlobalSkip_FreshControl/aihub/profiler_raw_sm8450_family.json",
+    "job_id": "jgn11v7qp",
+    "job_url": "https://workbench.aihub.qualcomm.com/jobs/jgn11v7qp/"
+  },
+  "sm8850_individual": {
+    "soc": "SM8850",
+    "device_name": "Samsung Galaxy S26",
+    "classification": "PROXY",
+    "status": "SUCCESS",
+    "latency": {
+      "mean_ms": 43.281,
+      "median_ms": 43.178,
+      "std_ms": 2.54,
+      "min_ms": 39.501,
+      "max_ms": 53.189,
+      "sample_count": 100
+    },
+    "peak_memory_mb": 317.0,
+    "operator_counts": {
+      "total": 52,
+      "npu": 49,
+      "cpu": 3,
+      "gpu": 0,
+      "npu_percentage": 94.23,
+      "is_100_percent_npu": false
+    },
+    "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_GlobalSkip_study/TitanV12_GlobalSkip_FreshControl/aihub/profiler_raw_sm8850.json",
+    "job_id": "jprxx3n7p",
+    "job_url": "https://workbench.aihub.qualcomm.com/jobs/jprxx3n7p/"
+  },
+  "sm8750_individual": {
+    "soc": "SM8750",
+    "device_name": "Samsung Galaxy S25",
+    "classification": "PROXY",
+    "status": "SUCCESS",
+    "latency": {
+      "mean_ms": 59.646,
+      "median_ms": 60.368,
+      "std_ms": 4.736,
+      "min_ms": 50.715,
+      "max_ms": 69.876,
+      "sample_count": 100
+    },
+    "peak_memory_mb": 283.45,
+    "operator_counts": {
+      "total": 52,
+      "npu": 49,
+      "cpu": 3,
+      "gpu": 0,
+      "npu_percentage": 94.23,
+      "is_100_percent_npu": false
+    },
+    "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_GlobalSkip_study/TitanV12_GlobalSkip_FreshControl/aihub/profiler_raw_sm8750.json",
+    "job_id": "jp2ooyvqg",
+    "job_url": "https://workbench.aihub.qualcomm.com/jobs/jp2ooyvqg/"
+  },
+  "sm8650_individual": {
+    "soc": "SM8650",
+    "device_name": "Samsung Galaxy S24",
+    "classification": "CANONICAL",
+    "status": "SUCCESS",
+    "latency": {
+      "mean_ms": 66.043,
+      "median_ms": 65.603,
+      "std_ms": 2.067,
+      "min_ms": 62.898,
+      "max_ms": 70.977,
+      "sample_count": 100
+    },
+    "peak_memory_mb": 392.43,
+    "operator_counts": {
+      "total": 52,
+      "npu": 49,
+      "cpu": 3,
+      "gpu": 0,
+      "npu_percentage": 94.23,
+      "is_100_percent_npu": false
+    },
+    "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_GlobalSkip_study/TitanV12_GlobalSkip_FreshControl/aihub/profiler_raw_sm8650.json",
+    "job_id": "jpy8837lg",
+    "job_url": "https://workbench.aihub.qualcomm.com/jobs/jpy8837lg/"
+  },
+  "sm8550_individual": {
+    "soc": "SM8550",
+    "device_name": "Samsung Galaxy S23",
+    "classification": "CANONICAL",
+    "status": "SUCCESS",
+    "latency": {
+      "mean_ms": 87.87,
+      "median_ms": 87.834,
+      "std_ms": 2.855,
+      "min_ms": 82.727,
+      "max_ms": 96.236,
+      "sample_count": 100
+    },
+    "peak_memory_mb": 208.07,
+    "operator_counts": {
+      "total": 52,
+      "npu": 49,
+      "cpu": 3,
+      "gpu": 0,
+      "npu_percentage": 94.23,
+      "is_100_percent_npu": false
+    },
+    "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_GlobalSkip_study/TitanV12_GlobalSkip_FreshControl/aihub/profiler_raw_sm8550.json",
+    "job_id": "jp0oo0vnp",
+    "job_url": "https://workbench.aihub.qualcomm.com/jobs/jp0oo0vnp/"
+  },
+  "sm8450_individual": {
+    "soc": "SM8450",
+    "device_name": "Samsung Galaxy S22 5G",
+    "classification": "CANONICAL",
+    "status": "SUCCESS",
+    "latency": {
+      "mean_ms": 102.563,
+      "median_ms": 101.921,
+      "std_ms": 3.149,
+      "min_ms": 97.025,
+      "max_ms": 120.249,
+      "sample_count": 100
+    },
+    "peak_memory_mb": 320.0,
+    "operator_counts": {
+      "total": 52,
+      "npu": 49,
+      "cpu": 3,
+      "gpu": 0,
+      "npu_percentage": 94.23,
+      "is_100_percent_npu": false
+    },
+    "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_GlobalSkip_study/TitanV12_GlobalSkip_FreshControl/aihub/profiler_raw_sm8450.json",
+    "job_id": "jp8jjy4o5",
+    "job_url": "https://workbench.aihub.qualcomm.com/jobs/jp8jjy4o5/"
+  }
+}

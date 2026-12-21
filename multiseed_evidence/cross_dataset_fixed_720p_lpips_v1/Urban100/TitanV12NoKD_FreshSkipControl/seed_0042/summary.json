@@ -1,0 +1,16 @@
+{
+  "dataset": "Urban100",
+  "model": "TitanV12NoKD_FreshSkipControl",
+  "seed": 42,
+  "num_images": 100,
+  "protocol": "fixed_720p_resized_bicubic_RGB_shave3",
+  "metric": "LPIPS_alex_v0.1",
+  "lower_is_better": true,
+  "standard_native_benchmark": false,
+  "mean_fp32_lpips": 0.44151315838098526,
+  "mean_int8_lpips": 0.4426106499135494,
+  "checkpoint_sha256": "73a41c01b7bcc986e3182ca09c1598e8aa80e5ededf149eaffdfead8550f75ca",
+  "tflite_sha256": "b6e51d9cd513145f6d0ac885d5348e8911b02eaba4a209b2b61e34f54b14d307",
+  "source_psnr_ssim_csv_sha256": "c8c365b745ce15c8932e0f43c1fb424060df59b4cf740ed7c7c2a98706ed2204",
+  "lpips_csv_sha256": "ee45bb8b8d4b873d4830fc44ca7aa0b3473c0eb89f5ad54657399ea8fe9cc736"
+}

@@ -1,0 +1,75 @@
+{
+  "target_devices": [
+    {
+      "key": "sm8650",
+      "priority": 1,
+      "soc": "SM8650",
+      "hexagon": "v75",
+      "device_name": "Samsung Galaxy S24 (Family)",
+      "chipset": "qualcomm-snapdragon-8gen3",
+      "os": "Android 14",
+      "classification": "CANONICAL",
+      "phase3_baseline_median_ms": 64.543,
+      "phase3_skip_median_ms": 66.581,
+      "phase3_baseline_score": 0.345095,
+      "phase3_skip_score": 0.340474
+    },
+    {
+      "key": "sm8550",
+      "priority": 2,
+      "soc": "SM8550",
+      "hexagon": "v73",
+      "device_name": "Samsung Galaxy S23 (Family)",
+      "chipset": "qualcomm-snapdragon-8gen2",
+      "os": "Android 13",
+      "classification": "CANONICAL",
+      "phase3_baseline_median_ms": 101.421,
+      "phase3_skip_median_ms": 87.699,
+      "phase3_baseline_score": 0.219614,
+      "phase3_skip_score": 0.258488
+    },
+    {
+      "key": "sm8450",
+      "priority": 3,
+      "soc": "SM8450",
+      "hexagon": "v69",
+      "device_name": "Samsung Galaxy S22 (Family)",
+      "chipset": "qualcomm-snapdragon-8gen1",
+      "os": "Android 12",
+      "classification": "CANONICAL",
+      "phase3_baseline_median_ms": 126.868,
+      "phase3_skip_median_ms": 102.569,
+      "phase3_baseline_score": 0.175564,
+      "phase3_skip_score": 0.221013
+    },
+    {
+      "key": "sm8750",
+      "priority": 4,
+      "soc": "SM8750",
+      "hexagon": "v79",
+      "device_name": "Samsung Galaxy S25 (Family)",
+      "chipset": "qualcomm-snapdragon-8-elite-for-galaxy",
+      "os": "Android 15",
+      "classification": "PROXY",
+      "phase3_baseline_median_ms": 56.472,
+      "phase3_skip_median_ms": 58.138,
+      "phase3_baseline_score": 0.394417,
+      "phase3_skip_score": 0.389919
+    },
+    {
+      "key": "sm8850",
+      "priority": 5,
+      "soc": "SM8850",
+      "hexagon": "v81",
+      "device_name": "Samsung Galaxy S26 (Family)",
+      "chipset": "qualcomm-snapdragon-8-elite-gen5-for-galaxy",
+      "os": "Android 16",
+      "classification": "PROXY",
+      "phase3_baseline_median_ms": 46.057,
+      "phase3_skip_median_ms": 44.543,
+      "phase3_baseline_score": 0.483607,
+      "phase3_skip_score": 0.508927
+    }
+  ],
+  "audit_runs_per_pair": 10
+}

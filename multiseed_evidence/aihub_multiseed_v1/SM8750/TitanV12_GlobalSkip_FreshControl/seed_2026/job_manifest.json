@@ -1,0 +1,17 @@
+{
+  "model": "TitanV12_GlobalSkip_FreshControl",
+  "seed": 2026,
+  "soc": "SM8750",
+  "device": "Samsung Galaxy S25 (Family)",
+  "model_sha256": "a6d304ea4b49aaf30d1922eef9d3002ab3e36929873c96d6736cc8c3176d9e81",
+  "aihub_model_id": "mmx7e8xjr",
+  "options": "",
+  "state": "profile_collected",
+  "created_utc": "2026-11-14T10:28:10.810037+00:00",
+  "job_id": "jglqoozjp",
+  "job_url": "https://workbench.aihub.qualcomm.com/jobs/jglqoozjp/",
+  "submitted_utc": "2026-11-14T10:28:12.809577+00:00",
+  "raw_profile_sha256": "32a1003263b1228d0cad0e46f396eeb7a68faa3a09e3e637dce7307c5829a365",
+  "raw_profile_path": "results/controlled_search/multi_seed_experiments/aihub_multiseed_v1/SM8750/TitanV12_GlobalSkip_FreshControl/seed_2026/profiler_raw_sm8750.json",
+  "collected_utc": "2026-11-15T14:47:10.683902+00:00"
+}

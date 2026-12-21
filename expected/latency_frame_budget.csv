@@ -1,0 +1,4 @@
+budget,budget_ms,jobs_passing_on_mean,jobs_passing_at_p99,jobs_total
+30 fps,33.333,4,0,40
+24 fps,41.667,6,4,40
+15 fps,66.667,30,21,40

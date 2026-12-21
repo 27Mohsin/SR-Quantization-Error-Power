@@ -1,0 +1,3 @@
+series,lag1_median,n_jobs_over_band,band,wilcoxon_p_against_zero
+all_samples,0.2794,122,0.196,1.38e-25
+samples_11_to_100,0.271,125,0.2066,3.78e-24

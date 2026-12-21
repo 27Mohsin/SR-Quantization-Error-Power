@@ -1,0 +1,6 @@
+feature,exponent,exponent_stderr,r2,p_value,mean_abs_error_pct,max_abs_error_pct,feature_range_factor
+int8_tensors,0.7280,0.0692,0.9823,0.0089,4.92,7.05,3.38
+total_operators,0.7518,0.0730,0.9815,0.0093,4.93,7.29,3.25
+convolutions,0.5430,0.0578,0.9779,0.0111,5.84,7.03,5.20
+arithmetic_operators,0.5282,0.0598,0.9750,0.0126,6.17,7.66,5.50
+parameters,0.4690,0.0565,0.9718,0.0142,6.59,8.33,6.85

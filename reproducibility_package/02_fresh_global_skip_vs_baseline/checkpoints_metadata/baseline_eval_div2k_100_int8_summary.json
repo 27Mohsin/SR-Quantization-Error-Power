@@ -1,0 +1,9 @@
+{
+  "model_id": "TitanV12NoKD_FreshSkipControl",
+  "evaluation_time_seconds": 56.2,
+  "num_images": 100,
+  "mean_rgb_psnr_db": 28.9167,
+  "mean_rgb_ssim": 0.807314,
+  "csv_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_GlobalSkip_study/TitanV12NoKD_FreshSkipControl/eval_div2k_100_int8.csv",
+  "csv_sha256": "20878ecd41b49dd7299bbe7871af2ce374a9295b96202baaee367055f6995006"
+}

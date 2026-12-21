@@ -1,0 +1,203 @@
+{
+  "method": {
+    "power": 0.8,
+    "alpha": 0.05,
+    "formula": "n = ((z_{1-alpha/2} + z_power) * sd / effect)^2, normal approximation",
+    "caution": "Effect and spread are estimated from the same small samples, so the required sizes are order-of-magnitude guidance rather than precise sample-size prescriptions, and the seed-level spreads in particular come from only three observations."
+  },
+  "rows": [
+    {
+      "unit": "seed",
+      "dataset": "DIV2K",
+      "metric": "INT8 PSNR",
+      "contrast": "B1-B2",
+      "n_used": 3,
+      "effect": 0.008320666666666199,
+      "sd": 0.007344548477159888,
+      "required_n": 7,
+      "achieved_power": 0.5009546174312857
+    },
+    {
+      "unit": "seed",
+      "dataset": "DIV2K",
+      "metric": "PTQ loss",
+      "contrast": "B1-B2",
+      "n_used": 3,
+      "effect": -0.0033806666666666672,
+      "sd": 0.0029568862564078027,
+      "required_n": 7,
+      "achieved_power": 0.5081482569257372
+    },
+    {
+      "unit": "seed",
+      "dataset": "DIV2K",
+      "metric": "INT8 PSNR",
+      "contrast": "GlobalSkip-Baseline",
+      "n_used": 3,
+      "effect": 0.008858999999999876,
+      "sd": 0.013982882678475202,
+      "required_n": 20,
+      "achieved_power": 0.1952938833825665
+    },
+    {
+      "unit": "seed",
+      "dataset": "DIV2K",
+      "metric": "PTQ loss",
+      "contrast": "GlobalSkip-Baseline",
+      "n_used": 3,
+      "effect": -0.009834666666666663,
+      "sd": 0.01619786610431551,
+      "required_n": 22,
+      "achieved_power": 0.18314998171873
+    },
+    {
+      "unit": "image",
+      "dataset": "DIV2K",
+      "metric": "INT8 PSNR",
+      "contrast": "B1-B2",
+      "n_used": 100,
+      "effect": 0.01650400000000026,
+      "sd": 0.029048454539116635,
+      "required_n": 25,
+      "achieved_power": 0.999901008965188
+    },
+    {
+      "unit": "image",
+      "dataset": "DIV2K",
+      "metric": "PTQ loss",
+      "contrast": "B1-B2",
+      "n_used": 100,
+      "effect": -0.0037710000000005196,
+      "sd": 0.011137599391342543,
+      "required_n": 69,
+      "achieved_power": 0.9230462993976508
+    },
+    {
+      "unit": "image",
+      "dataset": "DIV2K",
+      "metric": "INT8 SSIM",
+      "contrast": "B1-B2",
+      "n_used": 100,
+      "effect": 0.0004966000000000014,
+      "sd": 0.0008294265147885872,
+      "required_n": 22,
+      "achieved_power": 0.9999717901384978
+    },
+    {
+      "unit": "image",
+      "dataset": "DIV2K",
+      "metric": "SSIM PTQ loss",
+      "contrast": "B1-B2",
+      "n_used": 100,
+      "effect": -0.0004067799999999977,
+      "sd": 0.0002861758511436307,
+      "required_n": 4,
+      "achieved_power": 1.0
+    },
+    {
+      "unit": "image",
+      "dataset": "DIV2K",
+      "metric": "INT8 PSNR",
+      "contrast": "GlobalSkip-Baseline",
+      "n_used": 100,
+      "effect": 0.012735320000000066,
+      "sd": 0.0161304394843156,
+      "required_n": 13,
+      "achieved_power": 0.9999999985329701
+    },
+    {
+      "unit": "image",
+      "dataset": "DIV2K",
+      "metric": "PTQ loss",
+      "contrast": "GlobalSkip-Baseline",
+      "n_used": 100,
+      "effect": -0.00713731999999986,
+      "sd": 0.01357669162396019,
+      "required_n": 29,
+      "achieved_power": 0.999511513320744
+    },
+    {
+      "unit": "image",
+      "dataset": "DIV2K",
+      "metric": "INT8 SSIM",
+      "contrast": "GlobalSkip-Baseline",
+      "n_used": 100,
+      "effect": 0.0006261700000000026,
+      "sd": 0.0006137062281291021,
+      "required_n": 8,
+      "achieved_power": 0.9999999999999999
+    },
+    {
+      "unit": "image",
+      "dataset": "DIV2K",
+      "metric": "SSIM PTQ loss",
+      "contrast": "GlobalSkip-Baseline",
+      "n_used": 100,
+      "effect": -0.0005725000000000014,
+      "sd": 0.000681878117904348,
+      "required_n": 12,
+      "achieved_power": 0.9999999999386542
+    },
+    {
+      "unit": "seed",
+      "dataset": "Set5",
+      "metric": "LPIPS PTQ loss",
+      "contrast": "B1-B2",
+      "n_used": 3,
+      "effect": -0.01315311094125112,
+      "sd": 0.0030643017641815208,
+      "required_n": 2,
+      "achieved_power": 0.9999999780793509
+    },
+    {
+      "unit": "seed",
+      "dataset": "Set5",
+      "metric": "LPIPS PTQ loss",
+      "contrast": "GlobalSkip-Baseline",
+      "n_used": 3,
+      "effect": -0.016437312463919326,
+      "sd": 0.011168422515994727,
+      "required_n": 4,
+      "achieved_power": 0.7221432959587188
+    },
+    {
+      "unit": "seed",
+      "dataset": "Urban100",
+      "metric": "LPIPS PTQ loss",
+      "contrast": "B1-B2",
+      "n_used": 3,
+      "effect": -0.0014324017365773519,
+      "sd": 0.0010283135642115493,
+      "required_n": 5,
+      "achieved_power": 0.6746298699269331
+    },
+    {
+      "unit": "seed",
+      "dataset": "Urban100",
+      "metric": "LPIPS PTQ loss",
+      "contrast": "GlobalSkip-Baseline",
+      "n_used": 3,
+      "effect": -0.002925210744142532,
+      "sd": 0.002388719812904721,
+      "required_n": 6,
+      "achieved_power": 0.5640128020210281
+    }
+  ],
+  "headline": {
+    "seeds_needed_for_int8_psnr": [
+      7,
+      20
+    ],
+    "images_needed_for_int8_psnr": [
+      25,
+      13
+    ],
+    "seeds_needed_for_lpips_ptq_loss": [
+      2,
+      4,
+      5,
+      6
+    ],
+    "reading": "Resolving the INT8 PSNR contrasts of this study needs roughly an order of magnitude more retrained seeds than the three available, or a few tens of evaluation images at a fixed seed; the perceptual quantization loss is resolved by the three seeds already run."
+  }
+}

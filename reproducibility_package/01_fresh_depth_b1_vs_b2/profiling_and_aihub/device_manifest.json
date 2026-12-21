@@ -1,0 +1,75 @@
+{
+  "target_devices": [
+    {
+      "key": "sm8650",
+      "priority": 1,
+      "soc": "SM8650",
+      "hexagon": "v75",
+      "device_name": "Samsung Galaxy S24 (Family)",
+      "chipset": "qualcomm-snapdragon-8gen3",
+      "os": "Android 14",
+      "classification": "CANONICAL",
+      "initial_b1_median_ms": 49.712,
+      "initial_b2_median_ms": 45.686,
+      "initial_b1_score": 0.459412,
+      "initial_b2_score": 0.488589
+    },
+    {
+      "key": "sm8550",
+      "priority": 2,
+      "soc": "SM8550",
+      "hexagon": "v73",
+      "device_name": "Samsung Galaxy S23 (Family)",
+      "chipset": "qualcomm-snapdragon-8gen2",
+      "os": "Android 13",
+      "classification": "CANONICAL",
+      "initial_b1_median_ms": 59.417,
+      "initial_b2_median_ms": 62.409,
+      "initial_b1_score": 0.384373,
+      "initial_b2_score": 0.357668
+    },
+    {
+      "key": "sm8450",
+      "priority": 3,
+      "soc": "SM8450",
+      "hexagon": "v69",
+      "device_name": "Samsung Galaxy S22 (Family)",
+      "chipset": "qualcomm-snapdragon-8gen1",
+      "os": "Android 12",
+      "classification": "CANONICAL",
+      "initial_b1_median_ms": 63.407,
+      "initial_b2_median_ms": 67.964,
+      "initial_b1_score": 0.360185,
+      "initial_b2_score": 0.328434
+    },
+    {
+      "key": "sm8750",
+      "priority": 4,
+      "soc": "SM8750",
+      "hexagon": "v79",
+      "device_name": "Samsung Galaxy S25 (Family)",
+      "chipset": "qualcomm-snapdragon-8-elite-for-galaxy",
+      "os": "Android 15",
+      "classification": "PROXY",
+      "initial_b1_median_ms": 41.23,
+      "initial_b2_median_ms": 42.752,
+      "initial_b1_score": 0.553924,
+      "initial_b2_score": 0.52212
+    },
+    {
+      "key": "sm8850",
+      "priority": 5,
+      "soc": "SM8850",
+      "hexagon": "v81",
+      "device_name": "Samsung Galaxy S26 (Family)",
+      "chipset": "qualcomm-snapdragon-8-elite-gen5-for-galaxy",
+      "os": "Android 16",
+      "classification": "PROXY",
+      "initial_b1_median_ms": 28.014,
+      "initial_b2_median_ms": 29.417,
+      "initial_b1_score": 0.815245,
+      "initial_b2_score": 0.758802
+    }
+  ],
+  "audit_runs_per_pair": 10
+}

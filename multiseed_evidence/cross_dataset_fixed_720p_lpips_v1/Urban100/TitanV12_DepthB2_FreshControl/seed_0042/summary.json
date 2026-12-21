@@ -1,0 +1,16 @@
+{
+  "dataset": "Urban100",
+  "model": "TitanV12_DepthB2_FreshControl",
+  "seed": 42,
+  "num_images": 100,
+  "protocol": "fixed_720p_resized_bicubic_RGB_shave3",
+  "metric": "LPIPS_alex_v0.1",
+  "lower_is_better": true,
+  "standard_native_benchmark": false,
+  "mean_fp32_lpips": 0.44401318043470384,
+  "mean_int8_lpips": 0.4395929881930351,
+  "checkpoint_sha256": "85396ccfd5385b18b2843d48f066d195b55a82550326f49eb408a63d1a201674",
+  "tflite_sha256": "0272c312a722cec4e2177df0aff933c15d7bc6285904e5f0f4ab33a88d5c50d8",
+  "source_psnr_ssim_csv_sha256": "c0951d6d8dd5b5e48b7109d65f527e494d4b1dfefa9b0bb93b4bf4bf30d78d08",
+  "lpips_csv_sha256": "7cfd666c759e9bfbac33111c6e0a4728ecb53115c61644f20dd76a08735e7af3"
+}

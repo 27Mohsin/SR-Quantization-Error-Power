@@ -1,0 +1,312 @@
+{
+  "study": "TitanV12 Fresh Depth B1 vs B2 Controlled Study",
+  "timestamp_utc": "2026-10-18T23:43:29.318456+00:00",
+  "hyperparameters": {
+    "seed": 42,
+    "epochs": 100,
+    "batch_size": 64,
+    "learning_rate": 0.0008125272540593433,
+    "optimizer": "Adam",
+    "scheduler": "CosineAnnealingLR",
+    "loss": "Charbonnier",
+    "gradient_clipping": 1.0
+  },
+  "models": {
+    "B1": {
+      "model_id": "TitanV12_DepthB1_FreshControl",
+      "parameters": 20992,
+      "blocks": 1,
+      "source_sha256": "a3af8da9bea301905086fc50e9afc4a6769bde231b8ac5b0e7666b2927bcbd42",
+      "checkpoint_sha256": "9238365f120b4b3a9667956a8e8194a5ba9362597d7212b7673103884dc93840",
+      "fp32_psnr": 28.958644999999997,
+      "fp32_ssim": 0.8117832600000001,
+      "int8_psnr": 28.934762999999997,
+      "int8_ssim": 0.80942491,
+      "int8_tflite_sha256": "0ab64183f7a7b2cf634beb37a446c90f403225b522fbc88fe68186362daa4856"
+    },
+    "B2": {
+      "model_id": "TitanV12_DepthB2_FreshControl",
+      "parameters": 38528,
+      "blocks": 2,
+      "source_sha256": "278d9e72e8acc5f42ad31c12a8d05b7cbd8bb646ca20537c6dc41aee6b895b8f",
+      "checkpoint_sha256": "85396ccfd5385b18b2843d48f066d195b55a82550326f49eb408a63d1a201674",
+      "fp32_psnr": 28.945912,
+      "fp32_ssim": 0.81169344,
+      "int8_psnr": 28.918259,
+      "int8_ssim": 0.80892831,
+      "int8_tflite_sha256": "0272c312a722cec4e2177df0aff933c15d7bc6285904e5f0f4ab33a88d5c50d8"
+    }
+  },
+  "records": [
+    {
+      "soc": "SM8650",
+      "device_name": "Samsung Galaxy S24 (Family)",
+      "hexagon": "v75",
+      "classification": "CANONICAL",
+      "chipset": "qualcomm-snapdragon-8gen3",
+      "int8_quality": {
+        "b1_psnr_db": 28.934762999999997,
+        "b2_psnr_db": 28.918259,
+        "psnr_delta_db": 0.0165,
+        "b1_ssim": 0.80942491,
+        "b2_ssim": 0.80892831,
+        "ssim_delta": 0.000497
+      },
+      "b1": {
+        "model_id": "TitanV12_DepthB1_FreshControl",
+        "job_id": "jp8jn8wx5",
+        "status": "SUCCESS",
+        "latency_median_ms": 49.712,
+        "latency_mean_ms": 50.169,
+        "latency_min_ms": 41.772,
+        "latency_max_ms": 66.711,
+        "total_operators": 16,
+        "npu_operators": 13,
+        "cpu_fallback_count": 3,
+        "partition_count": 3,
+        "peak_memory_mb": 237.15,
+        "mobile_score": 0.459412,
+        "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB1_FreshControl/profiler_raw_sm8650.json"
+      },
+      "b2": {
+        "model_id": "TitanV12_DepthB2_FreshControl",
+        "job_id": "jp3od8qlp",
+        "status": "SUCCESS",
+        "latency_median_ms": 45.686,
+        "latency_mean_ms": 45.955,
+        "latency_min_ms": 42.414,
+        "latency_max_ms": 54.303,
+        "total_operators": 21,
+        "npu_operators": 18,
+        "cpu_fallback_count": 3,
+        "partition_count": 3,
+        "peak_memory_mb": 234.95,
+        "mobile_score": 0.488589,
+        "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/profiler_raw_sm8650.json"
+      },
+      "comparison_b1_minus_b2": {
+        "latency_delta_ms": 4.026,
+        "latency_delta_pct": 8.81,
+        "mobile_score_delta": -0.029177,
+        "mobile_score_delta_pct": -5.97,
+        "trade_off_conclusion": "B2 has higher mobile score (PSNR advantage outweighs runtime gain)"
+      }
+    },
+    {
+      "soc": "SM8550",
+      "device_name": "Samsung Galaxy S23 (Family)",
+      "hexagon": "v73",
+      "classification": "CANONICAL",
+      "chipset": "qualcomm-snapdragon-8gen2",
+      "int8_quality": {
+        "b1_psnr_db": 28.934762999999997,
+        "b2_psnr_db": 28.918259,
+        "psnr_delta_db": 0.0165,
+        "b1_ssim": 0.80942491,
+        "b2_ssim": 0.80892831,
+        "ssim_delta": 0.000497
+      },
+      "b1": {
+        "model_id": "TitanV12_DepthB1_FreshControl",
+        "job_id": "jgk61dr25",
+        "status": "SUCCESS",
+        "latency_median_ms": 59.417,
+        "latency_mean_ms": 59.437,
+        "latency_min_ms": 55.026,
+        "latency_max_ms": 69.452,
+        "total_operators": 16,
+        "npu_operators": 13,
+        "cpu_fallback_count": 3,
+        "partition_count": 3,
+        "peak_memory_mb": 207.55,
+        "mobile_score": 0.384373,
+        "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB1_FreshControl/profiler_raw_sm8550.json"
+      },
+      "b2": {
+        "model_id": "TitanV12_DepthB2_FreshControl",
+        "job_id": "jgodxmex5",
+        "status": "SUCCESS",
+        "latency_median_ms": 62.409,
+        "latency_mean_ms": 62.182,
+        "latency_min_ms": 56.649,
+        "latency_max_ms": 69.878,
+        "total_operators": 21,
+        "npu_operators": 18,
+        "cpu_fallback_count": 3,
+        "partition_count": 3,
+        "peak_memory_mb": 203.77,
+        "mobile_score": 0.357668,
+        "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/profiler_raw_sm8550.json"
+      },
+      "comparison_b1_minus_b2": {
+        "latency_delta_ms": -2.992,
+        "latency_delta_pct": -4.79,
+        "mobile_score_delta": 0.026705,
+        "mobile_score_delta_pct": 7.47,
+        "trade_off_conclusion": "B1 has higher mobile score (faster runtime offsets PSNR difference)"
+      }
+    },
+    {
+      "soc": "SM8450",
+      "device_name": "Samsung Galaxy S22 (Family)",
+      "hexagon": "v69",
+      "classification": "CANONICAL",
+      "chipset": "qualcomm-snapdragon-8gen1",
+      "int8_quality": {
+        "b1_psnr_db": 28.934762999999997,
+        "b2_psnr_db": 28.918259,
+        "psnr_delta_db": 0.0165,
+        "b1_ssim": 0.80942491,
+        "b2_ssim": 0.80892831,
+        "ssim_delta": 0.000497
+      },
+      "b1": {
+        "model_id": "TitanV12_DepthB1_FreshControl",
+        "job_id": "j5q4nw94g",
+        "status": "SUCCESS",
+        "latency_median_ms": 63.407,
+        "latency_mean_ms": 63.749,
+        "latency_min_ms": 59.771,
+        "latency_max_ms": 79.148,
+        "total_operators": 16,
+        "npu_operators": 13,
+        "cpu_fallback_count": 3,
+        "partition_count": 3,
+        "peak_memory_mb": 231.04,
+        "mobile_score": 0.360185,
+        "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB1_FreshControl/profiler_raw_sm8450.json"
+      },
+      "b2": {
+        "model_id": "TitanV12_DepthB2_FreshControl",
+        "job_id": "jpv284zjg",
+        "status": "SUCCESS",
+        "latency_median_ms": 67.964,
+        "latency_mean_ms": 68.328,
+        "latency_min_ms": 64.173,
+        "latency_max_ms": 83.098,
+        "total_operators": 21,
+        "npu_operators": 18,
+        "cpu_fallback_count": 3,
+        "partition_count": 3,
+        "peak_memory_mb": 229.15,
+        "mobile_score": 0.328434,
+        "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/profiler_raw_sm8450.json"
+      },
+      "comparison_b1_minus_b2": {
+        "latency_delta_ms": -4.557,
+        "latency_delta_pct": -6.71,
+        "mobile_score_delta": 0.031751,
+        "mobile_score_delta_pct": 9.67,
+        "trade_off_conclusion": "B1 has higher mobile score (faster runtime offsets PSNR difference)"
+      }
+    },
+    {
+      "soc": "SM8750",
+      "device_name": "Samsung Galaxy S25 (Family)",
+      "hexagon": "v79",
+      "classification": "PROXY",
+      "chipset": "qualcomm-snapdragon-8-elite-for-galaxy",
+      "int8_quality": {
+        "b1_psnr_db": 28.934762999999997,
+        "b2_psnr_db": 28.918259,
+        "psnr_delta_db": 0.0165,
+        "b1_ssim": 0.80942491,
+        "b2_ssim": 0.80892831,
+        "ssim_delta": 0.000497
+      },
+      "b1": {
+        "model_id": "TitanV12_DepthB1_FreshControl",
+        "job_id": "jglwd7e8p",
+        "status": "SUCCESS",
+        "latency_median_ms": 41.23,
+        "latency_mean_ms": 41.154,
+        "latency_min_ms": 34.295,
+        "latency_max_ms": 50.721,
+        "total_operators": 16,
+        "npu_operators": 13,
+        "cpu_fallback_count": 3,
+        "partition_count": 3,
+        "peak_memory_mb": 277.43,
+        "mobile_score": 0.553924,
+        "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB1_FreshControl/profiler_raw_sm8750.json"
+      },
+      "b2": {
+        "model_id": "TitanV12_DepthB2_FreshControl",
+        "job_id": "jgj391kxp",
+        "status": "SUCCESS",
+        "latency_median_ms": 42.752,
+        "latency_mean_ms": 43.239,
+        "latency_min_ms": 36.016,
+        "latency_max_ms": 53.789,
+        "total_operators": 21,
+        "npu_operators": 18,
+        "cpu_fallback_count": 3,
+        "partition_count": 3,
+        "peak_memory_mb": 311.36,
+        "mobile_score": 0.52212,
+        "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/profiler_raw_sm8750.json"
+      },
+      "comparison_b1_minus_b2": {
+        "latency_delta_ms": -1.522,
+        "latency_delta_pct": -3.56,
+        "mobile_score_delta": 0.031804,
+        "mobile_score_delta_pct": 6.09,
+        "trade_off_conclusion": "B1 has higher mobile score (faster runtime offsets PSNR difference)"
+      }
+    },
+    {
+      "soc": "SM8850",
+      "device_name": "Samsung Galaxy S26 (Family)",
+      "hexagon": "v81",
+      "classification": "PROXY",
+      "chipset": "qualcomm-snapdragon-8-elite-gen5-for-galaxy",
+      "int8_quality": {
+        "b1_psnr_db": 28.934762999999997,
+        "b2_psnr_db": 28.918259,
+        "psnr_delta_db": 0.0165,
+        "b1_ssim": 0.80942491,
+        "b2_ssim": 0.80892831,
+        "ssim_delta": 0.000497
+      },
+      "b1": {
+        "model_id": "TitanV12_DepthB1_FreshControl",
+        "job_id": "j56oxvq05",
+        "status": "SUCCESS",
+        "latency_median_ms": 28.014,
+        "latency_mean_ms": 29.414,
+        "latency_min_ms": 26.735,
+        "latency_max_ms": 38.304,
+        "total_operators": 16,
+        "npu_operators": 13,
+        "cpu_fallback_count": 3,
+        "partition_count": 3,
+        "peak_memory_mb": 283.58,
+        "mobile_score": 0.815245,
+        "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB1_FreshControl/profiler_raw_sm8850.json"
+      },
+      "b2": {
+        "model_id": "TitanV12_DepthB2_FreshControl",
+        "job_id": "jpe6q241g",
+        "status": "SUCCESS",
+        "latency_median_ms": 29.417,
+        "latency_mean_ms": 30.406,
+        "latency_min_ms": 28.018,
+        "latency_max_ms": 39.855,
+        "total_operators": 21,
+        "npu_operators": 18,
+        "cpu_fallback_count": 3,
+        "partition_count": 3,
+        "peak_memory_mb": 296.91,
+        "mobile_score": 0.758802,
+        "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/profiler_raw_sm8850.json"
+      },
+      "comparison_b1_minus_b2": {
+        "latency_delta_ms": -1.403,
+        "latency_delta_pct": -4.77,
+        "mobile_score_delta": 0.056443,
+        "mobile_score_delta_pct": 7.44,
+        "trade_off_conclusion": "B1 has higher mobile score (faster runtime offsets PSNR difference)"
+      }
+    }
+  ]
+}

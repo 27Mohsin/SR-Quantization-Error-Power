@@ -1,0 +1,5 @@
+operator_class,share_of_cycles_oldest_target,cycles_oldest_target,cycles_newest_target,compiled_cycle_ratio_oldest_over_newest
+Bilinear resize,0.6133,154379129,137184424,1.125
+Element-wise,0.2137,53789445,56301153,0.955
+Convolution,0.1355,34098081,13213688,2.581
+Layout,0.0376,9468162,14064842,0.673

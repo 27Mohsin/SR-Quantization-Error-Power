@@ -1,0 +1,4 @@
+quantity,n_cells,graph_share,eval_set_share,seed_share,residual_share
+log eps,36,0.6481,0.1013,0.0423,0.2083
+log drop_db,36,0.1723,0.7614,0.0112,0.0552
+log ssim_loss,36,0.6025,0.3692,0.0078,0.0204

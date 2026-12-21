@@ -1,0 +1,5 @@
+model,eps,noise_psnr_db,eps_over_eps_min,headroom_db,quantization_efficiency,measured_ptq_loss_db,attainable_ptq_loss_db,loss_reducible_by_factor
+B1,7.008362e-06,51.54,5.47,7.38,0.1829,0.0239,0.0044,5.46
+B2,8.142357e-06,50.89,6.35,8.03,0.1574,0.0277,0.0044,6.34
+Baseline,1.766087e-05,47.53,13.78,11.39,0.0726,0.0602,0.0044,13.69
+GlobalSkip,1.553355e-05,48.09,12.12,10.84,0.0825,0.0530,0.0044,12.05

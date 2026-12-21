@@ -1,0 +1,7 @@
+contrast,fp32_difference_db,delta_eps_1e6,predicted_int8_db,observed_int8_db,prediction_error_db,predicted_retention,observed_retention,predicted_flips,observed_flips
+B1 - B2,+0.0127,-0.971,+0.0182,+0.0165,0.0017,+1.43,+1.30,0,1
+GlobalSkip - Baseline,+0.0056,-1.276,+0.0128,+0.0127,0.0000,+2.28,+2.27,9,9
+B1 - Baseline,-0.0182,-5.206,+0.0119,+0.0181,0.0062,-0.65,-0.99,12,18
+B1 - GlobalSkip,-0.0238,-3.931,-0.0009,+0.0053,0.0062,+0.04,-0.22,15,20
+B2 - Baseline,-0.0310,-4.235,-0.0063,+0.0015,0.0079,+0.20,-0.05,27,38
+B2 - GlobalSkip,-0.0366,-2.959,-0.0191,-0.0112,0.0079,+0.52,+0.31,23,36

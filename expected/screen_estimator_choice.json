@@ -1,0 +1,273 @@
+{
+  "n_images": 100,
+  "reference_ordering": [
+    "B1",
+    "B2",
+    "GlobalSkip",
+    "Baseline"
+  ],
+  "full_sample": [
+    {
+      "estimator": "moment-on-means",
+      "ordering": "B1|B2|GlobalSkip|Baseline",
+      "matches_reference": 1,
+      "kendall_tau_vs_reference": 1.0,
+      "eps_B1": 7.0083620602613e-06,
+      "eps_B2": 8.142356737104528e-06,
+      "eps_Baseline": 1.7660869211336876e-05,
+      "eps_GlobalSkip": 1.5533549471818823e-05
+    },
+    {
+      "estimator": "mean-of-differences",
+      "ordering": "B1|B2|GlobalSkip|Baseline",
+      "matches_reference": 1,
+      "kendall_tau_vs_reference": 1.0,
+      "eps_B1": 3.0862390197249534e-06,
+      "eps_B2": 3.1187264947824476e-06,
+      "eps_Baseline": 1.1190248377730016e-05,
+      "eps_GlobalSkip": 9.783867362309628e-06
+    },
+    {
+      "estimator": "median-of-differences",
+      "ordering": "B1|B2|GlobalSkip|Baseline",
+      "matches_reference": 1,
+      "kendall_tau_vs_reference": 1.0,
+      "eps_B1": 3.4351573673871167e-06,
+      "eps_B2": 3.800014326500419e-06,
+      "eps_Baseline": 1.0469268980371557e-05,
+      "eps_GlobalSkip": 9.721907302868385e-06
+    },
+    {
+      "estimator": "least-squares-dB",
+      "ordering": "B1|B2|GlobalSkip|Baseline",
+      "matches_reference": 1,
+      "kendall_tau_vs_reference": 1.0,
+      "eps_B1": 3.998140843183644e-06,
+      "eps_B2": 5.195845808673817e-06,
+      "eps_Baseline": 9.802399306016241e-06,
+      "eps_GlobalSkip": 7.108667820240443e-06
+    }
+  ],
+  "n_estimators_agreeing_at_full_sample": 4,
+  "n_estimators": 4,
+  "by_budget": [
+    {
+      "estimator": "moment-on-means",
+      "k_images": 5,
+      "n_draws": 4000,
+      "exact_four_way_agreement": 0.8045,
+      "class_level_agreement": 0.9485,
+      "mean_kendall_tau": 0.9223333333333332
+    },
+    {
+      "estimator": "moment-on-means",
+      "k_images": 10,
+      "n_draws": 4000,
+      "exact_four_way_agreement": 0.91725,
+      "class_level_agreement": 0.991,
+      "mean_kendall_tau": 0.9703333333333334
+    },
+    {
+      "estimator": "moment-on-means",
+      "k_images": 20,
+      "n_draws": 4000,
+      "exact_four_way_agreement": 0.98025,
+      "class_level_agreement": 1.0,
+      "mean_kendall_tau": 0.9934166666666667
+    },
+    {
+      "estimator": "moment-on-means",
+      "k_images": 50,
+      "n_draws": 4000,
+      "exact_four_way_agreement": 0.99975,
+      "class_level_agreement": 1.0,
+      "mean_kendall_tau": 0.9999166666666668
+    },
+    {
+      "estimator": "mean-of-differences",
+      "k_images": 5,
+      "n_draws": 4000,
+      "exact_four_way_agreement": 0.5695,
+      "class_level_agreement": 0.949,
+      "mean_kendall_tau": 0.8415
+    },
+    {
+      "estimator": "mean-of-differences",
+      "k_images": 10,
+      "n_draws": 4000,
+      "exact_four_way_agreement": 0.56525,
+      "class_level_agreement": 0.9925,
+      "mean_kendall_tau": 0.8526666666666667
+    },
+    {
+      "estimator": "mean-of-differences",
+      "k_images": 20,
+      "n_draws": 4000,
+      "exact_four_way_agreement": 0.553,
+      "class_level_agreement": 1.0,
+      "mean_kendall_tau": 0.851
+    },
+    {
+      "estimator": "mean-of-differences",
+      "k_images": 50,
+      "n_draws": 4000,
+      "exact_four_way_agreement": 0.56025,
+      "class_level_agreement": 1.0,
+      "mean_kendall_tau": 0.8534166666666666
+    },
+    {
+      "estimator": "median-of-differences",
+      "k_images": 5,
+      "n_draws": 4000,
+      "exact_four_way_agreement": 0.59275,
+      "class_level_agreement": 0.84275,
+      "mean_kendall_tau": 0.8380833333333333
+    },
+    {
+      "estimator": "median-of-differences",
+      "k_images": 10,
+      "n_draws": 4000,
+      "exact_four_way_agreement": 0.70975,
+      "class_level_agreement": 0.93075,
+      "mean_kendall_tau": 0.8935833333333333
+    },
+    {
+      "estimator": "median-of-differences",
+      "k_images": 20,
+      "n_draws": 4000,
+      "exact_four_way_agreement": 0.80925,
+      "class_level_agreement": 0.98275,
+      "mean_kendall_tau": 0.9345
+    },
+    {
+      "estimator": "median-of-differences",
+      "k_images": 50,
+      "n_draws": 4000,
+      "exact_four_way_agreement": 0.94825,
+      "class_level_agreement": 1.0,
+      "mean_kendall_tau": 0.98275
+    },
+    {
+      "estimator": "least-squares-dB",
+      "k_images": 5,
+      "n_draws": 4000,
+      "exact_four_way_agreement": 0.77625,
+      "class_level_agreement": 0.787,
+      "mean_kendall_tau": 0.9240833333333334
+    },
+    {
+      "estimator": "least-squares-dB",
+      "k_images": 10,
+      "n_draws": 4000,
+      "exact_four_way_agreement": 0.71225,
+      "class_level_agreement": 0.71275,
+      "mean_kendall_tau": 0.904
+    },
+    {
+      "estimator": "least-squares-dB",
+      "k_images": 20,
+      "n_draws": 4000,
+      "exact_four_way_agreement": 0.57825,
+      "class_level_agreement": 0.57825,
+      "mean_kendall_tau": 0.8594166666666665
+    },
+    {
+      "estimator": "least-squares-dB",
+      "k_images": 50,
+      "n_draws": 4000,
+      "exact_four_way_agreement": 0.7765,
+      "class_level_agreement": 0.7765,
+      "mean_kendall_tau": 0.9255
+    }
+  ],
+  "ten_image_best": {
+    "estimator": "moment-on-means",
+    "k_images": 10,
+    "n_draws": 4000,
+    "exact_four_way_agreement": 0.91725,
+    "class_level_agreement": 0.991,
+    "mean_kendall_tau": 0.9703333333333334
+  },
+  "ten_image_worst": {
+    "estimator": "mean-of-differences",
+    "k_images": 10,
+    "n_draws": 4000,
+    "exact_four_way_agreement": 0.56525,
+    "class_level_agreement": 0.9925,
+    "mean_kendall_tau": 0.8526666666666667
+  },
+  "sizing": {
+    "rule": "k >= (z * sd_d / |d|)^2, with d the per-image eps difference of the pair and z the standard normal quantile of the one-sided confidence level",
+    "sd_difference_range": [
+      1.791959491574981e-06,
+      4.370882551796981e-06
+    ],
+    "n_pairs": 6,
+    "n_pairs_within_ten_images_at_95": 5,
+    "largest_k_among_resolvable_at_95": 5.735476761826044,
+    "smallest_eps_ratio_resolved_within_ten": 1.1437448979365958,
+    "unresolvable_pairs": [
+      {
+        "pair": "B1 vs B2",
+        "eps_ratio": 1.010526558328716,
+        "k_for_95": 8231.49978695006
+      }
+    ]
+  },
+  "pairs": [
+    {
+      "pair": "B1 vs GlobalSkip",
+      "eps_ratio": 3.1701586623000995,
+      "mean_difference": 6.697628342584676e-06,
+      "sd_difference": 2.757548872198502e-06,
+      "k_for_90": 0.2784046716180735,
+      "k_for_95": 0.45862619993209786,
+      "k_for_99": 0.9173892859089167
+    },
+    {
+      "pair": "B1 vs Baseline",
+      "eps_ratio": 3.6258527956552418,
+      "mean_difference": 8.10400935800506e-06,
+      "sd_difference": 3.595302946160965e-06,
+      "k_for_90": 0.32325353624117065,
+      "k_for_95": 0.5325073752507985,
+      "k_for_99": 1.0651736878418394
+    },
+    {
+      "pair": "B2 vs Baseline",
+      "eps_ratio": 3.588082634514769,
+      "mean_difference": 8.071521882947566e-06,
+      "sd_difference": 4.370882551796981e-06,
+      "k_for_90": 0.48161453763710765,
+      "k_for_95": 0.7933812458850343,
+      "k_for_99": 1.5869992920678293
+    },
+    {
+      "pair": "B2 vs GlobalSkip",
+      "eps_ratio": 3.137135423281842,
+      "mean_difference": 6.665140867527181e-06,
+      "sd_difference": 4.042467389659767e-06,
+      "k_for_90": 0.6041524709012035,
+      "k_for_95": 0.9952424659350393,
+      "k_for_99": 1.990781981634615
+    },
+    {
+      "pair": "Baseline vs GlobalSkip",
+      "eps_ratio": 1.1437448979365958,
+      "mean_difference": 1.406381015420385e-06,
+      "sd_difference": 2.047672513792813e-06,
+      "k_for_90": 3.4816666049294267,
+      "k_for_95": 5.735476761826044,
+      "k_for_99": 11.472665389935855
+    },
+    {
+      "pair": "B1 vs B2",
+      "eps_ratio": 1.010526558328716,
+      "mean_difference": 3.2487475057494036e-08,
+      "sd_difference": 1.791959491574981e-06,
+      "k_for_90": 4996.853636903803,
+      "k_for_95": 8231.49978695006,
+      "k_for_99": 16465.4564275385
+    }
+  ]
+}

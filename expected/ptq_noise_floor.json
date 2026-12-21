@@ -1,0 +1,385 @@
+{
+  "model": {
+    "equation": "MSE_int8 = MSE_fp32 + eps  =>  drop_dB = 10*log10(1 + eps/MSE_fp32)",
+    "estimators": {
+      "least_squares": "minimises squared residuals of the per-image dB drop; used for the goodness-of-fit numbers",
+      "moment": "eps = MSE(set mean FP32 PSNR) * (10**(set mean drop/10) - 1); the only estimator available when just set means are published, and the one used for every cross-dataset and archived comparison here"
+    },
+    "psnr_convention": "RGB PSNR on the [0,1] range, MSE = 10**(-PSNR/10)",
+    "free_parameters": 1,
+    "note": "eps is an error power and is therefore independent of the PSNR scale of the evaluation protocol; a PTQ loss quoted in dB is not."
+  },
+  "locked_div2k_per_image_fit": {
+    "B1": {
+      "n_images": 100,
+      "estimator": "least squares on the per-image dB drop",
+      "eps": 4.388000581795052e-06,
+      "eps_median_mse_gap": 3.4351573673871167e-06,
+      "eps_mean_mse_gap": 3.0862390197249534e-06,
+      "equivalent_noise_psnr_db": 53.57733323515202,
+      "r2": 0.8562273111897817,
+      "mae_db": 0.005601302607822406,
+      "max_abs_err_db": 0.1232782914387493,
+      "mean_fp32_psnr_db": 28.958644999999997,
+      "mean_drop_db": 0.023881999999999657,
+      "min_drop_db": -0.003600000000002268,
+      "max_drop_db": 0.24459999999999837,
+      "spearman_fp32_vs_drop": 0.9822169550603438,
+      "spearman_p": 5.2912891957368146e-73,
+      "mean_drop_easiest10_db": -0.0005600000000004713,
+      "mean_fp32_easiest10_db": 22.288089999999997,
+      "mean_drop_hardest10_db": 0.11583999999999932,
+      "mean_fp32_hardest10_db": 36.750530000000005
+    },
+    "B2": {
+      "n_images": 100,
+      "estimator": "least squares on the per-image dB drop",
+      "eps": 5.359492110875854e-06,
+      "eps_median_mse_gap": 3.800014326500419e-06,
+      "eps_mean_mse_gap": 3.1187264947824476e-06,
+      "equivalent_noise_psnr_db": 52.70876364018976,
+      "r2": 0.877521730682572,
+      "mae_db": 0.008092431395020463,
+      "max_abs_err_db": 0.12996023658031938,
+      "mean_fp32_psnr_db": 28.945912,
+      "mean_drop_db": 0.027653000000000177,
+      "min_drop_db": -0.006000000000000227,
+      "max_drop_db": 0.31990000000000407,
+      "spearman_fp32_vs_drop": 0.9576832605941475,
+      "spearman_p": 8.280993205925205e-55,
+      "mean_drop_easiest10_db": -0.0028600000000000847,
+      "mean_fp32_easiest10_db": 23.358169999999998,
+      "mean_drop_hardest10_db": 0.13969000000000165,
+      "mean_fp32_hardest10_db": 36.74932
+    },
+    "Baseline": {
+      "n_images": 100,
+      "estimator": "least squares on the per-image dB drop",
+      "eps": 9.59430119606565e-06,
+      "eps_median_mse_gap": 1.0469268980371557e-05,
+      "eps_mean_mse_gap": 1.1190248377730016e-05,
+      "equivalent_noise_psnr_db": 50.17986651751295,
+      "r2": 0.9634210363988062,
+      "mae_db": 0.008443039450610555,
+      "max_abs_err_db": 0.07410557769164194,
+      "mean_fp32_psnr_db": 28.976892,
+      "mean_drop_db": 0.06018287999999991,
+      "min_drop_db": 0.0029930000000000234,
+      "max_drop_db": 0.48303699999999594,
+      "spearman_fp32_vs_drop": 0.9736213621362135,
+      "spearman_p": 1.0614139778133394e-64,
+      "mean_drop_easiest10_db": 0.008037799999999961,
+      "mean_fp32_easiest10_db": 22.3242,
+      "mean_drop_hardest10_db": 0.23745119999999886,
+      "mean_fp32_hardest10_db": 37.28260999999999
+    },
+    "GlobalSkip": {
+      "n_images": 100,
+      "estimator": "least squares on the per-image dB drop",
+      "eps": 8.3186417718391e-06,
+      "eps_median_mse_gap": 9.721907302868385e-06,
+      "eps_mean_mse_gap": 9.783867362309628e-06,
+      "equivalent_noise_psnr_db": 50.79947577453084,
+      "r2": 0.9436463857981878,
+      "mae_db": 0.00804769556708155,
+      "max_abs_err_db": 0.11726108058641427,
+      "mean_fp32_psnr_db": 28.98249,
+      "mean_drop_db": 0.053045560000000054,
+      "min_drop_db": 0.003080999999998113,
+      "max_drop_db": 0.41562300000000363,
+      "spearman_fp32_vs_drop": 0.9846384638463844,
+      "spearman_p": 4.300237151366156e-76,
+      "mean_drop_easiest10_db": 0.007458799999999854,
+      "mean_fp32_easiest10_db": 22.47708,
+      "mean_drop_hardest10_db": 0.21065719999999927,
+      "mean_fp32_hardest10_db": 37.26694
+    }
+  },
+  "calibration_transfer": {
+    "B1": {
+      "5": {
+        "mean_abs_error_db": 0.008061793956949689,
+        "p95_abs_error_db": 0.012238176635991522,
+        "n_draws": 500
+      },
+      "10": {
+        "mean_abs_error_db": 0.007890160821818893,
+        "p95_abs_error_db": 0.010717149894419367,
+        "n_draws": 500
+      },
+      "20": {
+        "mean_abs_error_db": 0.007622364215659629,
+        "p95_abs_error_db": 0.009691549866158142,
+        "n_draws": 500
+      },
+      "50": {
+        "mean_abs_error_db": 0.0074727619602088765,
+        "p95_abs_error_db": 0.010219790715080536,
+        "n_draws": 500
+      }
+    },
+    "B2": {
+      "5": {
+        "mean_abs_error_db": 0.01184083132909828,
+        "p95_abs_error_db": 0.0193492899672641,
+        "n_draws": 500
+      },
+      "10": {
+        "mean_abs_error_db": 0.011331326601847895,
+        "p95_abs_error_db": 0.015333275696297347,
+        "n_draws": 500
+      },
+      "20": {
+        "mean_abs_error_db": 0.011009860062754841,
+        "p95_abs_error_db": 0.014371415189065465,
+        "n_draws": 500
+      },
+      "50": {
+        "mean_abs_error_db": 0.010811785420008645,
+        "p95_abs_error_db": 0.014635056832970603,
+        "n_draws": 500
+      }
+    },
+    "Baseline": {
+      "5": {
+        "mean_abs_error_db": 0.010060075536691951,
+        "p95_abs_error_db": 0.01643441516364808,
+        "n_draws": 500
+      },
+      "10": {
+        "mean_abs_error_db": 0.00919981019481637,
+        "p95_abs_error_db": 0.012433333502226276,
+        "n_draws": 500
+      },
+      "20": {
+        "mean_abs_error_db": 0.008736585222524731,
+        "p95_abs_error_db": 0.011266020424575902,
+        "n_draws": 500
+      },
+      "50": {
+        "mean_abs_error_db": 0.008487421417059746,
+        "p95_abs_error_db": 0.011231656995533166,
+        "n_draws": 500
+      }
+    },
+    "GlobalSkip": {
+      "5": {
+        "mean_abs_error_db": 0.007321855285471502,
+        "p95_abs_error_db": 0.010058532457633418,
+        "n_draws": 500
+      },
+      "10": {
+        "mean_abs_error_db": 0.006924224684147074,
+        "p95_abs_error_db": 0.008750428680103176,
+        "n_draws": 500
+      },
+      "20": {
+        "mean_abs_error_db": 0.006721542070777508,
+        "p95_abs_error_db": 0.008389504625809866,
+        "n_draws": 500
+      },
+      "50": {
+        "mean_abs_error_db": 0.0065710068593943585,
+        "p95_abs_error_db": 0.009694675693237124,
+        "n_draws": 500
+      }
+    }
+  },
+  "cross_dataset_invariance": {
+    "B1": {
+      "DIV2K": {
+        "fp32_psnr_db": 28.958645,
+        "drop_db": 0.023882,
+        "eps": 7.008362060261461e-06,
+        "n_images": 100,
+        "note": "seed 42, locked protocol"
+      },
+      "Set5": {
+        "fp32_psnr_db": 29.277913933333334,
+        "drop_db": 0.024850466666666664,
+        "eps": 6.7764456576032915e-06,
+        "n_images": 5,
+        "note": "three-seed mean, adapted fixed-720p protocol"
+      },
+      "Urban100": {
+        "fp32_psnr_db": 23.845970706666666,
+        "drop_db": 0.0077822333333333335,
+        "eps": 7.397960971674137e-06,
+        "n_images": 100,
+        "note": "three-seed mean, adapted fixed-720p protocol"
+      },
+      "eps_ratio_set5_over_urban100": 0.9159882950923167,
+      "drop_ratio_set5_over_urban100": 3.193230734964684,
+      "predicted_drop_ratio": 3.4929657133922443,
+      "drop_ratio_relative_error_pct": -8.581102794062879
+    },
+    "B2": {
+      "DIV2K": {
+        "fp32_psnr_db": 28.945912,
+        "drop_db": 0.027653,
+        "eps": 8.142356737104156e-06,
+        "n_images": 100,
+        "note": "seed 42, locked protocol"
+      },
+      "Set5": {
+        "fp32_psnr_db": 29.281832866666665,
+        "drop_db": 0.031675,
+        "eps": 8.636419675964899e-06,
+        "n_images": 5,
+        "note": "three-seed mean, adapted fixed-720p protocol"
+      },
+      "Urban100": {
+        "fp32_psnr_db": 23.839380043333332,
+        "drop_db": 0.007894786666666667,
+        "eps": 7.5164518973011976e-06,
+        "n_images": 100,
+        "note": "three-seed mean, adapted fixed-720p protocol"
+      },
+      "eps_ratio_set5_over_urban100": 1.1490021879958852,
+      "drop_ratio_set5_over_urban100": 4.012141345596841,
+      "predicted_drop_ratio": 3.501428660884334,
+      "drop_ratio_relative_error_pct": 14.585837216044236
+    },
+    "Baseline": {
+      "DIV2K": {
+        "fp32_psnr_db": 28.976892,
+        "drop_db": 0.060183,
+        "eps": 1.7660904670300116e-05,
+        "n_images": 100,
+        "note": "seed 42, locked protocol"
+      },
+      "Set5": {
+        "fp32_psnr_db": 29.283862,
+        "drop_db": 0.0543868,
+        "eps": 1.4860902100950495e-05,
+        "n_images": 5,
+        "note": "three-seed mean, adapted fixed-720p protocol"
+      },
+      "Urban100": {
+        "fp32_psnr_db": 23.84212542,
+        "drop_db": 0.01654256,
+        "eps": 1.5755538662424687e-05,
+        "n_images": 100,
+        "note": "three-seed mean, adapted fixed-720p protocol"
+      },
+      "eps_ratio_set5_over_urban100": 0.9432176467817119,
+      "drop_ratio_set5_over_urban100": 3.287689450725885,
+      "predicted_drop_ratio": 3.5008512489551973,
+      "drop_ratio_relative_error_pct": -6.088856197272846
+    },
+    "GlobalSkip": {
+      "DIV2K": {
+        "fp32_psnr_db": 28.98249,
+        "drop_db": 0.053046,
+        "eps": 1.5533679107318925e-05,
+        "n_images": 100,
+        "note": "seed 42, locked protocol"
+      },
+      "Set5": {
+        "fp32_psnr_db": 29.283062533333332,
+        "drop_db": 0.041495333333333335,
+        "eps": 1.132361543282393e-05,
+        "n_images": 5,
+        "note": "three-seed mean, adapted fixed-720p protocol"
+      },
+      "Urban100": {
+        "fp32_psnr_db": 23.84288061,
+        "drop_db": 0.013066723333333334,
+        "eps": 1.2437921840449813e-05,
+        "n_images": 100,
+        "note": "three-seed mean, adapted fixed-720p protocol"
+      },
+      "eps_ratio_set5_over_urban100": 0.9104105636038001,
+      "drop_ratio_set5_over_urban100": 3.175649493356789,
+      "predicted_drop_ratio": 3.4995982632690845,
+      "drop_ratio_relative_error_pct": -9.256741646959348
+    }
+  },
+  "cross_dataset_ranking": {
+    "DIV2K": {
+      "by_eps": [
+        "B1",
+        "B2",
+        "GlobalSkip",
+        "Baseline"
+      ],
+      "by_drop_db": [
+        "B1",
+        "B2",
+        "GlobalSkip",
+        "Baseline"
+      ]
+    },
+    "Set5": {
+      "by_eps": [
+        "B1",
+        "B2",
+        "GlobalSkip",
+        "Baseline"
+      ],
+      "by_drop_db": [
+        "B1",
+        "B2",
+        "GlobalSkip",
+        "Baseline"
+      ]
+    },
+    "Urban100": {
+      "by_eps": [
+        "B1",
+        "B2",
+        "GlobalSkip",
+        "Baseline"
+      ],
+      "by_drop_db": [
+        "B1",
+        "B2",
+        "GlobalSkip",
+        "Baseline"
+      ]
+    }
+  },
+  "cross_dataset_ranking_identical_by_eps": true,
+  "archived_nested_skip_scale_free": {
+    "C0": {
+      "n_skips": 0,
+      "archived_fp32_psnr_db": 33.3921,
+      "archived_drop_db": 0.20609999999999928,
+      "eps": 2.2255093990705074e-05,
+      "equivalent_noise_psnr_db": 46.5257056720674,
+      "implied_drop_at_locked_scale_db": 0.07575658840480118
+    },
+    "C1": {
+      "n_skips": 1,
+      "archived_fp32_psnr_db": 33.3682,
+      "archived_drop_db": 0.4883999999999986,
+      "eps": 5.4804998778881824e-05,
+      "equivalent_noise_psnr_db": 42.61179827590895,
+      "implied_drop_at_locked_scale_db": 0.18423002867483373
+    },
+    "C2": {
+      "n_skips": 2,
+      "archived_fp32_psnr_db": 33.2606,
+      "archived_drop_db": 0.9214999999999947,
+      "eps": 0.0001115681978335439,
+      "equivalent_noise_psnr_db": 39.524595820443245,
+      "implied_drop_at_locked_scale_db": 0.3671454415450338
+    },
+    "C3": {
+      "n_skips": 3,
+      "archived_fp32_psnr_db": 33.1846,
+      "archived_drop_db": 1.5805000000000042,
+      "eps": 0.0002108478309901444,
+      "equivalent_noise_psnr_db": 36.76030862250999,
+      "implied_drop_at_locked_scale_db": 0.669639899785991
+    },
+    "_summary": {
+      "locked_fp32_reference_db": 28.98,
+      "drop_ratio_C3_over_C0": 7.668607472100969,
+      "eps_ratio_C3_over_C0": 9.474137969410771,
+      "fresh_baseline_locked_eps": 1.7660904670300116e-05,
+      "fresh_baseline_locked_drop_db": 0.060183,
+      "note": "C0 and the fresh Baseline share the 143,744-parameter topology but were trained and calibrated under different protocols, so their eps values are not expected to coincide exactly; the comparison shows the magnitude the scale conversion accounts for."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+unit,dataset,metric,contrast,n_used,effect,sd,required_n_for_80pct_power,achieved_power_at_n_used
+seed,DIV2K,INT8 PSNR,B1-B2,3,+0.008321,0.007345,7,0.501
+seed,DIV2K,PTQ loss,B1-B2,3,-0.003381,0.002957,7,0.508
+seed,DIV2K,INT8 PSNR,GlobalSkip-Baseline,3,+0.008859,0.013983,20,0.195
+seed,DIV2K,PTQ loss,GlobalSkip-Baseline,3,-0.009835,0.016198,22,0.183
+image,DIV2K,INT8 PSNR,B1-B2,100,+0.016504,0.029048,25,1.000
+image,DIV2K,PTQ loss,B1-B2,100,-0.003771,0.011138,69,0.923
+image,DIV2K,INT8 SSIM,B1-B2,100,+0.000497,0.000829,22,1.000
+image,DIV2K,SSIM PTQ loss,B1-B2,100,-0.000407,0.000286,4,1.000
+image,DIV2K,INT8 PSNR,GlobalSkip-Baseline,100,+0.012735,0.016130,13,1.000
+image,DIV2K,PTQ loss,GlobalSkip-Baseline,100,-0.007137,0.013577,29,1.000
+image,DIV2K,INT8 SSIM,GlobalSkip-Baseline,100,+0.000626,0.000614,8,1.000
+image,DIV2K,SSIM PTQ loss,GlobalSkip-Baseline,100,-0.000573,0.000682,12,1.000
+seed,Set5,LPIPS PTQ loss,B1-B2,3,-0.013153,0.003064,2,1.000
+seed,Set5,LPIPS PTQ loss,GlobalSkip-Baseline,3,-0.016437,0.011168,4,0.722
+seed,Urban100,LPIPS PTQ loss,B1-B2,3,-0.001432,0.001028,5,0.675
+seed,Urban100,LPIPS PTQ loss,GlobalSkip-Baseline,3,-0.002925,0.002389,6,0.564

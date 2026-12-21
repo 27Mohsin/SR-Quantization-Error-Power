@@ -1,0 +1,299 @@
+{
+  "variance_three_way": {
+    "log_eps": {
+      "n_cells": 36,
+      "graph_share": 0.6481327738985321,
+      "eval_set_share": 0.10127041783936405,
+      "seed_share": 0.04231680487363594,
+      "residual_share": 0.208280003388468,
+      "ss_total": 4.983325575391155
+    },
+    "log_drop_db": {
+      "n_cells": 36,
+      "graph_share": 0.17227346894041753,
+      "eval_set_share": 0.7613646466778766,
+      "seed_share": 0.011191325840967364,
+      "residual_share": 0.05517055854073844,
+      "ss_total": 18.74158049221778
+    },
+    "log_ssim_loss": {
+      "n_cells": 36,
+      "graph_share": 0.6025463062713534,
+      "eval_set_share": 0.3691953002913795,
+      "seed_share": 0.007829377582582765,
+      "residual_share": 0.020429015854684287,
+      "ss_total": 4.426067522015028
+    }
+  },
+  "ordering_per_checkpoint": {
+    "reference_ordering": [
+      "B1",
+      "B2",
+      "GlobalSkip",
+      "Baseline"
+    ],
+    "n_cells": 9,
+    "n_exact_matches": 4,
+    "mean_kendall_tau": 0.814814814814815,
+    "min_kendall_tau": 0.6666666666666669,
+    "n_class_separated": 9,
+    "class_margin_ratio_range": [
+      1.071263376986439,
+      1.907762040998666
+    ]
+  },
+  "ordering_cells": [
+    {
+      "dataset": "DIV2K",
+      "seed": "42",
+      "ordering": "B1|B2|GlobalSkip|Baseline",
+      "exact_match": 1,
+      "kendall_tau_vs_reference": 1.0,
+      "class_separated": 1,
+      "class_margin_ratio": 1.907762040998666
+    },
+    {
+      "dataset": "DIV2K",
+      "seed": "123",
+      "ordering": "B1|B2|GlobalSkip|Baseline",
+      "exact_match": 1,
+      "kendall_tau_vs_reference": 1.0,
+      "class_separated": 1,
+      "class_margin_ratio": 1.3463776780583554
+    },
+    {
+      "dataset": "DIV2K",
+      "seed": "2026",
+      "ordering": "B1|B2|Baseline|GlobalSkip",
+      "exact_match": 0,
+      "kendall_tau_vs_reference": 0.6666666666666669,
+      "class_separated": 1,
+      "class_margin_ratio": 1.3329818734181285
+    },
+    {
+      "dataset": "Set5",
+      "seed": "42",
+      "ordering": "B1|B2|GlobalSkip|Baseline",
+      "exact_match": 1,
+      "kendall_tau_vs_reference": 1.0,
+      "class_separated": 1,
+      "class_margin_ratio": 1.3378455488723944
+    },
+    {
+      "dataset": "Set5",
+      "seed": "123",
+      "ordering": "B2|B1|GlobalSkip|Baseline",
+      "exact_match": 0,
+      "kendall_tau_vs_reference": 0.6666666666666669,
+      "class_separated": 1,
+      "class_margin_ratio": 1.1649104996934359
+    },
+    {
+      "dataset": "Set5",
+      "seed": "2026",
+      "ordering": "B1|B2|Baseline|GlobalSkip",
+      "exact_match": 0,
+      "kendall_tau_vs_reference": 0.6666666666666669,
+      "class_separated": 1,
+      "class_margin_ratio": 1.2285181214586072
+    },
+    {
+      "dataset": "Urban100",
+      "seed": "42",
+      "ordering": "B1|B2|GlobalSkip|Baseline",
+      "exact_match": 1,
+      "kendall_tau_vs_reference": 1.0,
+      "class_separated": 1,
+      "class_margin_ratio": 1.7720977565560296
+    },
+    {
+      "dataset": "Urban100",
+      "seed": "123",
+      "ordering": "B2|B1|GlobalSkip|Baseline",
+      "exact_match": 0,
+      "kendall_tau_vs_reference": 0.6666666666666669,
+      "class_separated": 1,
+      "class_margin_ratio": 1.071263376986439
+    },
+    {
+      "dataset": "Urban100",
+      "seed": "2026",
+      "ordering": "B1|B2|Baseline|GlobalSkip",
+      "exact_match": 0,
+      "kendall_tau_vs_reference": 0.6666666666666669,
+      "class_separated": 1,
+      "class_margin_ratio": 1.3332363174223736
+    }
+  ],
+  "locked_capacity_law": {
+    "block_counts": {
+      "B1": 1,
+      "B2": 2,
+      "Baseline": 8
+    },
+    "n_cells": 9,
+    "eps_exponent_mean": 0.3696126031232648,
+    "eps_exponent_sd": 0.11418875918171091,
+    "eps_exponent_range": [
+      0.20345492025814657,
+      0.5006602172896903
+    ],
+    "eps_exponent_ci95": [
+      0.28183935283431216,
+      0.4573858534122175
+    ],
+    "eps_exponent_t": 9.710568862608255,
+    "eps_exponent_p": 1.0564695113278202e-05,
+    "n_cells_positive": 9,
+    "fp32_mse_exponent_mean": -0.0010467392526891954,
+    "fp32_mse_exponent_sd": 0.0014456056040080768,
+    "archived_single_seed_eps_exponent": 0.7979938580549085,
+    "archived_single_seed_eps_r2": 0.9742008528833717,
+    "archived_over_locked": 2.159000670734108,
+    "per_cell": [
+      {
+        "dataset": "DIV2K",
+        "seed": "42",
+        "eps_exponent": 0.46076293153353454,
+        "eps_r2": 0.9673422153401587,
+        "fp32_mse_exponent": -0.002466958715494422,
+        "fp32_mse_r2": 0.5307075976008798
+      },
+      {
+        "dataset": "DIV2K",
+        "seed": "123",
+        "eps_exponent": 0.38647304563263934,
+        "eps_r2": 0.8987520453494995,
+        "fp32_mse_exponent": -0.0026527494082299557,
+        "fp32_mse_r2": 0.7335450305553397
+      },
+      {
+        "dataset": "DIV2K",
+        "seed": "2026",
+        "eps_exponent": 0.2160415592773642,
+        "eps_r2": 0.9987815984301048,
+        "fp32_mse_exponent": -0.0033623369773559467,
+        "fp32_mse_r2": 0.9555800407698132
+      },
+      {
+        "dataset": "Set5",
+        "seed": "42",
+        "eps_exponent": 0.27787602929370026,
+        "eps_r2": 0.999184779966182,
+        "fp32_mse_exponent": -0.0004125122852113583,
+        "fp32_mse_r2": 0.6959842787894507
+      },
+      {
+        "dataset": "Set5",
+        "seed": "123",
+        "eps_exponent": 0.48006248162150267,
+        "eps_r2": 0.8498877372560538,
+        "fp32_mse_exponent": -0.0005901167979993826,
+        "fp32_mse_r2": 0.9444594067564879
+      },
+      {
+        "dataset": "Set5",
+        "seed": "2026",
+        "eps_exponent": 0.3514999065901721,
+        "eps_r2": 0.7998395152326732,
+        "fp32_mse_exponent": -0.0008354459334174956,
+        "fp32_mse_r2": 0.8854826528569258
+      },
+      {
+        "dataset": "Urban100",
+        "seed": "42",
+        "eps_exponent": 0.4496823366126337,
+        "eps_r2": 0.9994591355619326,
+        "fp32_mse_exponent": 0.0008451763353694556,
+        "fp32_mse_r2": 0.3752208450669586
+      },
+      {
+        "dataset": "Urban100",
+        "seed": "123",
+        "eps_exponent": 0.5006602172896903,
+        "eps_r2": 0.6504360725444549,
+        "fp32_mse_exponent": 0.000357846399201897,
+        "fp32_mse_r2": 0.36150594558634996
+      },
+      {
+        "dataset": "Urban100",
+        "seed": "2026",
+        "eps_exponent": 0.20345492025814657,
+        "eps_r2": 0.9997085410471535,
+        "fp32_mse_exponent": -0.0003035558910655499,
+        "fp32_mse_r2": 0.36836089235762354
+      }
+    ]
+  },
+  "skip_placement": {
+    "nested_placement": {
+      "source": "archived nested-skip sweep, single seed, 143,744 parameters",
+      "eps_per_skip_multiplier": 2.1159881683201425,
+      "n_skips_added": 3,
+      "eps_values": [
+        2.225509399070519e-05,
+        5.4804998778882285e-05,
+        0.00011156819783354359,
+        0.00021084783099014487
+      ]
+    },
+    "full_body_placement": {
+      "source": "locked protocol, 143,744 parameters, 9 (set, seed) cells",
+      "eps_multiplier_mean": 0.8554557923063161,
+      "eps_multiplier_sd": 0.27949606816764083,
+      "eps_multiplier_range": [
+        0.4380716215183877,
+        1.2108873976015069
+      ],
+      "n_cells_below_one": 6,
+      "per_cell": [
+        {
+          "dataset": "DIV2K",
+          "seed": "42",
+          "eps_multiplier": 0.879551721574122
+        },
+        {
+          "dataset": "DIV2K",
+          "seed": "123",
+          "eps_multiplier": 0.6401898010813671
+        },
+        {
+          "dataset": "DIV2K",
+          "seed": "2026",
+          "eps_multiplier": 1.0909839131224595
+        },
+        {
+          "dataset": "Set5",
+          "seed": "42",
+          "eps_multiplier": 0.9217769625509147
+        },
+        {
+          "dataset": "Set5",
+          "seed": "123",
+          "eps_multiplier": 0.4653909882693839
+        },
+        {
+          "dataset": "Set5",
+          "seed": "2026",
+          "eps_multiplier": 1.0861447608700294
+        },
+        {
+          "dataset": "Urban100",
+          "seed": "42",
+          "eps_multiplier": 0.9661049641686733
+        },
+        {
+          "dataset": "Urban100",
+          "seed": "123",
+          "eps_multiplier": 0.4380716215183877
+        },
+        {
+          "dataset": "Urban100",
+          "seed": "2026",
+          "eps_multiplier": 1.2108873976015069
+        }
+      ]
+    },
+    "placement_span": 2.473521352418949
+  }
+}

@@ -1,0 +1,11 @@
+contrast,soc,generation,cycle_ratio,overlap_ratio,forecast_pct,audited_pct,sign_agrees,audit_resolved
+B1 - B2,SM8450,1,0.9234,0.9897,-7.66,-6.52,1,1
+B1 - B2,SM8550,2,0.9446,0.9852,-5.54,-3.47,1,1
+B1 - B2,SM8650,3,0.9479,0.9816,-5.21,-2.50,1,1
+B1 - B2,SM8750,4,0.9477,1.0063,-5.23,-4.14,1,1
+B1 - B2,SM8850,5,0.9349,1.0059,-6.51,-0.38,1,0
+GlobalSkip - Baseline,SM8450,1,0.9455,1.1146,-5.45,-15.17,1,1
+GlobalSkip - Baseline,SM8550,2,0.9475,1.0925,-5.25,-12.43,1,1
+GlobalSkip - Baseline,SM8650,3,1.0276,0.9963,+2.76,+1.63,1,1
+GlobalSkip - Baseline,SM8750,4,1.0267,1.0219,+2.67,+3.29,1,1
+GlobalSkip - Baseline,SM8850,5,1.0234,0.9847,+2.34,+0.31,1,0

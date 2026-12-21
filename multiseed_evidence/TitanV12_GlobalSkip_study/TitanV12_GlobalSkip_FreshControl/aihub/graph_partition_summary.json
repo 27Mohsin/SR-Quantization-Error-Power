@@ -1,0 +1,1132 @@
+{
+  "sm8850_family": {
+    "soc": "SM8850",
+    "device_name": "Samsung Galaxy S26 (Family)",
+    "classification": "PROXY",
+    "total_operators": 52,
+    "npu_operators": 49,
+    "cpu_operators": 3,
+    "npu_percentage": 94.23,
+    "cpu_fallback_operators": [
+      {
+        "index": 45,
+        "name": "model_2/tf.reshape/Reshape",
+        "type": "RESHAPE",
+        "time_us": 740
+      },
+      {
+        "index": 46,
+        "name": "model_2/tf.compat.v1.transpose_3/transpose",
+        "type": "TRANSPOSE",
+        "time_us": 5120
+      },
+      {
+        "index": 47,
+        "name": "model_2/tf.reshape_1/Reshape",
+        "type": "RESHAPE",
+        "time_us": 756
+      }
+    ],
+    "partitions": [
+      {
+        "partition_index": 0,
+        "backend": "NPU",
+        "start_index": 0,
+        "end_index": 44,
+        "count": 45,
+        "total_time_us": 118350,
+        "operators": [
+          "RESIZE_BILINEAR",
+          "CONV_2D",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "ADD",
+          "CONV_2D",
+          "TRANSPOSE"
+        ]
+      },
+      {
+        "partition_index": 1,
+        "backend": "CPU",
+        "start_index": 45,
+        "end_index": 47,
+        "count": 3,
+        "total_time_us": 6616,
+        "operators": [
+          "RESHAPE",
+          "TRANSPOSE",
+          "RESHAPE"
+        ]
+      },
+      {
+        "partition_index": 2,
+        "backend": "NPU",
+        "start_index": 48,
+        "end_index": 51,
+        "count": 4,
+        "total_time_us": 7365,
+        "operators": [
+          "TRANSPOSE",
+          "ADD",
+          "MINIMUM",
+          "RELU"
+        ]
+      }
+    ]
+  },
+  "sm8750_family": {
+    "soc": "SM8750",
+    "device_name": "Samsung Galaxy S25 (Family)",
+    "classification": "PROXY",
+    "total_operators": 52,
+    "npu_operators": 49,
+    "cpu_operators": 3,
+    "npu_percentage": 94.23,
+    "cpu_fallback_operators": [
+      {
+        "index": 45,
+        "name": "model_2/tf.reshape/Reshape",
+        "type": "RESHAPE",
+        "time_us": 1226
+      },
+      {
+        "index": 46,
+        "name": "model_2/tf.compat.v1.transpose_3/transpose",
+        "type": "TRANSPOSE",
+        "time_us": 4765
+      },
+      {
+        "index": 47,
+        "name": "model_2/tf.reshape_1/Reshape",
+        "type": "RESHAPE",
+        "time_us": 1070
+      }
+    ],
+    "partitions": [
+      {
+        "partition_index": 0,
+        "backend": "NPU",
+        "start_index": 0,
+        "end_index": 44,
+        "count": 45,
+        "total_time_us": 141247,
+        "operators": [
+          "RESIZE_BILINEAR",
+          "CONV_2D",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "ADD",
+          "CONV_2D",
+          "TRANSPOSE"
+        ]
+      },
+      {
+        "partition_index": 1,
+        "backend": "CPU",
+        "start_index": 45,
+        "end_index": 47,
+        "count": 3,
+        "total_time_us": 7061,
+        "operators": [
+          "RESHAPE",
+          "TRANSPOSE",
+          "RESHAPE"
+        ]
+      },
+      {
+        "partition_index": 2,
+        "backend": "NPU",
+        "start_index": 48,
+        "end_index": 51,
+        "count": 4,
+        "total_time_us": 7110,
+        "operators": [
+          "TRANSPOSE",
+          "ADD",
+          "MINIMUM",
+          "RELU"
+        ]
+      }
+    ]
+  },
+  "sm8650_family": {
+    "soc": "SM8650",
+    "device_name": "Samsung Galaxy S24 (Family)",
+    "classification": "CANONICAL",
+    "total_operators": 52,
+    "npu_operators": 49,
+    "cpu_operators": 3,
+    "npu_percentage": 94.23,
+    "cpu_fallback_operators": [
+      {
+        "index": 45,
+        "name": "model_2/tf.reshape/Reshape",
+        "type": "RESHAPE",
+        "time_us": 1076
+      },
+      {
+        "index": 46,
+        "name": "model_2/tf.compat.v1.transpose_3/transpose",
+        "type": "TRANSPOSE",
+        "time_us": 4184
+      },
+      {
+        "index": 47,
+        "name": "model_2/tf.reshape_1/Reshape",
+        "type": "RESHAPE",
+        "time_us": 1005
+      }
+    ],
+    "partitions": [
+      {
+        "partition_index": 0,
+        "backend": "NPU",
+        "start_index": 0,
+        "end_index": 44,
+        "count": 45,
+        "total_time_us": 129149,
+        "operators": [
+          "RESIZE_BILINEAR",
+          "CONV_2D",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "ADD",
+          "CONV_2D",
+          "TRANSPOSE"
+        ]
+      },
+      {
+        "partition_index": 1,
+        "backend": "CPU",
+        "start_index": 45,
+        "end_index": 47,
+        "count": 3,
+        "total_time_us": 6265,
+        "operators": [
+          "RESHAPE",
+          "TRANSPOSE",
+          "RESHAPE"
+        ]
+      },
+      {
+        "partition_index": 2,
+        "backend": "NPU",
+        "start_index": 48,
+        "end_index": 51,
+        "count": 4,
+        "total_time_us": 6559,
+        "operators": [
+          "TRANSPOSE",
+          "ADD",
+          "MINIMUM",
+          "RELU"
+        ]
+      }
+    ]
+  },
+  "sm8550_family": {
+    "soc": "SM8550",
+    "device_name": "Samsung Galaxy S23 (Family)",
+    "classification": "CANONICAL",
+    "total_operators": 52,
+    "npu_operators": 49,
+    "cpu_operators": 3,
+    "npu_percentage": 94.23,
+    "cpu_fallback_operators": [
+      {
+        "index": 45,
+        "name": "model_2/tf.reshape/Reshape",
+        "type": "RESHAPE",
+        "time_us": 1144
+      },
+      {
+        "index": 46,
+        "name": "model_2/tf.compat.v1.transpose_3/transpose",
+        "type": "TRANSPOSE",
+        "time_us": 4841
+      },
+      {
+        "index": 47,
+        "name": "model_2/tf.reshape_1/Reshape",
+        "type": "RESHAPE",
+        "time_us": 1056
+      }
+    ],
+    "partitions": [
+      {
+        "partition_index": 0,
+        "backend": "NPU",
+        "start_index": 0,
+        "end_index": 44,
+        "count": 45,
+        "total_time_us": 180822,
+        "operators": [
+          "RESIZE_BILINEAR",
+          "CONV_2D",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "ADD",
+          "CONV_2D",
+          "TRANSPOSE"
+        ]
+      },
+      {
+        "partition_index": 1,
+        "backend": "CPU",
+        "start_index": 45,
+        "end_index": 47,
+        "count": 3,
+        "total_time_us": 7041,
+        "operators": [
+          "RESHAPE",
+          "TRANSPOSE",
+          "RESHAPE"
+        ]
+      },
+      {
+        "partition_index": 2,
+        "backend": "NPU",
+        "start_index": 48,
+        "end_index": 51,
+        "count": 4,
+        "total_time_us": 8923,
+        "operators": [
+          "TRANSPOSE",
+          "ADD",
+          "MINIMUM",
+          "RELU"
+        ]
+      }
+    ]
+  },
+  "sm8450_family": {
+    "soc": "SM8450",
+    "device_name": "Samsung Galaxy S22 (Family)",
+    "classification": "CANONICAL",
+    "total_operators": 52,
+    "npu_operators": 49,
+    "cpu_operators": 3,
+    "npu_percentage": 94.23,
+    "cpu_fallback_operators": [
+      {
+        "index": 45,
+        "name": "model_2/tf.reshape/Reshape",
+        "type": "RESHAPE",
+        "time_us": 1247
+      },
+      {
+        "index": 46,
+        "name": "model_2/tf.compat.v1.transpose_3/transpose",
+        "type": "TRANSPOSE",
+        "time_us": 7096
+      },
+      {
+        "index": 47,
+        "name": "model_2/tf.reshape_1/Reshape",
+        "type": "RESHAPE",
+        "time_us": 1143
+      }
+    ],
+    "partitions": [
+      {
+        "partition_index": 0,
+        "backend": "NPU",
+        "start_index": 0,
+        "end_index": 44,
+        "count": 45,
+        "total_time_us": 190576,
+        "operators": [
+          "RESIZE_BILINEAR",
+          "CONV_2D",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "ADD",
+          "CONV_2D",
+          "TRANSPOSE"
+        ]
+      },
+      {
+        "partition_index": 1,
+        "backend": "CPU",
+        "start_index": 45,
+        "end_index": 47,
+        "count": 3,
+        "total_time_us": 9486,
+        "operators": [
+          "RESHAPE",
+          "TRANSPOSE",
+          "RESHAPE"
+        ]
+      },
+      {
+        "partition_index": 2,
+        "backend": "NPU",
+        "start_index": 48,
+        "end_index": 51,
+        "count": 4,
+        "total_time_us": 9031,
+        "operators": [
+          "TRANSPOSE",
+          "ADD",
+          "MINIMUM",
+          "RELU"
+        ]
+      }
+    ]
+  },
+  "sm8850_individual": {
+    "soc": "SM8850",
+    "device_name": "Samsung Galaxy S26",
+    "classification": "PROXY",
+    "total_operators": 52,
+    "npu_operators": 49,
+    "cpu_operators": 3,
+    "npu_percentage": 94.23,
+    "cpu_fallback_operators": [
+      {
+        "index": 45,
+        "name": "model_2/tf.reshape/Reshape",
+        "type": "RESHAPE",
+        "time_us": 737
+      },
+      {
+        "index": 46,
+        "name": "model_2/tf.compat.v1.transpose_3/transpose",
+        "type": "TRANSPOSE",
+        "time_us": 4756
+      },
+      {
+        "index": 47,
+        "name": "model_2/tf.reshape_1/Reshape",
+        "type": "RESHAPE",
+        "time_us": 736
+      }
+    ],
+    "partitions": [
+      {
+        "partition_index": 0,
+        "backend": "NPU",
+        "start_index": 0,
+        "end_index": 44,
+        "count": 45,
+        "total_time_us": 117977,
+        "operators": [
+          "RESIZE_BILINEAR",
+          "CONV_2D",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "ADD",
+          "CONV_2D",
+          "TRANSPOSE"
+        ]
+      },
+      {
+        "partition_index": 1,
+        "backend": "CPU",
+        "start_index": 45,
+        "end_index": 47,
+        "count": 3,
+        "total_time_us": 6229,
+        "operators": [
+          "RESHAPE",
+          "TRANSPOSE",
+          "RESHAPE"
+        ]
+      },
+      {
+        "partition_index": 2,
+        "backend": "NPU",
+        "start_index": 48,
+        "end_index": 51,
+        "count": 4,
+        "total_time_us": 7371,
+        "operators": [
+          "TRANSPOSE",
+          "ADD",
+          "MINIMUM",
+          "RELU"
+        ]
+      }
+    ]
+  },
+  "sm8750_individual": {
+    "soc": "SM8750",
+    "device_name": "Samsung Galaxy S25",
+    "classification": "PROXY",
+    "total_operators": 52,
+    "npu_operators": 49,
+    "cpu_operators": 3,
+    "npu_percentage": 94.23,
+    "cpu_fallback_operators": [
+      {
+        "index": 45,
+        "name": "model_2/tf.reshape/Reshape",
+        "type": "RESHAPE",
+        "time_us": 1211
+      },
+      {
+        "index": 46,
+        "name": "model_2/tf.compat.v1.transpose_3/transpose",
+        "type": "TRANSPOSE",
+        "time_us": 4843
+      },
+      {
+        "index": 47,
+        "name": "model_2/tf.reshape_1/Reshape",
+        "type": "RESHAPE",
+        "time_us": 1106
+      }
+    ],
+    "partitions": [
+      {
+        "partition_index": 0,
+        "backend": "NPU",
+        "start_index": 0,
+        "end_index": 44,
+        "count": 45,
+        "total_time_us": 141215,
+        "operators": [
+          "RESIZE_BILINEAR",
+          "CONV_2D",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "ADD",
+          "CONV_2D",
+          "TRANSPOSE"
+        ]
+      },
+      {
+        "partition_index": 1,
+        "backend": "CPU",
+        "start_index": 45,
+        "end_index": 47,
+        "count": 3,
+        "total_time_us": 7160,
+        "operators": [
+          "RESHAPE",
+          "TRANSPOSE",
+          "RESHAPE"
+        ]
+      },
+      {
+        "partition_index": 2,
+        "backend": "NPU",
+        "start_index": 48,
+        "end_index": 51,
+        "count": 4,
+        "total_time_us": 7107,
+        "operators": [
+          "TRANSPOSE",
+          "ADD",
+          "MINIMUM",
+          "RELU"
+        ]
+      }
+    ]
+  },
+  "sm8650_individual": {
+    "soc": "SM8650",
+    "device_name": "Samsung Galaxy S24",
+    "classification": "CANONICAL",
+    "total_operators": 52,
+    "npu_operators": 49,
+    "cpu_operators": 3,
+    "npu_percentage": 94.23,
+    "cpu_fallback_operators": [
+      {
+        "index": 45,
+        "name": "model_2/tf.reshape/Reshape",
+        "type": "RESHAPE",
+        "time_us": 1052
+      },
+      {
+        "index": 46,
+        "name": "model_2/tf.compat.v1.transpose_3/transpose",
+        "type": "TRANSPOSE",
+        "time_us": 4021
+      },
+      {
+        "index": 47,
+        "name": "model_2/tf.reshape_1/Reshape",
+        "type": "RESHAPE",
+        "time_us": 976
+      }
+    ],
+    "partitions": [
+      {
+        "partition_index": 0,
+        "backend": "NPU",
+        "start_index": 0,
+        "end_index": 44,
+        "count": 45,
+        "total_time_us": 128223,
+        "operators": [
+          "RESIZE_BILINEAR",
+          "CONV_2D",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "ADD",
+          "CONV_2D",
+          "TRANSPOSE"
+        ]
+      },
+      {
+        "partition_index": 1,
+        "backend": "CPU",
+        "start_index": 45,
+        "end_index": 47,
+        "count": 3,
+        "total_time_us": 6049,
+        "operators": [
+          "RESHAPE",
+          "TRANSPOSE",
+          "RESHAPE"
+        ]
+      },
+      {
+        "partition_index": 2,
+        "backend": "NPU",
+        "start_index": 48,
+        "end_index": 51,
+        "count": 4,
+        "total_time_us": 6559,
+        "operators": [
+          "TRANSPOSE",
+          "ADD",
+          "MINIMUM",
+          "RELU"
+        ]
+      }
+    ]
+  },
+  "sm8550_individual": {
+    "soc": "SM8550",
+    "device_name": "Samsung Galaxy S23",
+    "classification": "CANONICAL",
+    "total_operators": 52,
+    "npu_operators": 49,
+    "cpu_operators": 3,
+    "npu_percentage": 94.23,
+    "cpu_fallback_operators": [
+      {
+        "index": 45,
+        "name": "model_2/tf.reshape/Reshape",
+        "type": "RESHAPE",
+        "time_us": 1148
+      },
+      {
+        "index": 46,
+        "name": "model_2/tf.compat.v1.transpose_3/transpose",
+        "type": "TRANSPOSE",
+        "time_us": 4649
+      },
+      {
+        "index": 47,
+        "name": "model_2/tf.reshape_1/Reshape",
+        "type": "RESHAPE",
+        "time_us": 1030
+      }
+    ],
+    "partitions": [
+      {
+        "partition_index": 0,
+        "backend": "NPU",
+        "start_index": 0,
+        "end_index": 44,
+        "count": 45,
+        "total_time_us": 180301,
+        "operators": [
+          "RESIZE_BILINEAR",
+          "CONV_2D",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "ADD",
+          "CONV_2D",
+          "TRANSPOSE"
+        ]
+      },
+      {
+        "partition_index": 1,
+        "backend": "CPU",
+        "start_index": 45,
+        "end_index": 47,
+        "count": 3,
+        "total_time_us": 6827,
+        "operators": [
+          "RESHAPE",
+          "TRANSPOSE",
+          "RESHAPE"
+        ]
+      },
+      {
+        "partition_index": 2,
+        "backend": "NPU",
+        "start_index": 48,
+        "end_index": 51,
+        "count": 4,
+        "total_time_us": 8939,
+        "operators": [
+          "TRANSPOSE",
+          "ADD",
+          "MINIMUM",
+          "RELU"
+        ]
+      }
+    ]
+  },
+  "sm8450_individual": {
+    "soc": "SM8450",
+    "device_name": "Samsung Galaxy S22 5G",
+    "classification": "CANONICAL",
+    "total_operators": 52,
+    "npu_operators": 49,
+    "cpu_operators": 3,
+    "npu_percentage": 94.23,
+    "cpu_fallback_operators": [
+      {
+        "index": 45,
+        "name": "model_2/tf.reshape/Reshape",
+        "type": "RESHAPE",
+        "time_us": 1181
+      },
+      {
+        "index": 46,
+        "name": "model_2/tf.compat.v1.transpose_3/transpose",
+        "type": "TRANSPOSE",
+        "time_us": 5208
+      },
+      {
+        "index": 47,
+        "name": "model_2/tf.reshape_1/Reshape",
+        "type": "RESHAPE",
+        "time_us": 1155
+      }
+    ],
+    "partitions": [
+      {
+        "partition_index": 0,
+        "backend": "NPU",
+        "start_index": 0,
+        "end_index": 44,
+        "count": 45,
+        "total_time_us": 190561,
+        "operators": [
+          "RESIZE_BILINEAR",
+          "CONV_2D",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "CONV_2D",
+          "MUL",
+          "ADD",
+          "ADD",
+          "CONV_2D",
+          "TRANSPOSE"
+        ]
+      },
+      {
+        "partition_index": 1,
+        "backend": "CPU",
+        "start_index": 45,
+        "end_index": 47,
+        "count": 3,
+        "total_time_us": 7544,
+        "operators": [
+          "RESHAPE",
+          "TRANSPOSE",
+          "RESHAPE"
+        ]
+      },
+      {
+        "partition_index": 2,
+        "backend": "NPU",
+        "start_index": 48,
+        "end_index": 51,
+        "count": 4,
+        "total_time_us": 9050,
+        "operators": [
+          "TRANSPOSE",
+          "ADD",
+          "MINIMUM",
+          "RELU"
+        ]
+      }
+    ]
+  }
+}

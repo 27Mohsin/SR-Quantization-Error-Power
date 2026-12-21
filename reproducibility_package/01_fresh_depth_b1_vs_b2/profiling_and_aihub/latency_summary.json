@@ -1,0 +1,542 @@
+[
+  {
+    "priority": 1,
+    "soc": "SM8650",
+    "device_name": "Samsung Galaxy S24 (Family)",
+    "chipset": "qualcomm-snapdragon-8gen3",
+    "classification": "CANONICAL",
+    "initial_single_run_reference": {
+      "b1_median_ms": 49.712,
+      "b2_median_ms": 45.686,
+      "b1_mobile_score": 0.459412,
+      "b2_mobile_score": 0.488589
+    },
+    "b1": {
+      "model_id": "TitanV12_DepthB1_FreshControl",
+      "submitted": 10,
+      "successful": 10,
+      "failed": 0,
+      "mean_latency_stats": {
+        "count": 10,
+        "mean": 44.553,
+        "median": 44.456,
+        "std": 0.654,
+        "min": 43.677,
+        "max": 46.129,
+        "cv_percent": 1.47,
+        "ci95_low": 44.086,
+        "ci95_high": 45.021,
+        "ci95_margin": 0.468
+      },
+      "median_latency_stats": {
+        "count": 10,
+        "mean": 44.27,
+        "median": 44.173,
+        "std": 0.725,
+        "min": 43.454,
+        "max": 46.02,
+        "cv_percent": 1.64,
+        "ci95_low": 43.751,
+        "ci95_high": 44.789,
+        "ci95_margin": 0.519
+      },
+      "structure_consistent": true,
+      "job_ids": [
+        "jprxzo2ep",
+        "jp0ond2ep",
+        "jglwjok8p",
+        "jp1or7q25",
+        "jp4ez9nlg",
+        "jglwj12lp",
+        "jg9o6xxwg",
+        "jg9o6xdwg",
+        "jgd6j2rep",
+        "jp3oy6w3p"
+      ]
+    },
+    "b2": {
+      "model_id": "TitanV12_DepthB2_FreshControl",
+      "submitted": 10,
+      "successful": 10,
+      "failed": 0,
+      "mean_latency_stats": {
+        "count": 10,
+        "mean": 45.697,
+        "median": 45.7,
+        "std": 0.507,
+        "min": 44.893,
+        "max": 46.558,
+        "cv_percent": 1.11,
+        "ci95_low": 45.334,
+        "ci95_high": 46.06,
+        "ci95_margin": 0.363
+      },
+      "median_latency_stats": {
+        "count": 10,
+        "mean": 45.202,
+        "median": 45.209,
+        "std": 0.622,
+        "min": 44.27,
+        "max": 46.291,
+        "cv_percent": 1.38,
+        "ci95_low": 44.757,
+        "ci95_high": 45.648,
+        "ci95_margin": 0.445
+      },
+      "structure_consistent": true,
+      "job_ids": [
+        "jp2o249mg",
+        "jp8jl6m85",
+        "j56okr105",
+        "jglwjoe8p",
+        "jpx0wd99p",
+        "jp3oyw1zp",
+        "jp1orvv85",
+        "jp1orv685",
+        "jp4ez398g",
+        "jglwjlxjp"
+      ]
+    },
+    "comparison": {
+      "mean_delta_ms": -1.144,
+      "pct_delta": -2.5,
+      "welch_t_stat": -4.3729,
+      "welch_p_val": 0.00041706241819273223,
+      "cohen_d": -1.9551,
+      "delta_larger_than_variability": true,
+      "interpretation_category": "B1 stable faster"
+    }
+  },
+  {
+    "priority": 2,
+    "soc": "SM8550",
+    "device_name": "Samsung Galaxy S23 (Family)",
+    "chipset": "qualcomm-snapdragon-8gen2",
+    "classification": "CANONICAL",
+    "initial_single_run_reference": {
+      "b1_median_ms": 59.417,
+      "b2_median_ms": 62.409,
+      "b1_mobile_score": 0.384373,
+      "b2_mobile_score": 0.357668
+    },
+    "b1": {
+      "model_id": "TitanV12_DepthB1_FreshControl",
+      "submitted": 10,
+      "successful": 10,
+      "failed": 0,
+      "mean_latency_stats": {
+        "count": 10,
+        "mean": 60.279,
+        "median": 60.21,
+        "std": 0.818,
+        "min": 59.181,
+        "max": 61.509,
+        "cv_percent": 1.36,
+        "ci95_low": 59.693,
+        "ci95_high": 60.864,
+        "ci95_margin": 0.585
+      },
+      "median_latency_stats": {
+        "count": 10,
+        "mean": 60.199,
+        "median": 60.264,
+        "std": 0.769,
+        "min": 59.305,
+        "max": 61.218,
+        "cv_percent": 1.28,
+        "ci95_low": 59.649,
+        "ci95_high": 60.749,
+        "ci95_margin": 0.55
+      },
+      "structure_consistent": true,
+      "job_ids": [
+        "jgk6joqo5",
+        "jpv2jermg",
+        "jp3oyx83p",
+        "j57oqk7vg",
+        "j57oq7xrg",
+        "jglwj13lp",
+        "jgj3jwrvp",
+        "jgk6j91v5",
+        "jp0on69np",
+        "jp2o2ezqg"
+      ]
+    },
+    "b2": {
+      "model_id": "TitanV12_DepthB2_FreshControl",
+      "submitted": 10,
+      "successful": 10,
+      "failed": 0,
+      "mean_latency_stats": {
+        "count": 10,
+        "mean": 62.446,
+        "median": 62.517,
+        "std": 0.449,
+        "min": 61.586,
+        "max": 63.087,
+        "cv_percent": 0.72,
+        "ci95_low": 62.125,
+        "ci95_high": 62.767,
+        "ci95_margin": 0.321
+      },
+      "median_latency_stats": {
+        "count": 10,
+        "mean": 62.457,
+        "median": 62.586,
+        "std": 0.652,
+        "min": 61.435,
+        "max": 63.401,
+        "cv_percent": 1.04,
+        "ci95_low": 61.99,
+        "ci95_high": 62.924,
+        "ci95_margin": 0.467
+      },
+      "structure_consistent": true,
+      "job_ids": [
+        "j56okrz75",
+        "jgzz18j6g",
+        "jprxzoo0p",
+        "jp4ezm98g",
+        "jgn1j73mp",
+        "jp3oywezp",
+        "jpe6jl7og",
+        "jprxznrkp",
+        "j57oq989g",
+        "jpx0wx8lp"
+      ]
+    },
+    "comparison": {
+      "mean_delta_ms": -2.167,
+      "pct_delta": -3.47,
+      "welch_t_stat": -7.3419,
+      "welch_p_val": 3.7280704068201786e-06,
+      "cohen_d": -3.2842,
+      "delta_larger_than_variability": true,
+      "interpretation_category": "B1 stable faster"
+    }
+  },
+  {
+    "priority": 3,
+    "soc": "SM8450",
+    "device_name": "Samsung Galaxy S22 (Family)",
+    "chipset": "qualcomm-snapdragon-8gen1",
+    "classification": "CANONICAL",
+    "initial_single_run_reference": {
+      "b1_median_ms": 63.407,
+      "b2_median_ms": 67.964,
+      "b1_mobile_score": 0.360185,
+      "b2_mobile_score": 0.328434
+    },
+    "b1": {
+      "model_id": "TitanV12_DepthB1_FreshControl",
+      "submitted": 10,
+      "successful": 10,
+      "failed": 0,
+      "mean_latency_stats": {
+        "count": 10,
+        "mean": 65.879,
+        "median": 65.993,
+        "std": 0.774,
+        "min": 64.568,
+        "max": 67.267,
+        "cv_percent": 1.17,
+        "ci95_low": 65.326,
+        "ci95_high": 66.433,
+        "ci95_margin": 0.553
+      },
+      "median_latency_stats": {
+        "count": 10,
+        "mean": 65.118,
+        "median": 64.947,
+        "std": 0.603,
+        "min": 64.445,
+        "max": 66.245,
+        "cv_percent": 0.93,
+        "ci95_low": 64.686,
+        "ci95_high": 65.549,
+        "ci95_margin": 0.431
+      },
+      "structure_consistent": true,
+      "job_ids": [
+        "jgd6j8qlp",
+        "j57oqkxlg",
+        "jp2o24erg",
+        "jgd6j83rp",
+        "jpe6jlk0g",
+        "jp8jl47x5",
+        "jglwjlvep",
+        "jgodj8245",
+        "jgk6j8wn5",
+        "jgj3jqj1p"
+      ]
+    },
+    "b2": {
+      "model_id": "TitanV12_DepthB2_FreshControl",
+      "submitted": 10,
+      "successful": 10,
+      "failed": 0,
+      "mean_latency_stats": {
+        "count": 10,
+        "mean": 70.478,
+        "median": 70.721,
+        "std": 1.168,
+        "min": 68.536,
+        "max": 72.515,
+        "cv_percent": 1.66,
+        "ci95_low": 69.642,
+        "ci95_high": 71.313,
+        "ci95_margin": 0.836
+      },
+      "median_latency_stats": {
+        "count": 10,
+        "mean": 69.627,
+        "median": 69.513,
+        "std": 0.983,
+        "min": 68.399,
+        "max": 71.561,
+        "cv_percent": 1.41,
+        "ci95_low": 68.924,
+        "ci95_high": 70.33,
+        "ci95_margin": 0.703
+      },
+      "structure_consistent": true,
+      "job_ids": [
+        "jp1or7e25",
+        "jp4ezmvvg",
+        "jpy89qm8g",
+        "jp2o24wqg",
+        "jgzz14r6g",
+        "jgk6j9y25",
+        "j56okwyv5",
+        "jgj3jqv7p",
+        "jgj3jq9ep",
+        "jpy89m90g"
+      ]
+    },
+    "comparison": {
+      "mean_delta_ms": -4.599,
+      "pct_delta": -6.53,
+      "welch_t_stat": -10.3777,
+      "welch_p_val": 2.0708604066202523e-08,
+      "cohen_d": -4.6418,
+      "delta_larger_than_variability": true,
+      "interpretation_category": "B1 stable faster"
+    }
+  },
+  {
+    "priority": 4,
+    "soc": "SM8750",
+    "device_name": "Samsung Galaxy S25 (Family)",
+    "chipset": "qualcomm-snapdragon-8-elite-for-galaxy",
+    "classification": "PROXY",
+    "initial_single_run_reference": {
+      "b1_median_ms": 41.23,
+      "b2_median_ms": 42.752,
+      "b1_mobile_score": 0.553924,
+      "b2_mobile_score": 0.52212
+    },
+    "b1": {
+      "model_id": "TitanV12_DepthB1_FreshControl",
+      "submitted": 10,
+      "successful": 10,
+      "failed": 0,
+      "mean_latency_stats": {
+        "count": 10,
+        "mean": 41.265,
+        "median": 41.468,
+        "std": 0.81,
+        "min": 40.027,
+        "max": 42.645,
+        "cv_percent": 1.96,
+        "ci95_low": 40.686,
+        "ci95_high": 41.845,
+        "ci95_margin": 0.58
+      },
+      "median_latency_stats": {
+        "count": 10,
+        "mean": 41.047,
+        "median": 40.447,
+        "std": 1.154,
+        "min": 40.022,
+        "max": 43.443,
+        "cv_percent": 2.81,
+        "ci95_low": 40.221,
+        "ci95_high": 41.872,
+        "ci95_margin": 0.826
+      },
+      "structure_consistent": true,
+      "job_ids": [
+        "jpx0w3y1p",
+        "jgn1jo3rp",
+        "jprxzol7p",
+        "jgd6j84zp",
+        "jgk6j9l25",
+        "j57oq7vlg",
+        "jgn1jklmp",
+        "jglwjl6lp",
+        "jp1or6ln5",
+        "jp2o2e66g"
+      ]
+    },
+    "b2": {
+      "model_id": "TitanV12_DepthB2_FreshControl",
+      "submitted": 10,
+      "successful": 10,
+      "failed": 0,
+      "mean_latency_stats": {
+        "count": 10,
+        "mean": 43.05,
+        "median": 42.886,
+        "std": 1.029,
+        "min": 41.875,
+        "max": 44.371,
+        "cv_percent": 2.39,
+        "ci95_low": 42.314,
+        "ci95_high": 43.785,
+        "ci95_margin": 0.736
+      },
+      "median_latency_stats": {
+        "count": 10,
+        "mean": 42.734,
+        "median": 42.439,
+        "std": 1.441,
+        "min": 40.407,
+        "max": 44.546,
+        "cv_percent": 3.37,
+        "ci95_low": 41.703,
+        "ci95_high": 43.764,
+        "ci95_margin": 1.031
+      },
+      "structure_consistent": true,
+      "job_ids": [
+        "j5m9jo3wg",
+        "jprxzoe9p",
+        "jgk6jo2n5",
+        "j56okr0y5",
+        "jglwj108p",
+        "jglwj1e8p",
+        "jprxzw8ep",
+        "jgodj8nd5",
+        "jp4ez3o2g",
+        "jp0on670p"
+      ]
+    },
+    "comparison": {
+      "mean_delta_ms": -1.785,
+      "pct_delta": -4.15,
+      "welch_t_stat": -4.3093,
+      "welch_p_val": 0.0004716564852225086,
+      "cohen_d": -1.9277,
+      "delta_larger_than_variability": true,
+      "interpretation_category": "B1 stable faster"
+    }
+  },
+  {
+    "priority": 5,
+    "soc": "SM8850",
+    "device_name": "Samsung Galaxy S26 (Family)",
+    "chipset": "qualcomm-snapdragon-8-elite-gen5-for-galaxy",
+    "classification": "PROXY",
+    "initial_single_run_reference": {
+      "b1_median_ms": 28.014,
+      "b2_median_ms": 29.417,
+      "b1_mobile_score": 0.815245,
+      "b2_mobile_score": 0.758802
+    },
+    "b1": {
+      "model_id": "TitanV12_DepthB1_FreshControl",
+      "submitted": 10,
+      "successful": 10,
+      "failed": 0,
+      "mean_latency_stats": {
+        "count": 10,
+        "mean": 30.893,
+        "median": 31.053,
+        "std": 0.645,
+        "min": 29.807,
+        "max": 31.776,
+        "cv_percent": 2.09,
+        "ci95_low": 30.432,
+        "ci95_high": 31.354,
+        "ci95_margin": 0.461
+      },
+      "median_latency_stats": {
+        "count": 10,
+        "mean": 31.17,
+        "median": 31.857,
+        "std": 1.444,
+        "min": 28.463,
+        "max": 32.205,
+        "cv_percent": 4.63,
+        "ci95_low": 30.138,
+        "ci95_high": 32.203,
+        "ci95_margin": 1.033
+      },
+      "structure_consistent": true,
+      "job_ids": [
+        "jp2o24l4g",
+        "jp0ondl6p",
+        "jpx0w3q8p",
+        "jp8jl69z5",
+        "jp2o2vj4g",
+        "jgd6jz8ep",
+        "j5m9j83qg",
+        "jprxzwyep",
+        "jp1or6xn5",
+        "j56ok74v5"
+      ]
+    },
+    "b2": {
+      "model_id": "TitanV12_DepthB2_FreshControl",
+      "submitted": 10,
+      "successful": 10,
+      "failed": 0,
+      "mean_latency_stats": {
+        "count": 10,
+        "mean": 31.011,
+        "median": 30.82,
+        "std": 0.62,
+        "min": 30.272,
+        "max": 32.141,
+        "cv_percent": 2.0,
+        "ci95_low": 30.567,
+        "ci95_high": 31.454,
+        "ci95_margin": 0.443
+      },
+      "median_latency_stats": {
+        "count": 10,
+        "mean": 30.253,
+        "median": 29.691,
+        "std": 1.127,
+        "min": 29.346,
+        "max": 32.081,
+        "cv_percent": 3.73,
+        "ci95_low": 29.447,
+        "ci95_high": 31.06,
+        "ci95_margin": 0.806
+      },
+      "structure_consistent": true,
+      "job_ids": [
+        "jpy89q67g",
+        "jp8jl6zx5",
+        "jgodjoy15",
+        "jpv2j967g",
+        "jp8jl48x5",
+        "j5wyj183g",
+        "jp4ez3wlg",
+        "jgd6j2vlp",
+        "jglwjxmep",
+        "jgodjr3d5"
+      ]
+    },
+    "comparison": {
+      "mean_delta_ms": -0.118,
+      "pct_delta": -0.38,
+      "welch_t_stat": -0.416,
+      "welch_p_val": 0.6823512194009835,
+      "cohen_d": -0.1865,
+      "delta_larger_than_variability": false,
+      "interpretation_category": "similar / within variability"
+    }
+  }
+]

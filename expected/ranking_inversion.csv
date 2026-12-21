@@ -1,0 +1,7 @@
+pair,fp32_mean_db,fp32_ci95_low,fp32_ci95_high,fp32_p_holm,int8_mean_db,int8_ci95_low,int8_ci95_high,int8_p_holm,signed_retention,image_flips_of_100,verdict
+B1-B2,+0.0127,+0.0074,+0.0181,5.94e-05,+0.0165,+0.0107,+0.0223,1.21e-06,+1.296,1,amplified
+B1-Baseline,-0.0182,-0.0341,-0.0024,0.121,+0.0181,+0.0023,+0.0338,0.121,-0.989,18,unresolved in both
+B1-GlobalSkip,-0.0238,-0.0401,-0.0076,0.0271,+0.0053,-0.0106,+0.0212,1,-0.223,20,"reversed in sign, lost significance"
+B2-Baseline,-0.0310,-0.0425,-0.0194,5.27e-06,+0.0015,-0.0098,+0.0129,1,-0.050,38,"reversed in sign, lost significance"
+B2-GlobalSkip,-0.0366,-0.0487,-0.0245,3.44e-07,-0.0112,-0.0230,+0.0006,0.187,+0.306,36,annihilated
+GlobalSkip-Baseline,+0.0056,+0.0042,+0.0070,1.08e-11,+0.0127,+0.0095,+0.0159,4.42e-11,+2.275,9,amplified

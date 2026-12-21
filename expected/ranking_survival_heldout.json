@@ -1,0 +1,87 @@
+{
+  "criterion": "eps_A - eps_B < MSE_B - MSE_A",
+  "instrument": "four floors fitted on the locked DIV2K images of seed 42 alone, carried unchanged to every held-out cell",
+  "eps_fitted_on": "DIV2K, seed 42, 100 locked-protocol images",
+  "eps_fitted_1e6": {
+    "B1": 7.0083620602613,
+    "B2": 8.142356737104528,
+    "Baseline": 17.660869211336877,
+    "GlobalSkip": 15.533549471818823
+  },
+  "held_out_axes": "2 evaluation sets x 3 seeds x 6 unordered pairs",
+  "n_heldout_cells": 36,
+  "n_correct": 28,
+  "accuracy_pct": 77.77777777777777,
+  "comparator": "the FP32 ordering is preserved under quantization, which is what an FP32 ablation asserts",
+  "n_fp32_preserved_correct": 14,
+  "fp32_preserved_accuracy_pct": 38.888888888888886,
+  "gain_over_practice_x": 2.0,
+  "per_set": [
+    {
+      "dataset": "Set5",
+      "n": 18,
+      "n_correct": 15,
+      "n_fp32_preserved_correct": 2,
+      "accuracy_pct": 83.33333333333333
+    },
+    {
+      "dataset": "Urban100",
+      "n": 18,
+      "n_correct": 13,
+      "n_fp32_preserved_correct": 12,
+      "accuracy_pct": 72.22222222222223
+    }
+  ],
+  "boundary_band": [
+    {
+      "band_factor": 1.0,
+      "n_called": 36,
+      "n_correct": 28,
+      "accuracy_pct": 77.77777777777777,
+      "n_withheld": 0
+    },
+    {
+      "band_factor": 1.25,
+      "n_called": 32,
+      "n_correct": 27,
+      "accuracy_pct": 84.375,
+      "n_withheld": 4
+    },
+    {
+      "band_factor": 1.5,
+      "n_called": 31,
+      "n_correct": 27,
+      "accuracy_pct": 87.09677419354838,
+      "n_withheld": 5
+    },
+    {
+      "band_factor": 2.0,
+      "n_called": 31,
+      "n_correct": 27,
+      "accuracy_pct": 87.09677419354838,
+      "n_withheld": 5
+    },
+    {
+      "band_factor": 3.0,
+      "n_called": 28,
+      "n_correct": 26,
+      "accuracy_pct": 92.85714285714286,
+      "n_withheld": 8
+    }
+  ],
+  "n_errors": 8,
+  "n_errors_within_factor_2_of_boundary": 4,
+  "median_abs_int8_margin_db_errors": 0.0029418499999991354,
+  "median_abs_int8_margin_db_correct": 0.009980500000001058,
+  "identity_in_sample": {
+    "statement": "within one cell the criterion reduces to the measured INT8 ordering, because the moment estimator gives eps + MSE_fp32 = MSE_int8 exactly; an in-sample sign check is therefore an identity and is not reported as evidence anywhere in this paper",
+    "max_relative_residual": 0.0,
+    "per_model_relative_residual": {
+      "B1": 0.0,
+      "B2": 0.0,
+      "Baseline": 0.0,
+      "GlobalSkip": 0.0
+    }
+  },
+  "reading": "the floors are fitted on one evaluation set and one seed and then predict the deployed sign of a contrast on sets 5.4 dB away and on retrainings they never saw, at twice the accuracy of assuming the FP32 ordering holds; the cells it misses are the cells it calls marginal"
+}

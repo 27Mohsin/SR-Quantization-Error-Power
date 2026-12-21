@@ -1,0 +1,233 @@
+{
+  "alpha": 0.05,
+  "power": 0.8,
+  "sizing_constant": 7.848879734349088,
+  "sizing_formula": "n = 7.849 * (sigma/delta)^2 at alpha=0.05, power=0.80",
+  "contrasts": [
+    {
+      "n": 3,
+      "mean": 0.008320666666666199,
+      "sd": 0.007344548477159888,
+      "se": 0.004240377040364517,
+      "ci_low": -0.009924203181225135,
+      "ci_high": 0.026565536514557533,
+      "equivalence_margin": 0.02070250647979359,
+      "unit": "seed",
+      "contrast": "B1-B2",
+      "metric": "INT8 PSNR"
+    },
+    {
+      "n": 3,
+      "mean": -0.0033806666666666672,
+      "sd": 0.0029568862564078027,
+      "se": 0.0017071590761001498,
+      "ci_low": -0.010725979325565547,
+      "ci_high": 0.0039646459922322115,
+      "equivalence_margin": 0.008365546552249092,
+      "unit": "seed",
+      "contrast": "B1-B2",
+      "metric": "PTQ loss"
+    },
+    {
+      "n": 100,
+      "mean": 0.01650400000000026,
+      "sd": 0.029048454539116635,
+      "se": 0.0029048454539116635,
+      "ci_low": 0.010740156408609997,
+      "ci_high": 0.022267843591390526,
+      "equivalence_margin": 0.021327179701271348,
+      "unit": "image",
+      "contrast": "B1-B2",
+      "metric": "INT8 PSNR"
+    },
+    {
+      "n": 100,
+      "mean": -0.0037710000000005196,
+      "sd": 0.011137599391342543,
+      "se": 0.0011137599391342543,
+      "ci_low": -0.005980941351228564,
+      "ci_high": -0.0015610586487724756,
+      "equivalence_margin": 0.005620277152865057,
+      "unit": "image",
+      "contrast": "B1-B2",
+      "metric": "PTQ loss"
+    },
+    {
+      "n": 100,
+      "mean": 0.0004966000000000014,
+      "sd": 0.0008294265147885872,
+      "se": 8.294265147885871e-05,
+      "ci_low": 0.00033202378492612575,
+      "ci_high": 0.0006611762150738772,
+      "equivalence_margin": 0.0006343172449720981,
+      "unit": "image",
+      "contrast": "B1-B2",
+      "metric": "INT8 SSIM"
+    },
+    {
+      "n": 100,
+      "mean": -0.0004067799999999977,
+      "sd": 0.0002861758511436307,
+      "se": 2.861758511436307e-05,
+      "ci_low": -0.000463563497497384,
+      "ci_high": -0.0003499965025026114,
+      "equivalence_margin": 0.0004542963852304496,
+      "unit": "image",
+      "contrast": "B1-B2",
+      "metric": "SSIM loss"
+    },
+    {
+      "n": 3,
+      "mean": 0.008858999999999876,
+      "sd": 0.013982882678475202,
+      "se": 0.008073021078464613,
+      "ci_low": -0.02587640618058084,
+      "ci_high": 0.04359440618058059,
+      "equivalence_margin": 0.03243210513900822,
+      "unit": "seed",
+      "contrast": "GlobalSkip-Baseline",
+      "metric": "INT8 PSNR"
+    },
+    {
+      "n": 3,
+      "mean": -0.009834666666666663,
+      "sd": 0.01619786610431551,
+      "se": 0.009351842355624074,
+      "ci_low": -0.05007239670627923,
+      "ci_high": 0.030403063372945897,
+      "equivalence_margin": 0.03714191149483016,
+      "unit": "seed",
+      "contrast": "GlobalSkip-Baseline",
+      "metric": "PTQ loss"
+    },
+    {
+      "n": 100,
+      "mean": 0.012735320000000066,
+      "sd": 0.0161304394843156,
+      "se": 0.00161304394843156,
+      "ci_low": 0.009534690853868277,
+      "ci_high": 0.015935949146131854,
+      "equivalence_margin": 0.015413603906242555,
+      "unit": "image",
+      "contrast": "GlobalSkip-Baseline",
+      "metric": "INT8 PSNR"
+    },
+    {
+      "n": 100,
+      "mean": -0.00713731999999986,
+      "sd": 0.01357669162396019,
+      "se": 0.0013576691623960189,
+      "ci_low": -0.009831230166672174,
+      "ci_high": -0.0044434098333275465,
+      "equivalence_margin": 0.009391581870039205,
+      "unit": "image",
+      "contrast": "GlobalSkip-Baseline",
+      "metric": "PTQ loss"
+    },
+    {
+      "n": 100,
+      "mean": 0.0006261700000000026,
+      "sd": 0.0006137062281291021,
+      "se": 6.13706228129102e-05,
+      "ci_low": 0.0005043973698852101,
+      "ci_high": 0.0007479426301147951,
+      "equivalence_margin": 0.0007280692393578133,
+      "unit": "image",
+      "contrast": "GlobalSkip-Baseline",
+      "metric": "INT8 SSIM"
+    },
+    {
+      "n": 100,
+      "mean": -0.0005725000000000014,
+      "sd": 0.000681878117904348,
+      "se": 6.81878117904348e-05,
+      "ci_low": -0.0007077994120461663,
+      "ci_high": -0.00043720058795383644,
+      "equivalence_margin": 0.0006857184396449904,
+      "unit": "image",
+      "contrast": "GlobalSkip-Baseline",
+      "metric": "SSIM loss"
+    }
+  ],
+  "measured_noise": [
+    {
+      "unit": "seed",
+      "metric": "INT8 PSNR",
+      "sd_min": 0.007344548477159888,
+      "sd_max": 0.013982882678475202,
+      "sd_median": 0.010663715577817545
+    },
+    {
+      "unit": "seed",
+      "metric": "PTQ loss",
+      "sd_min": 0.0029568862564078027,
+      "sd_max": 0.01619786610431551,
+      "sd_median": 0.009577376180361656
+    },
+    {
+      "unit": "image",
+      "metric": "INT8 PSNR",
+      "sd_min": 0.0161304394843156,
+      "sd_max": 0.029048454539116635,
+      "sd_median": 0.02258944701171612
+    },
+    {
+      "unit": "image",
+      "metric": "PTQ loss",
+      "sd_min": 0.011137599391342543,
+      "sd_max": 0.01357669162396019,
+      "sd_median": 0.012357145507651365
+    }
+  ],
+  "nomogram": [
+    {
+      "delta_db": 0.005,
+      "n_seeds_min": 17,
+      "n_seeds_max": 62,
+      "n_images_min": 82,
+      "n_images_max": 265
+    },
+    {
+      "delta_db": 0.01,
+      "n_seeds_min": 5,
+      "n_seeds_max": 16,
+      "n_images_min": 21,
+      "n_images_max": 67
+    },
+    {
+      "delta_db": 0.02,
+      "n_seeds_min": 2,
+      "n_seeds_max": 4,
+      "n_images_min": 6,
+      "n_images_max": 17
+    },
+    {
+      "delta_db": 0.05,
+      "n_seeds_min": 1,
+      "n_seeds_max": 1,
+      "n_images_min": 1,
+      "n_images_max": 3
+    },
+    {
+      "delta_db": 0.1,
+      "n_seeds_min": 1,
+      "n_seeds_max": 1,
+      "n_images_min": 1,
+      "n_images_max": 1
+    },
+    {
+      "delta_db": 0.2,
+      "n_seeds_min": 1,
+      "n_seeds_max": 1,
+      "n_images_min": 1,
+      "n_images_max": 1
+    },
+    {
+      "delta_db": 0.5,
+      "n_seeds_min": 1,
+      "n_seeds_max": 1,
+      "n_images_min": 1,
+      "n_images_max": 1
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+model,ssim_delta,proportional_gain,r2_additive_ssim,r2_proportional_ssim,r2_floor_model_psnr
+B1,0.002358,1.00851,+0.0000,-3.6279,0.8466
+B2,0.002765,1.00985,+0.0000,-3.5823,0.8764
+Baseline,0.004998,1.01872,+0.0000,-4.6109,0.9627
+GlobalSkip,0.004425,1.01638,+0.0000,-5.0093,0.9108

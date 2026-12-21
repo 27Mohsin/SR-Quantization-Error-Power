@@ -1,0 +1,8 @@
+operator_type,cost_class,n_targets,config_spread_min,config_spread_median,config_spread_max,verdict
+ADD,Element-wise,5,8.8020,9.3683,10.0610,architectural
+CONV_2D,Convolution,5,2.1652,3.2492,13.9619,architectural
+DEPTHWISE_CONV_2D,Convolution,5,7.8516,8.0110,8.1738,architectural
+MUL,Element-wise,5,8.1736,8.7860,9.7652,architectural
+RELU,Element-wise,5,1.0013,1.0024,1.0049,invariant
+RESIZE_BILINEAR,Bilinear resize,5,1.0028,1.0068,1.0104,invariant
+TRANSPOSE,Layout,5,1.0080,1.0134,1.0165,invariant

@@ -1,0 +1,17 @@
+{
+  "model": "TitanV12NoKD_FreshSkipControl",
+  "seed": 123,
+  "soc": "SM8650",
+  "device": "Samsung Galaxy S24 (Family)",
+  "model_sha256": "e96d4cebe644007560ebd23a28ca3bc7e601940ea0998ed91dd6a53c6c58cc99",
+  "aihub_model_id": "mqpz3pvko",
+  "options": "",
+  "state": "profile_collected",
+  "created_utc": "2026-11-14T10:27:46.473588+00:00",
+  "job_id": "jpen88q1p",
+  "job_url": "https://workbench.aihub.qualcomm.com/jobs/jpen88q1p/",
+  "submitted_utc": "2026-11-14T10:27:47.125764+00:00",
+  "raw_profile_sha256": "882b30184b6fb890848be8e3414e00d3a1ef8023e6d077fa043b8e9d632953f9",
+  "raw_profile_path": "results/controlled_search/multi_seed_experiments/aihub_multiseed_v1/SM8650/TitanV12NoKD_FreshSkipControl/seed_0123/profiler_raw_sm8650.json",
+  "collected_utc": "2026-11-15T14:47:02.504589+00:00"
+}

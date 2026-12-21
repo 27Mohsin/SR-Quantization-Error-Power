@@ -1,0 +1,3 @@
+sweep,range_low,range_high,latency_factor,fp32_gain_db,int8_gain_db,fp32_db_per_doubling,int8_db_per_doubling,score_permitted_factor,score_efficiency
+channels,16,128,4.82,0.7127,0.4843,0.3142,0.2135,1.96,0.406
+blocks,2,20,2.31,0.5361,0.1743,0.4448,0.1446,1.27,0.552

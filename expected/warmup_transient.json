@@ -1,0 +1,113 @@
+{
+  "protocol": {
+    "n_jobs": 200,
+    "n_samples_per_job": 100,
+    "n_per_sample_times": 20000,
+    "discard": 10,
+    "source": "reproducibility_package/0{1,2}_*/profiling_and_aihub/all_jobs.json",
+    "reference": "each job's own median over samples 2 to 100"
+  },
+  "first_sample": {
+    "median_excess_pct": 14.57,
+    "mean_excess_pct": 14.95,
+    "fraction_above_job_median": 0.835,
+    "wilcoxon_statistic": 1001.0,
+    "wilcoxon_p": 2.4145412976819125e-28,
+    "is_job_maximum_count": 120,
+    "is_job_maximum_fraction": 0.6
+  },
+  "settling": {
+    "positions_2_to_10_median_excess_pct": -2.26,
+    "positions_11_to_100_median_excess_pct": 0.15,
+    "reading": "the series overshoots once and then settles below the job mean for a few samples"
+  },
+  "statistic_shift": {
+    "mean": {
+      "median_shift_pct": -0.05,
+      "max_shift_pct": 1.767
+    },
+    "median": {
+      "median_shift_pct": -0.111,
+      "max_shift_pct": 3.274
+    },
+    "p95": {
+      "median_shift_pct": 0.137,
+      "max_shift_pct": 4.304
+    },
+    "p99": {
+      "median_shift_pct": 0.469,
+      "max_shift_pct": 7.976
+    },
+    "maximum": {
+      "median_shift_pct": 3.487,
+      "max_shift_pct": 39.591
+    },
+    "std": {
+      "median_shift_pct": 8.202,
+      "max_shift_pct": 52.117
+    },
+    "cv": {
+      "median_shift_pct": 8.864,
+      "max_shift_pct": 50.364
+    },
+    "p99_over_mean": {
+      "median_shift_pct": 0.913,
+      "max_shift_pct": 7.326
+    }
+  },
+  "statistic_icc": {
+    "mean": {
+      "all_samples": 0.9975,
+      "trimmed": 0.9972
+    },
+    "median": {
+      "all_samples": 0.9974,
+      "trimmed": 0.9971
+    },
+    "p95": {
+      "all_samples": 0.9919,
+      "trimmed": 0.9908
+    },
+    "p99": {
+      "all_samples": 0.9909,
+      "trimmed": 0.99
+    },
+    "maximum": {
+      "all_samples": 0.9874,
+      "trimmed": 0.9898
+    },
+    "std": {
+      "all_samples": 0.7749,
+      "trimmed": 0.7112
+    },
+    "cv": {
+      "all_samples": 0.9085,
+      "trimmed": 0.8839
+    },
+    "p99_over_mean": {
+      "all_samples": 0.6839,
+      "trimmed": 0.6478
+    }
+  },
+  "dependence_control": {
+    "all_samples": {
+      "lag1_median": 0.2794,
+      "n_over_band": 122,
+      "band": 0.196,
+      "wilcoxon_p_against_zero": 1.380659633651173e-25
+    },
+    "samples_11_to_100": {
+      "lag1_median": 0.271,
+      "n_over_band": 125,
+      "band": 0.2066,
+      "wilcoxon_p_against_zero": 3.778735403594727e-24
+    },
+    "paired_difference": {
+      "wilcoxon_p": 0.4213437575215233,
+      "median_change": 0.013,
+      "reading": "the dependence is not a product of the warm-up transient"
+    },
+    "n_jobs": 200
+  },
+  "rule": "discard the warm-up samples before quoting a maximum; quote the percentile instead; measure dependence on the untrimmed series"
+}

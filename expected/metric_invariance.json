@@ -1,0 +1,202 @@
+{
+  "reference_eps_ordering_div2k": [
+    "B1",
+    "B2",
+    "GlobalSkip",
+    "Baseline"
+  ],
+  "div2k_eps": {
+    "B1": 7.0083620602613e-06,
+    "B2": 8.142356737104528e-06,
+    "Baseline": 1.7660869211336876e-05,
+    "GlobalSkip": 1.5533549471818823e-05
+  },
+  "n_orderings_tested": 8,
+  "n_orderings_matching_reference": 8,
+  "chance_probability_of_further_exact_matches": 2.1803253690129164e-10,
+  "orderings": [
+    {
+      "dataset": "Set5",
+      "quantity": "eps",
+      "ordering": "B1|B2|GlobalSkip|Baseline",
+      "matches_div2k_eps_ordering": true,
+      "kendall_tau_vs_reference": 1.0,
+      "means": [
+        6.776665688138731e-06,
+        8.637148659346186e-06,
+        1.1324791510577912e-05,
+        1.4866845210780803e-05
+      ]
+    },
+    {
+      "dataset": "Set5",
+      "quantity": "PSNR loss (dB)",
+      "ordering": "B1|B2|GlobalSkip|Baseline",
+      "matches_div2k_eps_ordering": true,
+      "kendall_tau_vs_reference": 1.0,
+      "means": [
+        0.024850466666666904,
+        0.03167513333333242,
+        0.04149546666666737,
+        0.05438673333333218
+      ]
+    },
+    {
+      "dataset": "Set5",
+      "quantity": "SSIM loss",
+      "ordering": "B1|B2|GlobalSkip|Baseline",
+      "matches_div2k_eps_ordering": true,
+      "kendall_tau_vs_reference": 1.0,
+      "means": [
+        0.0037765999999999997,
+        0.0046464666666666665,
+        0.006231533333333333,
+        0.0074416
+      ]
+    },
+    {
+      "dataset": "Set5",
+      "quantity": "LPIPS loss",
+      "ordering": "B1|B2|GlobalSkip|Baseline",
+      "matches_div2k_eps_ordering": true,
+      "kendall_tau_vs_reference": 1.0,
+      "means": [
+        0.020810770491758983,
+        0.0339638814330101,
+        0.06034006178379059,
+        0.07677737424770992
+      ]
+    },
+    {
+      "dataset": "Urban100",
+      "quantity": "eps",
+      "ordering": "B1|B2|GlobalSkip|Baseline",
+      "matches_div2k_eps_ordering": true,
+      "kendall_tau_vs_reference": 1.0,
+      "means": [
+        7.399091727198122e-06,
+        7.516689939697912e-06,
+        1.2436585816110827e-05,
+        1.575790227340117e-05
+      ]
+    },
+    {
+      "dataset": "Urban100",
+      "quantity": "PSNR loss (dB)",
+      "ordering": "B1|B2|GlobalSkip|Baseline",
+      "matches_div2k_eps_ordering": true,
+      "kendall_tau_vs_reference": 1.0,
+      "means": [
+        0.007782223333334078,
+        0.007894766666666442,
+        0.013066740000000484,
+        0.016542613333331957
+      ]
+    },
+    {
+      "dataset": "Urban100",
+      "quantity": "SSIM loss",
+      "ordering": "B1|B2|GlobalSkip|Baseline",
+      "matches_div2k_eps_ordering": true,
+      "kendall_tau_vs_reference": 1.0,
+      "means": [
+        0.00226282,
+        0.0027707200000000004,
+        0.003835366666666666,
+        0.00455208
+      ]
+    },
+    {
+      "dataset": "Urban100",
+      "quantity": "LPIPS loss",
+      "ordering": "B1|B2|GlobalSkip|Baseline",
+      "matches_div2k_eps_ordering": true,
+      "kendall_tau_vs_reference": 1.0,
+      "means": [
+        -0.00391483058532079,
+        -0.002482428848743439,
+        -0.000653609981139501,
+        0.0022716007630030313
+      ]
+    }
+  ],
+  "screen": [
+    {
+      "dataset": "Set5",
+      "metric": "INT8 PSNR",
+      "deployed_ordering": "B1|B2|GlobalSkip|Baseline",
+      "eps_screen_ordering": "B1|B2|GlobalSkip|Baseline",
+      "fp32_screen_ordering": "Baseline|GlobalSkip|B2|B1",
+      "tau_eps_screen": 1.0,
+      "tau_fp32_screen": -1.0
+    },
+    {
+      "dataset": "Set5",
+      "metric": "INT8 SSIM",
+      "deployed_ordering": "B1|B2|GlobalSkip|Baseline",
+      "eps_screen_ordering": "B1|B2|GlobalSkip|Baseline",
+      "fp32_screen_ordering": "Baseline|B1|GlobalSkip|B2",
+      "tau_eps_screen": 1.0,
+      "tau_fp32_screen": -0.3333333333333334
+    },
+    {
+      "dataset": "Set5",
+      "metric": "INT8 LPIPS",
+      "deployed_ordering": "B1|B2|GlobalSkip|Baseline",
+      "eps_screen_ordering": "B1|B2|GlobalSkip|Baseline",
+      "fp32_screen_ordering": "Baseline|B2|B1|GlobalSkip",
+      "tau_eps_screen": 1.0,
+      "tau_fp32_screen": -0.3333333333333334
+    },
+    {
+      "dataset": "Urban100",
+      "metric": "INT8 PSNR",
+      "deployed_ordering": "B1|B2|GlobalSkip|Baseline",
+      "eps_screen_ordering": "B1|B2|GlobalSkip|Baseline",
+      "fp32_screen_ordering": "B1|GlobalSkip|Baseline|B2",
+      "tau_eps_screen": 1.0,
+      "tau_fp32_screen": 0.3333333333333334
+    },
+    {
+      "dataset": "Urban100",
+      "metric": "INT8 SSIM",
+      "deployed_ordering": "B1|B2|GlobalSkip|Baseline",
+      "eps_screen_ordering": "B1|B2|GlobalSkip|Baseline",
+      "fp32_screen_ordering": "B1|GlobalSkip|Baseline|B2",
+      "tau_eps_screen": 1.0,
+      "tau_fp32_screen": 0.3333333333333334
+    },
+    {
+      "dataset": "Urban100",
+      "metric": "INT8 LPIPS",
+      "deployed_ordering": "GlobalSkip|B1|B2|Baseline",
+      "eps_screen_ordering": "B1|B2|GlobalSkip|Baseline",
+      "fp32_screen_ordering": "GlobalSkip|Baseline|B2|B1",
+      "tau_eps_screen": 0.3333333333333334,
+      "tau_fp32_screen": 0.0
+    }
+  ],
+  "n_screen_cells": 6,
+  "n_eps_screen_tau_equals_one": 5,
+  "mean_tau_eps_screen": 0.8888888888888888,
+  "mean_tau_fp32_screen": -0.16666666666666666,
+  "worst_tau_fp32_screen": -1.0,
+  "ten_image_calibration_ordering_agreement": 0.907,
+  "ten_image_calibration_draws": 2000,
+  "variance_components": {
+    "decomposition": "two-way (graph, evaluation set), seeds pooled",
+    "not_the_paper_s_decomposition": "Table II of the paper reports the three-way decomposition in eps_reproducibility.json :: variance_three_way (log eps 64.8% on the graph, log dB loss 17.2%); do not compare these shares with those",
+    "log_eps": {
+      "graph_share": 0.9430414638769732,
+      "eval_set_share": 0.020683058782368088,
+      "residual_share": 0.03627547734066449,
+      "ss_total": 1.43553291960596
+    },
+    "log_drop_db": {
+      "graph_share": 0.24392849507772282,
+      "eval_set_share": 0.7464332415752979,
+      "residual_share": 0.009638263346980147,
+      "ss_total": 5.546237434128293
+    }
+  }
+}

@@ -1,0 +1,5 @@
+model,from,to,total_speedup,clock_factor,cycle_count_factor,overlap_factor_ratio
+B1,SM8450,SM8850,2.104,1.410,1.073,1.412
+B2,SM8450,SM8850,2.197,1.410,1.086,1.429
+Baseline,SM8450,SM8850,2.887,1.410,1.229,1.681
+GlobalSkip,SM8450,SM8850,2.299,1.410,1.136,1.422

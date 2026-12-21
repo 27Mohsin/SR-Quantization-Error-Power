@@ -1,0 +1,61 @@
+{
+  "description": "Evidence paths, file sizes, and SHA256 checksums of trained PyTorch checkpoints and compiled TFLite binaries for Fresh Depth B1 vs B2. Binary models are kept separate from the Overleaf package to satisfy upload size limits.",
+  "models": {
+    "B1": {
+      "model_id": "TitanV12_DepthB1_FreshControl",
+      "parameters": 20992,
+      "best_epoch": 100,
+      "artifacts": {
+        "pytorch_checkpoint": {
+          "path": "RESEARCH_HOME/work/thesis/nn-dataset/out/ckpt/TitanV12_DepthB1_FreshControl/best_model.pth",
+          "study_copy_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB1_FreshControl/best_model.pth",
+          "size_bytes": 87162,
+          "sha256": "9238365f120b4b3a9667956a8e8194a5ba9362597d7212b7673103884dc93840"
+        },
+        "onnx_model": {
+          "path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB1_FreshControl/model_720p.onnx",
+          "size_bytes": 87068,
+          "sha256": "a9f2c08f85e62a4cdc60ca35f62a833b69f74088c493619ad1707092e708e1c2"
+        },
+        "tflite_fp32": {
+          "path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB1_FreshControl/model_fp32.tflite",
+          "size_bytes": 90040,
+          "sha256": "3dc7412443a52a9e7926acc4f31f74da90bce345f4ab7f0f4dca97f7371b189c"
+        },
+        "tflite_int8": {
+          "path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB1_FreshControl/model_int8.tflite",
+          "size_bytes": 38000,
+          "sha256": "0ab64183f7a7b2cf634beb37a446c90f403225b522fbc88fe68186362daa4856"
+        }
+      }
+    },
+    "B2": {
+      "model_id": "TitanV12_DepthB2_FreshControl",
+      "parameters": 38528,
+      "best_epoch": 99,
+      "artifacts": {
+        "pytorch_checkpoint": {
+          "path": "RESEARCH_HOME/work/thesis/nn-dataset/out/ckpt/TitanV12_DepthB2_FreshControl/best_model.pth",
+          "study_copy_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/best_model.pth",
+          "size_bytes": 158391,
+          "sha256": "85396ccfd5385b18b2843d48f066d195b55a82550326f49eb408a63d1a201674"
+        },
+        "onnx_model": {
+          "path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/model_720p.onnx",
+          "size_bytes": 158619,
+          "sha256": "4949f094d4e2d74b7825d54c1583d4da410ff777b360ccc7d9335524a060974d"
+        },
+        "tflite_fp32": {
+          "path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/model_fp32.tflite",
+          "size_bytes": 161424,
+          "sha256": "aaa0c3c941b9a06cefbe9a8c5e3a871b4012ee0b14a645014164bdab61c3068c"
+        },
+        "tflite_int8": {
+          "path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/model_int8.tflite",
+          "size_bytes": 64960,
+          "sha256": "0272c312a722cec4e2177df0aff933c15d7bc6285904e5f0f4ab33a88d5c50d8"
+        }
+      }
+    }
+  }
+}

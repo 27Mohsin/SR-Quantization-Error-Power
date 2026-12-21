@@ -1,0 +1,6 @@
+estimator,bytes_per_px_B1,bytes_per_px_B2,bytes_per_px_Baseline,bytes_per_px_GlobalSkip,max_over_min
+minimum,28.99,29.29,31.65,31.60,1.0918
+p25,29.26,29.70,32.13,32.69,1.1171
+median,30.26,30.92,33.79,36.35,1.2012
+mean,31.48,31.87,35.26,36.83,1.1700
+maximum,37.65,38.13,42.69,43.78,1.1627

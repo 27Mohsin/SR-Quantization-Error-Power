@@ -1,0 +1,45 @@
+{
+  "seed": 42,
+  "epochs": 100,
+  "batch_size": 64,
+  "learning_rate": 0.0008125272540593433,
+  "optimizer": "Adam",
+  "scheduler": "CosineAnnealingLR",
+  "T_max": 100,
+  "eta_min": 1e-06,
+  "loss": "CharbonnierLoss(eps=1e-3)",
+  "gradient_clipping": 1.0,
+  "train_crop": "LR 128x128 / HR 384x384",
+  "validation_crop": "LR 256x256 / HR 768x768 center crop (div2k loader)",
+  "dataset": "DIV2K x3",
+  "train_split": "800 images (0001-0800)",
+  "validation_split": "100 images (0801-0900)",
+  "transform": "norm_64",
+  "evaluation_protocol": {
+    "split": "DIV2K validation 0801-0900 (100 images)",
+    "lr_input": "1280x720 bicubic RGB",
+    "hr_ground_truth": "3840x2160 bicubic RGB",
+    "padding": "none (full-frame inference)",
+    "border_shave_pixels": 3,
+    "metric_color_space": "RGB",
+    "ssim_parameters": "window_size=11, sigma=1.5, size_average=True, channel=3, data_range=1.0"
+  },
+  "models": {
+    "baseline": {
+      "model_id": "TitanV12NoKD_FreshSkipControl",
+      "source_path": "ab/nn/nn/TitanV12NoKD_FreshSkipControl.py",
+      "source_sha256": "643d21f3ff350aa2e7b30b8f7d700573c07e6b542d6db79b323502a17cbe9cb1",
+      "checkpoint_path": "RESEARCH_HOME/work/thesis/nn-dataset/out/ckpt/TitanV12NoKD_FreshSkipControl/best_model.pth",
+      "checkpoint_sha256": "73a41c01b7bcc986e3182ca09c1598e8aa80e5ededf149eaffdfead8550f75ca",
+      "parameters": 143744
+    },
+    "global_skip": {
+      "model_id": "TitanV12_GlobalSkip_FreshControl",
+      "source_path": "ab/nn/nn/TitanV12_GlobalSkip_FreshControl.py",
+      "source_sha256": "738fe90cd2309e3d4b2159beaab279cd6add7596167040462a2209b92a1c1f24",
+      "checkpoint_path": "RESEARCH_HOME/work/thesis/nn-dataset/out/ckpt/TitanV12_GlobalSkip_FreshControl/best_model.pth",
+      "checkpoint_sha256": "262e9b8bdb85b9c3c9e27fc0a17ce58bfeb635860b99f4ac6e054c30094281b7",
+      "parameters": 143744
+    }
+  }
+}

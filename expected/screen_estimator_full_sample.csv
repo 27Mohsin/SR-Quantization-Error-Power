@@ -1,0 +1,5 @@
+estimator,ordering,matches_reference,kendall_tau_vs_reference,eps_B1,eps_B2,eps_Baseline,eps_GlobalSkip
+moment-on-means,B1|B2|GlobalSkip|Baseline,1,+1.0000,7.008,8.142,17.661,15.534
+mean-of-differences,B1|B2|GlobalSkip|Baseline,1,+1.0000,3.086,3.119,11.190,9.784
+median-of-differences,B1|B2|GlobalSkip|Baseline,1,+1.0000,3.435,3.800,10.469,9.722
+least-squares-dB,B1|B2|GlobalSkip|Baseline,1,+1.0000,3.998,5.196,9.802,7.109

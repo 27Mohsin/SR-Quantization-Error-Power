@@ -1,0 +1,14 @@
+quantity,kind,icc1,jobs_for_2pct,service_hours_per_arm,service_hours_per_contrast,service_hours_five_targets
+accelerator partition time,accelerator,0.9997,1,0.6,1.1,5.5
+minimum latency,latency location,0.9988,4,2.2,4.4,22.1
+mean latency,latency location,0.9975,8,4.4,8.8,44.2
+median latency,latency location,0.9974,10,5.5,11.1,55.3
+p95 latency,latency location,0.9919,21,11.6,23.2,116.0
+p99 latency,latency location,0.9909,24,13.3,26.5,132.6
+maximum latency,latency location,0.9874,53,29.3,58.6,292.9
+latency CV,latency dispersion,0.9085,496,274.1,548.2,2740.8
+latency SD,latency dispersion,0.7749,522,288.5,576.9,2884.5
+latency IQR,latency dispersion,0.7419,1507,832.8,1665.5,8327.5
+p99 / mean,latency dispersion,0.6839,22,12.2,24.3,121.6
+delegated partition time,host,0.6121,117,64.7,129.3,646.5
+peak memory,host,0.4913,402,222.1,444.3,2221.4

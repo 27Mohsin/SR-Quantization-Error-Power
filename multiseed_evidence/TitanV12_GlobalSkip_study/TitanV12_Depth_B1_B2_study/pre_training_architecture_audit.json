@@ -1,0 +1,20 @@
+{
+  "B1": {
+    "model_id": "TitanV12_DepthB1_FreshControl",
+    "source_path": "RESEARCH_HOME/work/thesis/nn-dataset/ab/nn/nn/TitanV12_DepthB1_FreshControl.py",
+    "source_sha256": "a3af8da9bea301905086fc50e9afc4a6769bde231b8ac5b0e7666b2927bcbd42",
+    "blocks": 1,
+    "parameters": 20992,
+    "channels": 64,
+    "scale": 3
+  },
+  "B2": {
+    "model_id": "TitanV12_DepthB2_FreshControl",
+    "source_path": "RESEARCH_HOME/work/thesis/nn-dataset/ab/nn/nn/TitanV12_DepthB2_FreshControl.py",
+    "source_sha256": "278d9e72e8acc5f42ad31c12a8d05b7cbd8bb646ca20537c6dc41aee6b895b8f",
+    "blocks": 2,
+    "parameters": 38528,
+    "channels": 64,
+    "scale": 3
+  }
+}

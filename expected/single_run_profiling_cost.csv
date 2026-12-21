@@ -1,0 +1,11 @@
+contrast,soc,n_single_run_readings,ten_job_difference_ms,ten_job_difference_pct,resolved_by_ten_jobs,single_run_wrong_sign_rate,single_run_abs_error_median_pct,single_run_abs_error_max_pct
+B1 - B2,SM8450,100,-4.5982,-6.5244,1,0.0000,22.13,72.82
+B1 - B2,SM8550,100,-2.1667,-3.4697,1,0.0000,30.91,96.45
+B1 - B2,SM8650,100,-1.1440,-2.5035,1,0.0900,42.54,208.08
+B1 - B2,SM8750,100,-1.7844,-4.1449,1,0.0500,53.08,143.46
+B1 - B2,SM8850,100,-0.1176,-0.3793,0,0.4800,571.16,1884.51
+GlobalSkip - Baseline,SM8450,100,-19.0362,-15.1687,1,0.0000,17.56,55.60
+GlobalSkip - Baseline,SM8550,100,-12.5318,-12.4343,1,0.0000,4.82,17.79
+GlobalSkip - Baseline,SM8650,100,1.0603,1.6261,1,0.1100,43.22,234.12
+GlobalSkip - Baseline,SM8750,100,1.8887,3.2899,1,0.0900,55.80,196.48
+GlobalSkip - Baseline,SM8850,100,0.1323,0.3065,0,0.4300,380.30,1427.74

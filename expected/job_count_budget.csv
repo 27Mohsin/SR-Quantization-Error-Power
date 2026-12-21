@@ -1,0 +1,7 @@
+relative_effect_pct,n_jobs_per_arm_median_cell,n_jobs_per_arm_worst_cell
+0.5,126,633
+1.0,32,159
+2.0,8,40
+3.0,4,18
+5.0,2,7
+10.0,1,2

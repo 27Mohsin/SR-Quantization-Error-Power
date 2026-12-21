@@ -1,0 +1,82 @@
+{
+  "protocol": {
+    "n_jobs": 200,
+    "n_cells": 20,
+    "n_jobs_per_cell": 10,
+    "source": "reproducibility_package/0{1,2}_*/profiling_and_aihub/all_jobs.json",
+    "quantity": "delegate partition operator time, as the profiler reports it; operator time is internal accounting and does not sum to the job's mean latency"
+  },
+  "reproducibility": {
+    "npu_partition_time": {
+      "icc1": 0.9997,
+      "split_half_r": 0.9998,
+      "between_job_cv_pct_median": 0.246,
+      "between_job_cv_pct_min": 0.074,
+      "between_job_cv_pct_max": 1.01,
+      "n_cells": 20,
+      "n_jobs_per_cell": 10
+    },
+    "cpu_partition_time": {
+      "icc1": 0.6121,
+      "split_half_r": 0.9002,
+      "between_job_cv_pct_median": 5.444,
+      "between_job_cv_pct_min": 0.954,
+      "between_job_cv_pct_max": 17.377,
+      "n_cells": 20,
+      "n_jobs_per_cell": 10
+    },
+    "job_mean_latency": {
+      "icc1": 0.9975,
+      "split_half_r": 0.9996,
+      "between_job_cv_pct_median": 1.412,
+      "between_job_cv_pct_min": 0.497,
+      "between_job_cv_pct_max": 3.175,
+      "n_cells": 20,
+      "n_jobs_per_cell": 10
+    }
+  },
+  "cv_contrast": {
+    "cpu_over_npu_cv_median": 18.0,
+    "cpu_over_npu_cv_min": 4.4,
+    "cpu_over_npu_cv_max": 111.4,
+    "wilcoxon_statistic": 0.0,
+    "wilcoxon_p": 1.9073486328125e-06,
+    "n_cells": 20
+  },
+  "level_against_variance": {
+    "cpu_level_share_pct": 4.91,
+    "cpu_variance_share_pct": 40.2,
+    "over_representation": 8.2,
+    "per_cell_level_share_range": [
+      3.29,
+      7.09
+    ],
+    "reading": "the delegated island is about a twentieth of the profiled operator time and carries far more than a twentieth of its between-job variance"
+  },
+  "cpu_island_operator_noise": {
+    "RESHAPE": {
+      "n": 400,
+      "mean_us": 1044.5,
+      "cv_pct": 16.7
+    },
+    "TRANSPOSE": {
+      "n": 200,
+      "mean_us": 4839.5,
+      "cv_pct": 16.73
+    }
+  },
+  "fixed_cost": {
+    "max_over_min_per_target": {
+      "SM8450": 1.1235,
+      "SM8550": 1.0325,
+      "SM8650": 1.0073,
+      "SM8750": 1.0516,
+      "SM8850": 1.0655
+    },
+    "spread_min": 1.0073,
+    "spread_max": 1.1235,
+    "parameter_range_covered": 6.848,
+    "reading": "the island's cost is set by the export and the target, not by the architecture, as the bilinear resize is"
+  },
+  "amdahl_ceiling_note": "removing the island bounds a mean-latency gain at about 1.05x (results/operator_cost_decomposition.json); its value is reproducibility, not speed"
+}

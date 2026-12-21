@@ -1,0 +1,5 @@
+model,total_operators,int8_tensors,arithmetic_operators,convolutions,parameters,eps_div2k
+B1,16,24,8,5,20992,7.008362e-06
+B2,21,32,13,8,38528,8.142357e-06
+Baseline,51,80,43,26,143744,1.766087e-05
+GlobalSkip,52,81,44,26,143744,1.553355e-05

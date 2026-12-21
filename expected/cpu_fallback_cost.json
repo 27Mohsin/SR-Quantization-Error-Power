@@ -1,0 +1,912 @@
+{
+  "scope_note": "Profiler per-operator times are internal operator accounting and do not sum to end-to-end job latency. The CPU share of profiled operator time is the comparable quantity.",
+  "fallback_pattern": "RESHAPE -> TRANSPOSE -> RESHAPE, the lowered depth-to-space (pixel-shuffle) reconstruction path.",
+  "cpu_share_percent_min": 3.224717529790179,
+  "cpu_share_percent_max": 5.101206454997069,
+  "transpose_fraction_of_fallback_min": 0.6619786614936954,
+  "transpose_fraction_of_fallback_max": 0.7738814993954051,
+  "records_family_scope": [
+    {
+      "model": "Baseline",
+      "model_id": "TitanV12NoKD_FreshSkipControl",
+      "device_key": "sm8850_family",
+      "soc": "SM8850",
+      "classification": "PROXY",
+      "scope": "family",
+      "total_operators": 51,
+      "npu_operators": 48,
+      "cpu_operators": 3,
+      "npu_percentage": 94.12,
+      "n_partitions": 3,
+      "cpu_fallback_us": 6613,
+      "total_profiled_us": 129636,
+      "cpu_share_percent": 5.101206454997069,
+      "cpu_us_by_type": {
+        "RESHAPE": 1512,
+        "TRANSPOSE": 5101
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "Baseline",
+      "model_id": "TitanV12NoKD_FreshSkipControl",
+      "device_key": "sm8750_family",
+      "soc": "SM8750",
+      "classification": "PROXY",
+      "scope": "family",
+      "total_operators": 51,
+      "npu_operators": 48,
+      "cpu_operators": 3,
+      "npu_percentage": 94.12,
+      "n_partitions": 3,
+      "cpu_fallback_us": 6984,
+      "total_profiled_us": 151517,
+      "cpu_share_percent": 4.609383765518061,
+      "cpu_us_by_type": {
+        "RESHAPE": 2287,
+        "TRANSPOSE": 4697
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "Baseline",
+      "model_id": "TitanV12NoKD_FreshSkipControl",
+      "device_key": "sm8650_family",
+      "soc": "SM8650",
+      "classification": "CANONICAL",
+      "scope": "family",
+      "total_operators": 51,
+      "npu_operators": 48,
+      "cpu_operators": 3,
+      "npu_percentage": 94.12,
+      "n_partitions": 3,
+      "cpu_fallback_us": 6186,
+      "total_profiled_us": 137414,
+      "cpu_share_percent": 4.501724715094531,
+      "cpu_us_by_type": {
+        "RESHAPE": 2091,
+        "TRANSPOSE": 4095
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "Baseline",
+      "model_id": "TitanV12NoKD_FreshSkipControl",
+      "device_key": "sm8550_family",
+      "soc": "SM8550",
+      "classification": "CANONICAL",
+      "scope": "family",
+      "total_operators": 51,
+      "npu_operators": 48,
+      "cpu_operators": 3,
+      "npu_percentage": 94.12,
+      "n_partitions": 3,
+      "cpu_fallback_us": 6687,
+      "total_profiled_us": 207367,
+      "cpu_share_percent": 3.224717529790179,
+      "cpu_us_by_type": {
+        "RESHAPE": 2110,
+        "TRANSPOSE": 4577
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "Baseline",
+      "model_id": "TitanV12NoKD_FreshSkipControl",
+      "device_key": "sm8450_family",
+      "soc": "SM8450",
+      "classification": "CANONICAL",
+      "scope": "family",
+      "total_operators": 51,
+      "npu_operators": 48,
+      "cpu_operators": 3,
+      "npu_percentage": 94.12,
+      "n_partitions": 3,
+      "cpu_fallback_us": 7751,
+      "total_profiled_us": 216403,
+      "cpu_share_percent": 3.5817433214881493,
+      "cpu_us_by_type": {
+        "RESHAPE": 2492,
+        "TRANSPOSE": 5259
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "GlobalSkip",
+      "model_id": "TitanV12_GlobalSkip_FreshControl",
+      "device_key": "sm8850_family",
+      "soc": "SM8850",
+      "classification": "PROXY",
+      "scope": "family",
+      "total_operators": 52,
+      "npu_operators": 49,
+      "cpu_operators": 3,
+      "npu_percentage": 94.23,
+      "n_partitions": 3,
+      "cpu_fallback_us": 6616,
+      "total_profiled_us": 132331,
+      "cpu_share_percent": 4.9995843755431455,
+      "cpu_us_by_type": {
+        "RESHAPE": 1496,
+        "TRANSPOSE": 5120
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "GlobalSkip",
+      "model_id": "TitanV12_GlobalSkip_FreshControl",
+      "device_key": "sm8750_family",
+      "soc": "SM8750",
+      "classification": "PROXY",
+      "scope": "family",
+      "total_operators": 52,
+      "npu_operators": 49,
+      "cpu_operators": 3,
+      "npu_percentage": 94.23,
+      "n_partitions": 3,
+      "cpu_fallback_us": 7061,
+      "total_profiled_us": 155418,
+      "cpu_share_percent": 4.543231800692326,
+      "cpu_us_by_type": {
+        "RESHAPE": 2296,
+        "TRANSPOSE": 4765
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "GlobalSkip",
+      "model_id": "TitanV12_GlobalSkip_FreshControl",
+      "device_key": "sm8650_family",
+      "soc": "SM8650",
+      "classification": "CANONICAL",
+      "scope": "family",
+      "total_operators": 52,
+      "npu_operators": 49,
+      "cpu_operators": 3,
+      "npu_percentage": 94.23,
+      "n_partitions": 3,
+      "cpu_fallback_us": 6265,
+      "total_profiled_us": 141973,
+      "cpu_share_percent": 4.4128108865770255,
+      "cpu_us_by_type": {
+        "RESHAPE": 2081,
+        "TRANSPOSE": 4184
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "GlobalSkip",
+      "model_id": "TitanV12_GlobalSkip_FreshControl",
+      "device_key": "sm8550_family",
+      "soc": "SM8550",
+      "classification": "CANONICAL",
+      "scope": "family",
+      "total_operators": 52,
+      "npu_operators": 49,
+      "cpu_operators": 3,
+      "npu_percentage": 94.23,
+      "n_partitions": 3,
+      "cpu_fallback_us": 7041,
+      "total_profiled_us": 196786,
+      "cpu_share_percent": 3.5779984348480074,
+      "cpu_us_by_type": {
+        "RESHAPE": 2200,
+        "TRANSPOSE": 4841
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "GlobalSkip",
+      "model_id": "TitanV12_GlobalSkip_FreshControl",
+      "device_key": "sm8450_family",
+      "soc": "SM8450",
+      "classification": "CANONICAL",
+      "scope": "family",
+      "total_operators": 52,
+      "npu_operators": 49,
+      "cpu_operators": 3,
+      "npu_percentage": 94.23,
+      "n_partitions": 3,
+      "cpu_fallback_us": 9486,
+      "total_profiled_us": 209093,
+      "cpu_share_percent": 4.536737241323239,
+      "cpu_us_by_type": {
+        "RESHAPE": 2390,
+        "TRANSPOSE": 7096
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    }
+  ],
+  "records_all_scopes": [
+    {
+      "model": "Baseline",
+      "model_id": "TitanV12NoKD_FreshSkipControl",
+      "device_key": "sm8850_family",
+      "soc": "SM8850",
+      "classification": "PROXY",
+      "scope": "family",
+      "total_operators": 51,
+      "npu_operators": 48,
+      "cpu_operators": 3,
+      "npu_percentage": 94.12,
+      "n_partitions": 3,
+      "cpu_fallback_us": 6613,
+      "total_profiled_us": 129636,
+      "cpu_share_percent": 5.101206454997069,
+      "cpu_us_by_type": {
+        "RESHAPE": 1512,
+        "TRANSPOSE": 5101
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "Baseline",
+      "model_id": "TitanV12NoKD_FreshSkipControl",
+      "device_key": "sm8750_family",
+      "soc": "SM8750",
+      "classification": "PROXY",
+      "scope": "family",
+      "total_operators": 51,
+      "npu_operators": 48,
+      "cpu_operators": 3,
+      "npu_percentage": 94.12,
+      "n_partitions": 3,
+      "cpu_fallback_us": 6984,
+      "total_profiled_us": 151517,
+      "cpu_share_percent": 4.609383765518061,
+      "cpu_us_by_type": {
+        "RESHAPE": 2287,
+        "TRANSPOSE": 4697
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "Baseline",
+      "model_id": "TitanV12NoKD_FreshSkipControl",
+      "device_key": "sm8650_family",
+      "soc": "SM8650",
+      "classification": "CANONICAL",
+      "scope": "family",
+      "total_operators": 51,
+      "npu_operators": 48,
+      "cpu_operators": 3,
+      "npu_percentage": 94.12,
+      "n_partitions": 3,
+      "cpu_fallback_us": 6186,
+      "total_profiled_us": 137414,
+      "cpu_share_percent": 4.501724715094531,
+      "cpu_us_by_type": {
+        "RESHAPE": 2091,
+        "TRANSPOSE": 4095
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "Baseline",
+      "model_id": "TitanV12NoKD_FreshSkipControl",
+      "device_key": "sm8550_family",
+      "soc": "SM8550",
+      "classification": "CANONICAL",
+      "scope": "family",
+      "total_operators": 51,
+      "npu_operators": 48,
+      "cpu_operators": 3,
+      "npu_percentage": 94.12,
+      "n_partitions": 3,
+      "cpu_fallback_us": 6687,
+      "total_profiled_us": 207367,
+      "cpu_share_percent": 3.224717529790179,
+      "cpu_us_by_type": {
+        "RESHAPE": 2110,
+        "TRANSPOSE": 4577
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "Baseline",
+      "model_id": "TitanV12NoKD_FreshSkipControl",
+      "device_key": "sm8450_family",
+      "soc": "SM8450",
+      "classification": "CANONICAL",
+      "scope": "family",
+      "total_operators": 51,
+      "npu_operators": 48,
+      "cpu_operators": 3,
+      "npu_percentage": 94.12,
+      "n_partitions": 3,
+      "cpu_fallback_us": 7751,
+      "total_profiled_us": 216403,
+      "cpu_share_percent": 3.5817433214881493,
+      "cpu_us_by_type": {
+        "RESHAPE": 2492,
+        "TRANSPOSE": 5259
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "Baseline",
+      "model_id": "TitanV12NoKD_FreshSkipControl",
+      "device_key": "sm8850_individual",
+      "soc": "SM8850",
+      "classification": "PROXY",
+      "scope": "individual",
+      "total_operators": 51,
+      "npu_operators": 48,
+      "cpu_operators": 3,
+      "npu_percentage": 94.12,
+      "n_partitions": 3,
+      "cpu_fallback_us": 7831,
+      "total_profiled_us": 130736,
+      "cpu_share_percent": 5.989933912617794,
+      "cpu_us_by_type": {
+        "RESHAPE": 1476,
+        "TRANSPOSE": 6355
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "Baseline",
+      "model_id": "TitanV12NoKD_FreshSkipControl",
+      "device_key": "sm8750_individual",
+      "soc": "SM8750",
+      "classification": "PROXY",
+      "scope": "individual",
+      "total_operators": 51,
+      "npu_operators": 48,
+      "cpu_operators": 3,
+      "npu_percentage": 94.12,
+      "n_partitions": 3,
+      "cpu_fallback_us": 7028,
+      "total_profiled_us": 151544,
+      "cpu_share_percent": 4.637597001530908,
+      "cpu_us_by_type": {
+        "RESHAPE": 2225,
+        "TRANSPOSE": 4803
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "Baseline",
+      "model_id": "TitanV12NoKD_FreshSkipControl",
+      "device_key": "sm8650_individual",
+      "soc": "SM8650",
+      "classification": "CANONICAL",
+      "scope": "individual",
+      "total_operators": 51,
+      "npu_operators": 48,
+      "cpu_operators": 3,
+      "npu_percentage": 94.12,
+      "n_partitions": 3,
+      "cpu_fallback_us": 6235,
+      "total_profiled_us": 136929,
+      "cpu_share_percent": 4.553454710105237,
+      "cpu_us_by_type": {
+        "RESHAPE": 2047,
+        "TRANSPOSE": 4188
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "Baseline",
+      "model_id": "TitanV12NoKD_FreshSkipControl",
+      "device_key": "sm8550_individual",
+      "soc": "SM8550",
+      "classification": "CANONICAL",
+      "scope": "individual",
+      "total_operators": 51,
+      "npu_operators": 48,
+      "cpu_operators": 3,
+      "npu_percentage": 94.12,
+      "n_partitions": 3,
+      "cpu_fallback_us": 6988,
+      "total_profiled_us": 207795,
+      "cpu_share_percent": 3.3629298106306695,
+      "cpu_us_by_type": {
+        "RESHAPE": 2092,
+        "TRANSPOSE": 4896
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "Baseline",
+      "model_id": "TitanV12NoKD_FreshSkipControl",
+      "device_key": "sm8450_individual",
+      "soc": "SM8450",
+      "classification": "CANONICAL",
+      "scope": "individual",
+      "total_operators": 51,
+      "npu_operators": 48,
+      "cpu_operators": 3,
+      "npu_percentage": 94.12,
+      "n_partitions": 3,
+      "cpu_fallback_us": 10017,
+      "total_profiled_us": 223723,
+      "cpu_share_percent": 4.477411799412667,
+      "cpu_us_by_type": {
+        "RESHAPE": 2504,
+        "TRANSPOSE": 7513
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "GlobalSkip",
+      "model_id": "TitanV12_GlobalSkip_FreshControl",
+      "device_key": "sm8850_family",
+      "soc": "SM8850",
+      "classification": "PROXY",
+      "scope": "family",
+      "total_operators": 52,
+      "npu_operators": 49,
+      "cpu_operators": 3,
+      "npu_percentage": 94.23,
+      "n_partitions": 3,
+      "cpu_fallback_us": 6616,
+      "total_profiled_us": 132331,
+      "cpu_share_percent": 4.9995843755431455,
+      "cpu_us_by_type": {
+        "RESHAPE": 1496,
+        "TRANSPOSE": 5120
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "GlobalSkip",
+      "model_id": "TitanV12_GlobalSkip_FreshControl",
+      "device_key": "sm8750_family",
+      "soc": "SM8750",
+      "classification": "PROXY",
+      "scope": "family",
+      "total_operators": 52,
+      "npu_operators": 49,
+      "cpu_operators": 3,
+      "npu_percentage": 94.23,
+      "n_partitions": 3,
+      "cpu_fallback_us": 7061,
+      "total_profiled_us": 155418,
+      "cpu_share_percent": 4.543231800692326,
+      "cpu_us_by_type": {
+        "RESHAPE": 2296,
+        "TRANSPOSE": 4765
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "GlobalSkip",
+      "model_id": "TitanV12_GlobalSkip_FreshControl",
+      "device_key": "sm8650_family",
+      "soc": "SM8650",
+      "classification": "CANONICAL",
+      "scope": "family",
+      "total_operators": 52,
+      "npu_operators": 49,
+      "cpu_operators": 3,
+      "npu_percentage": 94.23,
+      "n_partitions": 3,
+      "cpu_fallback_us": 6265,
+      "total_profiled_us": 141973,
+      "cpu_share_percent": 4.4128108865770255,
+      "cpu_us_by_type": {
+        "RESHAPE": 2081,
+        "TRANSPOSE": 4184
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "GlobalSkip",
+      "model_id": "TitanV12_GlobalSkip_FreshControl",
+      "device_key": "sm8550_family",
+      "soc": "SM8550",
+      "classification": "CANONICAL",
+      "scope": "family",
+      "total_operators": 52,
+      "npu_operators": 49,
+      "cpu_operators": 3,
+      "npu_percentage": 94.23,
+      "n_partitions": 3,
+      "cpu_fallback_us": 7041,
+      "total_profiled_us": 196786,
+      "cpu_share_percent": 3.5779984348480074,
+      "cpu_us_by_type": {
+        "RESHAPE": 2200,
+        "TRANSPOSE": 4841
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "GlobalSkip",
+      "model_id": "TitanV12_GlobalSkip_FreshControl",
+      "device_key": "sm8450_family",
+      "soc": "SM8450",
+      "classification": "CANONICAL",
+      "scope": "family",
+      "total_operators": 52,
+      "npu_operators": 49,
+      "cpu_operators": 3,
+      "npu_percentage": 94.23,
+      "n_partitions": 3,
+      "cpu_fallback_us": 9486,
+      "total_profiled_us": 209093,
+      "cpu_share_percent": 4.536737241323239,
+      "cpu_us_by_type": {
+        "RESHAPE": 2390,
+        "TRANSPOSE": 7096
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "GlobalSkip",
+      "model_id": "TitanV12_GlobalSkip_FreshControl",
+      "device_key": "sm8850_individual",
+      "soc": "SM8850",
+      "classification": "PROXY",
+      "scope": "individual",
+      "total_operators": 52,
+      "npu_operators": 49,
+      "cpu_operators": 3,
+      "npu_percentage": 94.23,
+      "n_partitions": 3,
+      "cpu_fallback_us": 6229,
+      "total_profiled_us": 131577,
+      "cpu_share_percent": 4.734110064828959,
+      "cpu_us_by_type": {
+        "RESHAPE": 1473,
+        "TRANSPOSE": 4756
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "GlobalSkip",
+      "model_id": "TitanV12_GlobalSkip_FreshControl",
+      "device_key": "sm8750_individual",
+      "soc": "SM8750",
+      "classification": "PROXY",
+      "scope": "individual",
+      "total_operators": 52,
+      "npu_operators": 49,
+      "cpu_operators": 3,
+      "npu_percentage": 94.23,
+      "n_partitions": 3,
+      "cpu_fallback_us": 7160,
+      "total_profiled_us": 155482,
+      "cpu_share_percent": 4.6050346663922515,
+      "cpu_us_by_type": {
+        "RESHAPE": 2317,
+        "TRANSPOSE": 4843
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "GlobalSkip",
+      "model_id": "TitanV12_GlobalSkip_FreshControl",
+      "device_key": "sm8650_individual",
+      "soc": "SM8650",
+      "classification": "CANONICAL",
+      "scope": "individual",
+      "total_operators": 52,
+      "npu_operators": 49,
+      "cpu_operators": 3,
+      "npu_percentage": 94.23,
+      "n_partitions": 3,
+      "cpu_fallback_us": 6049,
+      "total_profiled_us": 140831,
+      "cpu_share_percent": 4.295219092387329,
+      "cpu_us_by_type": {
+        "RESHAPE": 2028,
+        "TRANSPOSE": 4021
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "GlobalSkip",
+      "model_id": "TitanV12_GlobalSkip_FreshControl",
+      "device_key": "sm8550_individual",
+      "soc": "SM8550",
+      "classification": "CANONICAL",
+      "scope": "individual",
+      "total_operators": 52,
+      "npu_operators": 49,
+      "cpu_operators": 3,
+      "npu_percentage": 94.23,
+      "n_partitions": 3,
+      "cpu_fallback_us": 6827,
+      "total_profiled_us": 196067,
+      "cpu_share_percent": 3.4819729990258432,
+      "cpu_us_by_type": {
+        "RESHAPE": 2178,
+        "TRANSPOSE": 4649
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    },
+    {
+      "model": "GlobalSkip",
+      "model_id": "TitanV12_GlobalSkip_FreshControl",
+      "device_key": "sm8450_individual",
+      "soc": "SM8450",
+      "classification": "CANONICAL",
+      "scope": "individual",
+      "total_operators": 52,
+      "npu_operators": 49,
+      "cpu_operators": 3,
+      "npu_percentage": 94.23,
+      "n_partitions": 3,
+      "cpu_fallback_us": 7544,
+      "total_profiled_us": 207155,
+      "cpu_share_percent": 3.641717554488185,
+      "cpu_us_by_type": {
+        "RESHAPE": 2336,
+        "TRANSPOSE": 5208
+      },
+      "cpu_operator_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "model_2/tf.reshape_1/Reshape"
+      ],
+      "cpu_operator_types": [
+        "RESHAPE",
+        "TRANSPOSE",
+        "RESHAPE"
+      ]
+    }
+  ]
+}

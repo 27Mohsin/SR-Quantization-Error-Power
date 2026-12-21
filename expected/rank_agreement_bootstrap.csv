@@ -1,0 +1,4 @@
+statistic,point_estimate,bootstrap_mean,ci95_low,ci95_high
+kendall_tau,+0.000,+0.209,+0.000,+0.667
+spearman_rho,+0.000,+0.245,+0.000,+0.800
+sign_changes_of_six,3,2.37,1,3

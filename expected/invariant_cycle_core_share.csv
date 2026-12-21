@@ -1,0 +1,6 @@
+soc,core_share_pct_B1,core_share_pct_B2,core_share_pct_Baseline,core_share_pct_GlobalSkip,mean_core_share_pct
+SM8450,91.34,84.37,53.53,56.76,71.50
+SM8550,90.43,85.58,56.56,59.20,72.94
+SM8650,90.46,85.99,60.58,58.54,73.89
+SM8750,91.89,86.84,64.28,62.52,76.38
+SM8850,90.97,84.90,61.19,59.57,74.16

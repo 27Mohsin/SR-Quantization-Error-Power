@@ -1,0 +1,133 @@
+{
+  "grid": {
+    "n_jobs": 200,
+    "n_samples": 20000,
+    "seed": 42,
+    "disjoint_from": "multiseed_evidence (seeds 123, 2026)",
+    "sources": [
+      "reproducibility_package/01_fresh_depth_b1_vs_b2/profiling_and_aihub/all_jobs.json",
+      "reproducibility_package/02_fresh_global_skip_vs_baseline/profiling_and_aihub/all_jobs.json"
+    ]
+  },
+  "dependence": {
+    "n_jobs": 200,
+    "n_samples_total": 20000,
+    "independent_band": 0.1959963984540054,
+    "lag1_median": 0.2793989173091781,
+    "lag1_mean": 0.25171690272016656,
+    "n_jobs_over_band": 122,
+    "lag1_detrended_median": 0.21740425327393437,
+    "n_jobs_over_band_detrended": 114,
+    "wilcoxon_p_lag1": 1.380659633651173e-25,
+    "effective_sample_size_median": 56.32371167605625,
+    "effective_sample_size_min": 17.182632880463792,
+    "se_inflation_median": 1.332460571145536,
+    "se_inflation_worst": 2.4124323545275717,
+    "lag2_median": 0.21988708949784225,
+    "lag3_median": 0.13739841051014737,
+    "lag4_median": 0.08414520465710229,
+    "lag5_median": 0.05972384680585012
+  },
+  "per_target": [
+    {
+      "soc": "SM8450",
+      "generation": 1,
+      "n_jobs": 40,
+      "lag1_median": 0.3457175165392662,
+      "n_over_band": 31,
+      "wilcoxon_p": 2.546585164964199e-11,
+      "p_holm": 1.0186340659856796e-10,
+      "dependence_resolved": true
+    },
+    {
+      "soc": "SM8550",
+      "generation": 2,
+      "n_jobs": 40,
+      "lag1_median": -0.003094874085745194,
+      "n_over_band": 6,
+      "wilcoxon_p": 0.5717037787562731,
+      "p_holm": 0.5717037787562731,
+      "dependence_resolved": false
+    },
+    {
+      "soc": "SM8650",
+      "generation": 3,
+      "n_jobs": 40,
+      "lag1_median": 0.11888957043472403,
+      "n_over_band": 14,
+      "wilcoxon_p": 2.2706761228619143e-05,
+      "p_holm": 4.541352245723829e-05,
+      "dependence_resolved": true
+    },
+    {
+      "soc": "SM8750",
+      "generation": 4,
+      "n_jobs": 40,
+      "lag1_median": 0.5040673072958077,
+      "n_over_band": 38,
+      "wilcoxon_p": 3.637978807091713e-12,
+      "p_holm": 1.8189894035458565e-11,
+      "dependence_resolved": true
+    },
+    {
+      "soc": "SM8850",
+      "generation": 5,
+      "n_jobs": 40,
+      "lag1_median": 0.356388235985771,
+      "n_over_band": 33,
+      "wilcoxon_p": 7.821654435247183e-11,
+      "p_holm": 2.346496330574155e-10,
+      "dependence_resolved": true
+    }
+  ],
+  "clustering": [
+    {
+      "budget": "30 fps",
+      "budget_ms": 33.333333333333336,
+      "n_jobs_mixed": 22,
+      "marginal_miss_rate": 0.18636363636363634,
+      "conditional_miss_rate": 0.21957077422512042,
+      "conditional_over_marginal": 1.178184642183573,
+      "n_runs": 170,
+      "run_length_mean": 2.411764705882353,
+      "run_length_mean_if_independent": 1.2290502793296088,
+      "run_length_excess": 1.9622994652406418,
+      "run_length_max": 91.0,
+      "share_runs_at_least_10": 0.01764705882352941,
+      "share_runs_at_least_10_if_independent": 2.7117558334893717e-07,
+      "tail_excess_factor": 65076.134825980735
+    },
+    {
+      "budget": "24 fps",
+      "budget_ms": 41.666666666666664,
+      "n_jobs_mixed": 63,
+      "marginal_miss_rate": 0.5646031746031744,
+      "conditional_miss_rate": 0.6734425838781506,
+      "conditional_over_marginal": 1.192771514881178,
+      "n_runs": 624,
+      "run_length_mean": 5.700320512820513,
+      "run_length_mean_if_independent": 2.296755377324097,
+      "run_length_excess": 2.4819014550264558,
+      "run_length_max": 69.0,
+      "share_runs_at_least_10": 0.13141025641025642,
+      "share_runs_at_least_10_if_independent": 0.005830285762932857,
+      "tail_excess_factor": 22.53924794659671
+    },
+    {
+      "budget": "15 fps",
+      "budget_ms": 66.66666666666667,
+      "n_jobs_mixed": 72,
+      "marginal_miss_rate": 0.2577777777777778,
+      "conditional_miss_rate": 0.3090519659234992,
+      "conditional_over_marginal": 1.1989084884963332,
+      "n_runs": 697,
+      "run_length_mean": 2.662840746054519,
+      "run_length_mean_if_independent": 1.347305389221557,
+      "run_length_excess": 1.9764195759604652,
+      "run_length_max": 44.0,
+      "share_runs_at_least_10": 0.05164992826398852,
+      "share_runs_at_least_10_if_independent": 5.025847181369594e-06,
+      "tail_excess_factor": 10276.860079520644
+    }
+  ]
+}

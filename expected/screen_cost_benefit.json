@@ -1,0 +1,151 @@
+{
+  "summary": {
+    "n_routes": 7,
+    "shipped_grid": {
+      "n_jobs": 200,
+      "n_samples": 20000,
+      "service_hours": 111.88096069944443,
+      "job_minutes_median": 33.155398625000004,
+      "hours_per_ten_job_contrast": 11.051799541666668,
+      "candidates_priced_by_the_cycle_rule_for_the_same_hours": 0
+    },
+    "image_cost_ratio": 10.0,
+    "n_routes_costing_no_measurement": 3,
+    "reading": "the two screens that cost nothing per candidate carry the signs and the orderings a reader's decision consumes; the screen that costs ten images carries the quality ordering a hundred-image FP32 evaluation of the same set gets wrong"
+  },
+  "routes": [
+    {
+      "axis": "quality ordering",
+      "route": "full FP32 evaluation of the held-out set",
+      "status": "the practice",
+      "images_per_candidate": 100,
+      "images_total": 400,
+      "jobs_per_contrast_target": 0,
+      "service_hours": 0.0,
+      "fidelity": "mean Kendall tau -0.17, worst -1.00",
+      "fidelity_value": -0.16666666666666666,
+      "n_cells": 6,
+      "exact_cells": 0,
+      "source": "metric_invariance.json :: screen"
+    },
+    {
+      "axis": "quality ordering",
+      "route": "ten-image error-power screen, moment estimator",
+      "status": "this paper",
+      "images_per_candidate": 10,
+      "images_total": 40,
+      "jobs_per_contrast_target": 0,
+      "service_hours": 0.0,
+      "fidelity": "mean Kendall tau +0.89, exact on 5 of 6 held-out cells",
+      "fidelity_value": 0.8888888888888888,
+      "n_cells": 6,
+      "exact_cells": 5,
+      "source": "metric_invariance.json :: screen, screen_estimator_choice.json :: ten_image_best (91.7% of random ten-image draws reproduce the full ordering)"
+    },
+    {
+      "axis": "quality ordering",
+      "route": "free structural pre-screen on the compiled operator count",
+      "status": "this paper",
+      "images_per_candidate": 0,
+      "images_total": 0,
+      "jobs_per_contrast_target": 0,
+      "service_hours": 0.0,
+      "fidelity": "floor of a held-out graph to 9.8% leave-one-out; the two size classes separated",
+      "fidelity_value": 9.838925236917751,
+      "n_cells": 4,
+      "exact_cells": "",
+      "source": "structural_eps_proxy.json :: leave_one_out"
+    },
+    {
+      "axis": "latency sign",
+      "route": "repeated-job audit, 10 jobs per arm per target",
+      "status": "this paper's reference measurement",
+      "images_per_candidate": 0,
+      "images_total": 0,
+      "jobs_per_contrast_target": 20,
+      "service_hours": 11.051799541666668,
+      "fidelity": "resolves 1.77% at the median cell",
+      "fidelity_value": 1.7694348300619303,
+      "n_cells": 20,
+      "exact_cells": "",
+      "source": "repeated_job_profiling.json, profiling_service_cost.json"
+    },
+    {
+      "axis": "latency sign",
+      "route": "one profiling run per arm",
+      "status": "the practice",
+      "images_per_candidate": 0,
+      "images_total": 0,
+      "jobs_per_contrast_target": 2,
+      "service_hours": 1.1051799541666667,
+      "fidelity": "resolves nothing below 5.59% at the median cell; reverses a resolved sign in up to 11% of readings",
+      "fidelity_value": 5.592278169711752,
+      "n_cells": 20,
+      "exact_cells": "",
+      "source": "latency_equivalence.json, repeated_job_profiling.json"
+    },
+    {
+      "axis": "latency sign",
+      "route": "compiled-cycle ratio, no overlap scalar",
+      "status": "this paper",
+      "images_per_candidate": 0,
+      "images_total": 0,
+      "jobs_per_contrast_target": 0,
+      "service_hours": 0.0,
+      "fidelity": "10 of 10 audited signs, crossing generation located",
+      "fidelity_value": 1.0,
+      "n_cells": 10,
+      "exact_cells": 10,
+      "source": "cycle_sign_forecast.json"
+    },
+    {
+      "axis": "latency level",
+      "route": "compiled-cycle rule, one overlap scalar per target",
+      "status": "this paper",
+      "images_per_candidate": 0,
+      "images_total": 0,
+      "jobs_per_contrast_target": 0,
+      "service_hours": 0.0,
+      "fidelity": "3.21% mean absolute error on 20 held-out cells; ordering exact on every target",
+      "fidelity_value": 3.21,
+      "n_cells": 20,
+      "exact_cells": 5,
+      "source": "cycle_latency_model.json :: within_target_loo"
+    }
+  ],
+  "comparisons": [
+    {
+      "axis": "quality ordering",
+      "cheap": "ten-image error-power screen",
+      "dear": "full FP32 evaluation of the held-out set",
+      "cost_ratio": 10.0,
+      "cost_unit": "evaluation images per candidate",
+      "cheap_fidelity": 0.8888888888888888,
+      "dear_fidelity": -0.16666666666666666,
+      "fidelity_unit": "mean Kendall tau on six held-out cells",
+      "reading": "a tenth of the images and the ordering right on 5 of 6 cells, where the dearer route is worse than chance"
+    },
+    {
+      "axis": "latency sign",
+      "cheap": "compiled-cycle ratio",
+      "dear": "repeated-job audit over 5 targets",
+      "cost_ratio": Infinity,
+      "cost_unit": "profiling jobs per contrast and target",
+      "cheap_fidelity": 1.0,
+      "dear_fidelity": 1.0,
+      "fidelity_unit": "share of audited signs recovered",
+      "reading": "every audited sign, including the two the audit leaves unresolved, for no device time; the audit that established them cost 55.3 service-hours for this pair of contrasts alone"
+    },
+    {
+      "axis": "latency sign",
+      "cheap": "compiled-cycle ratio",
+      "dear": "one profiling run per arm",
+      "cost_ratio": Infinity,
+      "cost_unit": "profiling jobs per contrast and target",
+      "cheap_fidelity": 1.0,
+      "dear_fidelity": 0.875,
+      "fidelity_unit": "share of signs read correctly",
+      "reading": "the cheaper route is also the more reliable one: a single run reads 12.5% of these ten contrasts with the wrong sign"
+    }
+  ]
+}

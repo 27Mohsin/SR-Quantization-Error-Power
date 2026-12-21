@@ -1,0 +1,127 @@
+{
+  "model_id": "TitanV12_GlobalSkip_FreshControl",
+  "ai_hub_model_id": "mqy4x3z7q",
+  "artifact_sha256": "9c47d5de837f77b1978373d38d635d6bf99e469a7ad20f4b29afde141b9ae882",
+  "jobs": {
+    "sm8850_family": {
+      "soc": "SM8850",
+      "hexagon": "v81",
+      "device_name": "Samsung Galaxy S26 (Family)",
+      "panel": "family",
+      "classification": "PROXY",
+      "device_type": "Same-SoC live proxy (Commercial Family)",
+      "job_id": "jprxx3o7p",
+      "job_url": "https://workbench.aihub.qualcomm.com/jobs/jprxx3o7p/",
+      "submission_time_utc": "2026-10-15T22:49:13.495212+00:00",
+      "raw_json_name": "profiler_raw_sm8850_family.json"
+    },
+    "sm8750_family": {
+      "soc": "SM8750",
+      "hexagon": "v79",
+      "device_name": "Samsung Galaxy S25 (Family)",
+      "panel": "family",
+      "classification": "PROXY",
+      "device_type": "Same-SoC live proxy (Commercial Family)",
+      "job_id": "jgj33nwep",
+      "job_url": "https://workbench.aihub.qualcomm.com/jobs/jgj33nwep/",
+      "submission_time_utc": "2026-10-15T22:49:19.758657+00:00",
+      "raw_json_name": "profiler_raw_sm8750_family.json"
+    },
+    "sm8650_family": {
+      "soc": "SM8650",
+      "hexagon": "v75",
+      "device_name": "Samsung Galaxy S24 (Family)",
+      "panel": "family",
+      "classification": "CANONICAL",
+      "device_type": "Canonical historical device (Commercial Family)",
+      "job_id": "jgzzzd4xg",
+      "job_url": "https://workbench.aihub.qualcomm.com/jobs/jgzzzd4xg/",
+      "submission_time_utc": "2026-10-15T22:49:20.226010+00:00",
+      "raw_json_name": "profiler_raw_sm8650_family.json"
+    },
+    "sm8550_family": {
+      "soc": "SM8550",
+      "hexagon": "v73",
+      "device_name": "Samsung Galaxy S23 (Family)",
+      "panel": "family",
+      "classification": "CANONICAL",
+      "device_type": "Canonical historical device (Commercial Family)",
+      "job_id": "j5m99xd9g",
+      "job_url": "https://workbench.aihub.qualcomm.com/jobs/j5m99xd9g/",
+      "submission_time_utc": "2026-10-15T22:49:26.262884+00:00",
+      "raw_json_name": "profiler_raw_sm8550_family.json"
+    },
+    "sm8450_family": {
+      "soc": "SM8450",
+      "hexagon": "v69",
+      "device_name": "Samsung Galaxy S22 (Family)",
+      "panel": "family",
+      "classification": "CANONICAL",
+      "device_type": "Canonical historical device (Commercial Family)",
+      "job_id": "jgn11v7qp",
+      "job_url": "https://workbench.aihub.qualcomm.com/jobs/jgn11v7qp/",
+      "submission_time_utc": "2026-10-15T22:49:27.166603+00:00",
+      "raw_json_name": "profiler_raw_sm8450_family.json"
+    },
+    "sm8850_individual": {
+      "soc": "SM8850",
+      "hexagon": "v81",
+      "device_name": "Samsung Galaxy S26",
+      "panel": "individual",
+      "classification": "PROXY",
+      "device_type": "Same-SoC physical unit proxy",
+      "job_id": "jprxx3n7p",
+      "job_url": "https://workbench.aihub.qualcomm.com/jobs/jprxx3n7p/",
+      "submission_time_utc": "2026-10-15T22:49:27.875995+00:00",
+      "raw_json_name": "profiler_raw_sm8850.json"
+    },
+    "sm8750_individual": {
+      "soc": "SM8750",
+      "hexagon": "v79",
+      "device_name": "Samsung Galaxy S25",
+      "panel": "individual",
+      "classification": "PROXY",
+      "device_type": "Same-SoC physical unit proxy",
+      "job_id": "jp2ooyvqg",
+      "job_url": "https://workbench.aihub.qualcomm.com/jobs/jp2ooyvqg/",
+      "submission_time_utc": "2026-10-15T22:49:28.353347+00:00",
+      "raw_json_name": "profiler_raw_sm8750.json"
+    },
+    "sm8650_individual": {
+      "soc": "SM8650",
+      "hexagon": "v75",
+      "device_name": "Samsung Galaxy S24",
+      "panel": "individual",
+      "classification": "CANONICAL",
+      "device_type": "Canonical historical physical unit",
+      "job_id": "jpy8837lg",
+      "job_url": "https://workbench.aihub.qualcomm.com/jobs/jpy8837lg/",
+      "submission_time_utc": "2026-10-15T22:49:28.822132+00:00",
+      "raw_json_name": "profiler_raw_sm8650.json"
+    },
+    "sm8550_individual": {
+      "soc": "SM8550",
+      "hexagon": "v73",
+      "device_name": "Samsung Galaxy S23",
+      "panel": "individual",
+      "classification": "CANONICAL",
+      "device_type": "Canonical historical physical unit",
+      "job_id": "jp0oo0vnp",
+      "job_url": "https://workbench.aihub.qualcomm.com/jobs/jp0oo0vnp/",
+      "submission_time_utc": "2026-10-15T22:49:29.292634+00:00",
+      "raw_json_name": "profiler_raw_sm8550.json"
+    },
+    "sm8450_individual": {
+      "soc": "SM8450",
+      "hexagon": "v69",
+      "device_name": "Samsung Galaxy S22 5G",
+      "panel": "individual",
+      "classification": "CANONICAL",
+      "device_type": "Canonical historical physical unit",
+      "job_id": "jp8jjy4o5",
+      "job_url": "https://workbench.aihub.qualcomm.com/jobs/jp8jjy4o5/",
+      "submission_time_utc": "2026-10-15T22:49:29.759775+00:00",
+      "raw_json_name": "profiler_raw_sm8450.json"
+    }
+  }
+}

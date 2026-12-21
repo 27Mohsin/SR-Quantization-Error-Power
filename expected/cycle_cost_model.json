@@ -1,0 +1,569 @@
+{
+  "recovered_clocks_ghz": {
+    "SM8450": {
+      "clock_ghz": 1.4976132926852408,
+      "n_operators": 248,
+      "sd_ghz": 0.00039231067428751644,
+      "min_ghz": 1.4958852459016394,
+      "max_ghz": 1.4990206611570247
+    },
+    "SM8550": {
+      "clock_ghz": 1.4975946625651364,
+      "n_operators": 248,
+      "sd_ghz": 0.00047325600931766315,
+      "min_ghz": 1.49575,
+      "max_ghz": 1.4991859903381641
+    },
+    "SM8650": {
+      "clock_ghz": 1.8432079219085065,
+      "n_operators": 248,
+      "sd_ghz": 0.0008326509357302491,
+      "min_ghz": 1.840676923076923,
+      "max_ghz": 1.8456336633663366
+    },
+    "SM8750": {
+      "clock_ghz": 1.8432073987209638,
+      "n_operators": 248,
+      "sd_ghz": 0.0011037593135540574,
+      "min_ghz": 1.840322033898305,
+      "max_ghz": 1.8462876712328766
+    },
+    "SM8850": {
+      "clock_ghz": 2.111955794886804,
+      "n_operators": 248,
+      "sd_ghz": 0.0019867787912801454,
+      "min_ghz": 2.105425806451613,
+      "max_ghz": 2.118198757763975
+    }
+  },
+  "profiler_accounting_identity": {
+    "n_accelerator_operators_with_cycles": 1240,
+    "max_relative_deviation": 0.0030919153000270178,
+    "mean_relative_deviation": 0.0003375119069056464,
+    "n_cpu_operators": 120,
+    "cpu_share_of_profiled_operator_time": 0.04942457690728977,
+    "reading": "accelerator operator time equals cycles divided by a single nominal clock per target to within integer rounding, so the per-operator table is a cycle budget at nominal clock and not an independent wall-clock measurement; the CPU operators carry no cycle count and are timed separately"
+  },
+  "per_cell": {
+    "B1|SM8450": {
+      "n_jobs": 2,
+      "operator_cycles": 186330068.0,
+      "operator_time_ms": 132.1205,
+      "clock_ghz": 1.4976132926852408,
+      "cycle_budget_ms": 124.41801158555937,
+      "latency_ms": 65.41909,
+      "overlap_factor": 2.019601617815228
+    },
+    "B1|SM8550": {
+      "n_jobs": 2,
+      "operator_cycles": 186111595.0,
+      "operator_time_ms": 131.1725,
+      "clock_ghz": 1.4975946625651364,
+      "cycle_budget_ms": 124.2736767512386,
+      "latency_ms": 59.940275,
+      "overlap_factor": 2.1883866899175892
+    },
+    "B1|SM8650": {
+      "n_jobs": 2,
+      "operator_cycles": 161623216.0,
+      "operator_time_ms": 93.7575,
+      "clock_ghz": 1.8432079219085065,
+      "cycle_budget_ms": 87.68582973137997,
+      "latency_ms": 44.423235,
+      "overlap_factor": 2.1105509312862964
+    },
+    "B1|SM8750": {
+      "n_jobs": 2,
+      "operator_cycles": 185484242.0,
+      "operator_time_ms": 107.187,
+      "clock_ghz": 1.8432073987209638,
+      "cycle_budget_ms": 100.63123776993896,
+      "latency_ms": 38.522205,
+      "overlap_factor": 2.7824731216709946
+    },
+    "B1|SM8850": {
+      "n_jobs": 2,
+      "operator_cycles": 173728788.5,
+      "operator_time_ms": 88.691,
+      "clock_ghz": 2.111955794886804,
+      "cycle_budget_ms": 82.25967083241505,
+      "latency_ms": 31.097855000000003,
+      "overlap_factor": 2.8519973483701686
+    },
+    "B2|SM8450": {
+      "n_jobs": 2,
+      "operator_cycles": 201796641.5,
+      "operator_time_ms": 143.377,
+      "clock_ghz": 1.4976132926852408,
+      "cycle_budget_ms": 134.74549303590643,
+      "latency_ms": 69.010575,
+      "overlap_factor": 2.0776091200515285
+    },
+    "B2|SM8550": {
+      "n_jobs": 2,
+      "operator_cycles": 197031611.0,
+      "operator_time_ms": 138.444,
+      "clock_ghz": 1.4975946625651364,
+      "cycle_budget_ms": 131.56538008924048,
+      "latency_ms": 62.402519999999996,
+      "overlap_factor": 2.218564250289892
+    },
+    "B2|SM8650": {
+      "n_jobs": 2,
+      "operator_cycles": 170513051.0,
+      "operator_time_ms": 98.7025,
+      "clock_ghz": 1.8432079219085065,
+      "cycle_budget_ms": 92.50885316478363,
+      "latency_ms": 45.11541,
+      "overlap_factor": 2.1877779676611606
+    },
+    "B2|SM8750": {
+      "n_jobs": 2,
+      "operator_cycles": 195728976.5,
+      "operator_time_ms": 113.237,
+      "clock_ghz": 1.8432073987209638,
+      "cycle_budget_ms": 106.18933964556567,
+      "latency_ms": 43.42325,
+      "overlap_factor": 2.607750456264789
+    },
+    "B2|SM8850": {
+      "n_jobs": 2,
+      "operator_cycles": 185829992.0,
+      "operator_time_ms": 93.239,
+      "clock_ghz": 2.111955794886804,
+      "cycle_budget_ms": 87.98952726657807,
+      "latency_ms": 31.40629,
+      "overlap_factor": 2.9688001989410404
+    },
+    "Baseline|SM8450": {
+      "n_jobs": 2,
+      "operator_cycles": 318073267.5,
+      "operator_time_ms": 220.9115,
+      "clock_ghz": 1.4976132926852408,
+      "cycle_budget_ms": 212.38678172366537,
+      "latency_ms": 125.26738499999999,
+      "overlap_factor": 1.7635196903008712
+    },
+    "Baseline|SM8550": {
+      "n_jobs": 2,
+      "operator_cycles": 300125319.5,
+      "operator_time_ms": 207.185,
+      "clock_ghz": 1.4975946625651364,
+      "cycle_budget_ms": 200.40490728374667,
+      "latency_ms": 100.311635,
+      "overlap_factor": 2.065413448798836
+    },
+    "Baseline|SM8650": {
+      "n_jobs": 2,
+      "operator_cycles": 242390119.0,
+      "operator_time_ms": 137.638,
+      "clock_ghz": 1.8432079219085065,
+      "cycle_budget_ms": 131.50449068655413,
+      "latency_ms": 65.12078500000001,
+      "overlap_factor": 2.113580172597735
+    },
+    "Baseline|SM8750": {
+      "n_jobs": 2,
+      "operator_cycles": 266130994.0,
+      "operator_time_ms": 151.283,
+      "clock_ghz": 1.8432073987209638,
+      "cycle_budget_ms": 144.38472533512686,
+      "latency_ms": 56.99948499999999,
+      "overlap_factor": 2.654111699430267
+    },
+    "Baseline|SM8850": {
+      "n_jobs": 2,
+      "operator_cycles": 258726103.5,
+      "operator_time_ms": 128.64,
+      "clock_ghz": 2.111955794886804,
+      "cycle_budget_ms": 122.50545400921476,
+      "latency_ms": 43.39742,
+      "overlap_factor": 2.9642315142236564
+    },
+    "GlobalSkip|SM8450": {
+      "n_jobs": 2,
+      "operator_cycles": 300739288.5,
+      "operator_time_ms": 212.4055,
+      "clock_ghz": 1.4976132926852408,
+      "cycle_budget_ms": 200.81237924963287,
+      "latency_ms": 104.00518,
+      "overlap_factor": 2.0422588567223285
+    },
+    "GlobalSkip|SM8550": {
+      "n_jobs": 2,
+      "operator_cycles": 284383641.0,
+      "operator_time_ms": 196.7175,
+      "clock_ghz": 1.4975946625651364,
+      "cycle_budget_ms": 189.89359945560773,
+      "latency_ms": 88.53178000000003,
+      "overlap_factor": 2.221998699224165
+    },
+    "GlobalSkip|SM8650": {
+      "n_jobs": 2,
+      "operator_cycles": 249086702.5,
+      "operator_time_ms": 141.1755,
+      "clock_ghz": 1.8432079219085065,
+      "cycle_budget_ms": 135.13760414076836,
+      "latency_ms": 65.961355,
+      "overlap_factor": 2.1402759236828897
+    },
+    "GlobalSkip|SM8750": {
+      "n_jobs": 2,
+      "operator_cycles": 273237965.5,
+      "operator_time_ms": 155.1575,
+      "clock_ghz": 1.8432073987209638,
+      "cycle_budget_ms": 148.24048866644358,
+      "latency_ms": 58.961075,
+      "overlap_factor": 2.6315242725815295
+    },
+    "GlobalSkip|SM8850": {
+      "n_jobs": 2,
+      "operator_cycles": 264771548.5,
+      "operator_time_ms": 131.36,
+      "clock_ghz": 2.111955794886804,
+      "cycle_budget_ms": 125.36794053219808,
+      "latency_ms": 45.244254999999995,
+      "overlap_factor": 2.903352038838965
+    }
+  },
+  "overlap_factor": {
+    "min": 1.7635196903008712,
+    "max": 2.9688001989410404,
+    "mean": 2.3756889009334965,
+    "definition": "profiled operator time divided by measured mean latency"
+  },
+  "cycle_versus_latency_spread": {
+    "B1": {
+      "cycle_max_over_min": 1.1528669742594406,
+      "latency_max_over_min": 2.1036528082081545
+    },
+    "B2": {
+      "cycle_max_over_min": 1.1834674256107234,
+      "latency_max_over_min": 2.197348843177593
+    },
+    "Baseline": {
+      "cycle_max_over_min": 1.312236937760652,
+      "latency_max_over_min": 2.886516871279445
+    },
+    "GlobalSkip": {
+      "cycle_max_over_min": 1.2073678983325093,
+      "latency_max_over_min": 2.2987488687790307
+    }
+  },
+  "generational_decomposition": [
+    {
+      "model": "B1",
+      "from": "SM8450",
+      "to": "SM8850",
+      "total_speedup": 2.1036528082081545,
+      "clock_factor": 1.4102143759020986,
+      "cycle_count_factor": 1.0725342046577386,
+      "overlap_factor_ratio": 1.4121583797577923,
+      "product_check": 2.1358940034089535
+    },
+    {
+      "model": "B2",
+      "from": "SM8450",
+      "to": "SM8850",
+      "total_speedup": 2.197348843177593,
+      "clock_factor": 1.4102143759020986,
+      "cycle_count_factor": 1.0859207350124624,
+      "overlap_factor_ratio": 1.4289503113402817,
+      "product_check": 2.1882674018922064
+    },
+    {
+      "model": "Baseline",
+      "from": "SM8450",
+      "to": "SM8850",
+      "total_speedup": 2.886516871279445,
+      "clock_factor": 1.4102143759020986,
+      "cycle_count_factor": 1.2293822045675418,
+      "overlap_factor_ratio": 1.6808610249868736,
+      "product_check": 2.91409608256993
+    },
+    {
+      "model": "GlobalSkip",
+      "from": "SM8450",
+      "to": "SM8850",
+      "total_speedup": 2.2987488687790307,
+      "clock_factor": 1.4102143759020986,
+      "cycle_count_factor": 1.1358444296744368,
+      "overlap_factor_ratio": 1.4216376289823642,
+      "product_check": 2.2771566119285116
+    }
+  ],
+  "ordering_attribution": [
+    {
+      "contrast": "B1 vs B2",
+      "latency_ordering_constant": true,
+      "cycle_ordering_constant": true,
+      "orderings_agree_on_every_target": true,
+      "latency_winner_by_target": {
+        "SM8450": "B1",
+        "SM8550": "B1",
+        "SM8650": "B1",
+        "SM8750": "B1",
+        "SM8850": "B1"
+      },
+      "cycle_winner_by_target": {
+        "SM8450": "B1",
+        "SM8550": "B1",
+        "SM8650": "B1",
+        "SM8750": "B1",
+        "SM8850": "B1"
+      },
+      "per_target": [
+        {
+          "soc": "SM8450",
+          "latency_ratio": 0.9479574688372034,
+          "cycle_ratio": 0.9233556446478323,
+          "overlap_ratio": 0.9720796844428264,
+          "latency_winner": "B1",
+          "cycle_winner": "B1"
+        },
+        {
+          "soc": "SM8550",
+          "latency_ratio": 0.9605425389872077,
+          "cycle_ratio": 0.9445773399274495,
+          "overlap_ratio": 0.9863977072702043,
+          "latency_winner": "B1",
+          "cycle_winner": "B1"
+        },
+        {
+          "soc": "SM8650",
+          "latency_ratio": 0.9846576812667778,
+          "cycle_ratio": 0.9478641960374048,
+          "overlap_ratio": 0.9647006974581503,
+          "latency_winner": "B1",
+          "cycle_winner": "B1"
+        },
+        {
+          "soc": "SM8750",
+          "latency_ratio": 0.8871331602309822,
+          "cycle_ratio": 0.947658570114681,
+          "overlap_ratio": 1.0670012979909396,
+          "latency_winner": "B1",
+          "cycle_winner": "B1"
+        },
+        {
+          "soc": "SM8850",
+          "latency_ratio": 0.99017919658769,
+          "cycle_ratio": 0.9348802452727868,
+          "overlap_ratio": 0.9606565471760158,
+          "latency_winner": "B1",
+          "cycle_winner": "B1"
+        }
+      ]
+    },
+    {
+      "contrast": "GlobalSkip vs Baseline",
+      "latency_ordering_constant": false,
+      "cycle_ordering_constant": false,
+      "orderings_agree_on_every_target": true,
+      "latency_winner_by_target": {
+        "SM8450": "GlobalSkip",
+        "SM8550": "GlobalSkip",
+        "SM8650": "Baseline",
+        "SM8750": "Baseline",
+        "SM8850": "Baseline"
+      },
+      "cycle_winner_by_target": {
+        "SM8450": "GlobalSkip",
+        "SM8550": "GlobalSkip",
+        "SM8650": "Baseline",
+        "SM8750": "Baseline",
+        "SM8850": "Baseline"
+      },
+      "per_target": [
+        {
+          "soc": "SM8450",
+          "latency_ratio": 0.8302654358115642,
+          "cycle_ratio": 0.9455031881923243,
+          "overlap_ratio": 1.1580584373140184,
+          "latency_winner": "GlobalSkip",
+          "cycle_winner": "GlobalSkip"
+        },
+        {
+          "soc": "SM8550",
+          "latency_ratio": 0.882567411048579,
+          "cycle_ratio": 0.9475496485060801,
+          "overlap_ratio": 1.0758130293556445,
+          "latency_winner": "GlobalSkip",
+          "cycle_winner": "GlobalSkip"
+        },
+        {
+          "soc": "SM8650",
+          "latency_ratio": 1.0129078603705404,
+          "cycle_ratio": 1.0276272957314734,
+          "overlap_ratio": 1.0126305836093947,
+          "latency_winner": "Baseline",
+          "cycle_winner": "Baseline"
+        },
+        {
+          "soc": "SM8750",
+          "latency_ratio": 1.034414170584173,
+          "cycle_ratio": 1.026704786966677,
+          "overlap_ratio": 0.9914896472316572,
+          "latency_winner": "Baseline",
+          "cycle_winner": "Baseline"
+        },
+        {
+          "soc": "SM8850",
+          "latency_ratio": 1.042556331689764,
+          "cycle_ratio": 1.0233661966002592,
+          "overlap_ratio": 0.9794619701286604,
+          "latency_winner": "Baseline",
+          "cycle_winner": "Baseline"
+        }
+      ]
+    }
+  ],
+  "kendall_w_over_targets": {
+    "latency": 0.904,
+    "operator_cycles": 0.904
+  },
+  "operator_class_shares": {
+    "time": {
+      "Bilinear resize": {
+        "mean": 0.6252817251401337,
+        "min": 0.4614582587527744,
+        "max": 0.7839196917536642,
+        "cross_device_cv_percent": 2.8623001157026526,
+        "per_model": {
+          "B1": 0.7644400986126477,
+          "B2": 0.7212813747282161,
+          "Baseline": 0.5079566189149092,
+          "GlobalSkip": 0.5074488083047617
+        }
+      },
+      "Element-wise": {
+        "mean": 0.20195977366753137,
+        "min": 0.0756714900127814,
+        "max": 0.33915002481958073,
+        "cross_device_cv_percent": 6.603404994257119,
+        "per_model": {
+          "B1": 0.0816355452831715,
+          "B2": 0.1257847276439355,
+          "Baseline": 0.2855161149870764,
+          "GlobalSkip": 0.314902706755942
+        }
+      },
+      "Layout": {
+        "mean": 0.09743255534750357,
+        "min": 0.06417648648277315,
+        "max": 0.14920724801812005,
+        "cross_device_cv_percent": 13.113992626734344,
+        "per_model": {
+          "B1": 0.11790651109608814,
+          "B2": 0.11101764808787525,
+          "Baseline": 0.07910029989777406,
+          "GlobalSkip": 0.08170576230827685
+        }
+      },
+      "Convolution": {
+        "mean": 0.07532594584483138,
+        "min": 0.028258702957285612,
+        "max": 0.2282478341805685,
+        "cross_device_cv_percent": 34.041630487884255,
+        "per_model": {
+          "B1": 0.03601784500809256,
+          "B2": 0.04191624953997326,
+          "Baseline": 0.12742696620024035,
+          "GlobalSkip": 0.09594272263101931
+        }
+      }
+    },
+    "cycles": {
+      "Bilinear resize": {
+        "mean": 0.6604819764394702,
+        "min": 0.48165180214418446,
+        "max": 0.8319629569381997,
+        "cross_device_cv_percent": 2.7986743416369233,
+        "per_model": {
+          "B1": 0.8147759835877894,
+          "B2": 0.7658978650708819,
+          "Baseline": 0.5302426993632928,
+          "GlobalSkip": 0.5310113577359162
+        }
+      },
+      "Element-wise": {
+        "mean": 0.21205335574518855,
+        "min": 0.080317595819637,
+        "max": 0.35445419232633557,
+        "cross_device_cv_percent": 6.693760739562099,
+        "per_model": {
+          "B1": 0.08702727659036484,
+          "B2": 0.13355157647287363,
+          "Baseline": 0.2981254306040539,
+          "GlobalSkip": 0.32950913931346193
+        }
+      },
+      "Layout": {
+        "mean": 0.04844403466841487,
+        "min": 0.029798061129986477,
+        "max": 0.08218753574923171,
+        "cross_device_cv_percent": 21.220036101726148,
+        "per_model": {
+          "B1": 0.05980394359336586,
+          "B2": 0.05604806203117644,
+          "Baseline": 0.03893821816965416,
+          "GlobalSkip": 0.038985914879463054
+        }
+      },
+      "Convolution": {
+        "mean": 0.07902063314692646,
+        "min": 0.030122206583605753,
+        "max": 0.23824267884602182,
+        "cross_device_cv_percent": 33.804530448240236,
+        "per_model": {
+          "B1": 0.038392796228480006,
+          "B2": 0.04450249642506804,
+          "Baseline": 0.13269365186299906,
+          "GlobalSkip": 0.10049358807115871
+        }
+      }
+    }
+  },
+  "sources": [
+    "multiseed_evidence/aihub_multiseed_v1/SM8450/TitanV12NoKD_FreshSkipControl/seed_0123/profiler_raw_sm8450.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8450/TitanV12NoKD_FreshSkipControl/seed_2026/profiler_raw_sm8450.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8450/TitanV12_DepthB1_FreshControl/seed_0123/profiler_raw_sm8450.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8450/TitanV12_DepthB1_FreshControl/seed_2026/profiler_raw_sm8450.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8450/TitanV12_DepthB2_FreshControl/seed_0123/profiler_raw_sm8450.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8450/TitanV12_DepthB2_FreshControl/seed_2026/profiler_raw_sm8450.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8450/TitanV12_GlobalSkip_FreshControl/seed_0123/profiler_raw_sm8450.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8450/TitanV12_GlobalSkip_FreshControl/seed_2026/profiler_raw_sm8450.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8550/TitanV12NoKD_FreshSkipControl/seed_0123/profiler_raw_sm8550.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8550/TitanV12NoKD_FreshSkipControl/seed_2026/profiler_raw_sm8550.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8550/TitanV12_DepthB1_FreshControl/seed_0123/profiler_raw_sm8550.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8550/TitanV12_DepthB1_FreshControl/seed_2026/profiler_raw_sm8550.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8550/TitanV12_DepthB2_FreshControl/seed_0123/profiler_raw_sm8550.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8550/TitanV12_DepthB2_FreshControl/seed_2026/profiler_raw_sm8550.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8550/TitanV12_GlobalSkip_FreshControl/seed_0123/profiler_raw_sm8550.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8550/TitanV12_GlobalSkip_FreshControl/seed_2026/profiler_raw_sm8550.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8650/TitanV12NoKD_FreshSkipControl/seed_0123/profiler_raw_sm8650.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8650/TitanV12NoKD_FreshSkipControl/seed_2026/profiler_raw_sm8650.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8650/TitanV12_DepthB1_FreshControl/seed_0123/profiler_raw_sm8650.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8650/TitanV12_DepthB1_FreshControl/seed_2026/profiler_raw_sm8650.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8650/TitanV12_DepthB2_FreshControl/seed_0123/profiler_raw_sm8650.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8650/TitanV12_DepthB2_FreshControl/seed_2026/profiler_raw_sm8650.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8650/TitanV12_GlobalSkip_FreshControl/seed_0123/profiler_raw_sm8650.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8650/TitanV12_GlobalSkip_FreshControl/seed_2026/profiler_raw_sm8650.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8750/TitanV12NoKD_FreshSkipControl/seed_0123/profiler_raw_sm8750.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8750/TitanV12NoKD_FreshSkipControl/seed_2026/profiler_raw_sm8750.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8750/TitanV12_DepthB1_FreshControl/seed_0123/profiler_raw_sm8750.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8750/TitanV12_DepthB1_FreshControl/seed_2026/profiler_raw_sm8750.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8750/TitanV12_DepthB2_FreshControl/seed_0123/profiler_raw_sm8750.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8750/TitanV12_DepthB2_FreshControl/seed_2026/profiler_raw_sm8750.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8750/TitanV12_GlobalSkip_FreshControl/seed_0123/profiler_raw_sm8750.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8750/TitanV12_GlobalSkip_FreshControl/seed_2026/profiler_raw_sm8750.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8850/TitanV12NoKD_FreshSkipControl/seed_0123/profiler_raw_sm8850.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8850/TitanV12NoKD_FreshSkipControl/seed_2026/profiler_raw_sm8850.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8850/TitanV12_DepthB1_FreshControl/seed_0123/profiler_raw_sm8850.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8850/TitanV12_DepthB1_FreshControl/seed_2026/profiler_raw_sm8850.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8850/TitanV12_DepthB2_FreshControl/seed_0123/profiler_raw_sm8850.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8850/TitanV12_DepthB2_FreshControl/seed_2026/profiler_raw_sm8850.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8850/TitanV12_GlobalSkip_FreshControl/seed_0123/profiler_raw_sm8850.json",
+    "multiseed_evidence/aihub_multiseed_v1/SM8850/TitanV12_GlobalSkip_FreshControl/seed_2026/profiler_raw_sm8850.json"
+  ]
+}

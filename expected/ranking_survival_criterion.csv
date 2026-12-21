@@ -1,0 +1,7 @@
+contrast,fp32_margin_db,int8_margin_db,fp32_head_error_power,eps_gap,survival_ratio,critical_fp32_margin_db,predicted_survives,measured_survives
+GlobalSkip - Baseline,+0.0056,+0.0127,1.630345e-06,-2.127320e-06,-1.3048,0.0000,1,1
+B1 - B2,+0.0127,+0.0165,3.731803e-06,-1.133995e-06,-0.3039,0.0000,1,1
+GlobalSkip - B2,+0.0366,+0.0112,1.069096e-05,+7.391193e-06,+0.6913,0.0253,1,1
+Baseline - B2,+0.0310,-0.0015,9.060618e-06,+9.518512e-06,+1.0505,0.0325,0,0
+GlobalSkip - B1,+0.0238,-0.0053,6.959160e-06,+8.525187e-06,+1.2250,0.0292,0,0
+Baseline - B1,+0.0182,-0.0181,5.328815e-06,+1.065251e-05,+1.9990,0.0364,0,0

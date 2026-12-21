@@ -1,0 +1,512 @@
+{
+  "execution_summary": {
+    "estimated_inference_time": 93620,
+    "estimated_inference_peak_memory": 213241856,
+    "first_load_time": 16566493,
+    "first_load_peak_memory": 858787840,
+    "warm_load_time": 389378,
+    "warm_load_peak_memory": 402591744,
+    "compile_time": 0,
+    "compile_peak_memory": 0,
+    "compile_memory_increase_range": [
+      0,
+      0
+    ],
+    "compile_memory_peak_range": [
+      0,
+      0
+    ],
+    "first_load_memory_increase_range": [
+      557768928,
+      559124208
+    ],
+    "first_load_memory_peak_range": [
+      772861952,
+      774217232
+    ],
+    "warm_load_memory_increase_range": [
+      0,
+      108177912
+    ],
+    "warm_load_memory_peak_range": [
+      7245824,
+      375173112
+    ],
+    "inference_memory_increase_range": [
+      70967296,
+      73747208
+    ],
+    "inference_memory_peak_range": [
+      74727424,
+      77507336
+    ],
+    "all_compile_times": [],
+    "all_first_load_times": [
+      16566493
+    ],
+    "all_warm_load_times": [
+      389378
+    ],
+    "all_inference_times": [
+      125830,
+      106973,
+      102657,
+      106309,
+      103495,
+      96734,
+      98499,
+      102912,
+      104324,
+      103330,
+      102092,
+      104216,
+      104196,
+      100482,
+      101012,
+      103069,
+      101751,
+      103712,
+      102224,
+      100339,
+      102890,
+      101939,
+      103725,
+      99536,
+      98815,
+      100407,
+      102762,
+      102794,
+      101577,
+      106507,
+      96865,
+      104028,
+      102442,
+      96421,
+      101144,
+      97885,
+      96906,
+      99380,
+      98413,
+      94889,
+      98200,
+      93620,
+      98221,
+      94348,
+      96741,
+      94054,
+      98380,
+      93736,
+      98979,
+      94408,
+      97542,
+      94078,
+      98119,
+      93795,
+      97872,
+      94699,
+      97577,
+      93721,
+      97940,
+      93808,
+      98060,
+      95903,
+      93965,
+      98243,
+      95969,
+      94113,
+      97390,
+      93775,
+      98214,
+      94507,
+      97435,
+      94549,
+      93985,
+      99045,
+      94286,
+      94002,
+      95714,
+      98159,
+      96328,
+      100077,
+      97231,
+      95036,
+      95275,
+      97454,
+      96052,
+      97153,
+      95016,
+      99401,
+      93831,
+      99207,
+      93836,
+      98816,
+      97452,
+      95986,
+      105604,
+      101426,
+      98399,
+      104950,
+      102259,
+      103935
+    ]
+  },
+  "execution_detail": [
+    {
+      "name": "model_2/tf.compat.v1.image.resize_bilinear/ResizeBilinear",
+      "type": "RESIZE_BILINEAR",
+      "compute_unit": "NPU",
+      "execution_time": 102416,
+      "execution_cycles": 153377685
+    },
+    {
+      "name": "model_2/tf.nn.convolution/convolution1",
+      "type": "CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 2162,
+      "execution_cycles": 3238147
+    },
+    {
+      "name": "model_2/tf.nn.convolution_1/convolution1",
+      "type": "CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 564,
+      "execution_cycles": 844383
+    },
+    {
+      "name": "model_2/tf.compat.v1.nn.depthwise_conv2d/depthwise",
+      "type": "DEPTHWISE_CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 826,
+      "execution_cycles": 1237586
+    },
+    {
+      "name": "model_2/tf.nn.convolution_2/convolution",
+      "type": "CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 1824,
+      "execution_cycles": 2732183
+    },
+    {
+      "name": "model_2/tf.math.multiply_2/Mul",
+      "type": "MUL",
+      "compute_unit": "NPU",
+      "execution_time": 2098,
+      "execution_cycles": 3142023
+    },
+    {
+      "name": "model_2/tf.math.add/Add",
+      "type": "ADD",
+      "compute_unit": "NPU",
+      "execution_time": 2958,
+      "execution_cycles": 4430241
+    },
+    {
+      "name": "model_2/tf.nn.convolution_3/convolution1",
+      "type": "CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 570,
+      "execution_cycles": 852960
+    },
+    {
+      "name": "model_2/tf.compat.v1.nn.depthwise_conv2d_1/depthwise",
+      "type": "DEPTHWISE_CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 850,
+      "execution_cycles": 1272719
+    },
+    {
+      "name": "model_2/tf.nn.convolution_4/convolution",
+      "type": "CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 417,
+      "execution_cycles": 625213
+    },
+    {
+      "name": "model_2/tf.math.multiply_7/Mul",
+      "type": "MUL",
+      "compute_unit": "NPU",
+      "execution_time": 2009,
+      "execution_cycles": 3008914
+    },
+    {
+      "name": "model_2/tf.math.add_1/Add",
+      "type": "ADD",
+      "compute_unit": "NPU",
+      "execution_time": 4950,
+      "execution_cycles": 7413453
+    },
+    {
+      "name": "model_2/tf.nn.convolution_5/convolution1",
+      "type": "CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 4501,
+      "execution_cycles": 6740636
+    },
+    {
+      "name": "model_2/tf.compat.v1.nn.depthwise_conv2d_2/depthwise",
+      "type": "DEPTHWISE_CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 822,
+      "execution_cycles": 1231060
+    },
+    {
+      "name": "model_2/tf.nn.convolution_6/convolution",
+      "type": "CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 1434,
+      "execution_cycles": 2147152
+    },
+    {
+      "name": "model_2/tf.math.multiply_12/Mul",
+      "type": "MUL",
+      "compute_unit": "NPU",
+      "execution_time": 2134,
+      "execution_cycles": 3196162
+    },
+    {
+      "name": "model_2/tf.math.add_2/Add",
+      "type": "ADD",
+      "compute_unit": "NPU",
+      "execution_time": 2997,
+      "execution_cycles": 4488188
+    },
+    {
+      "name": "model_2/tf.nn.convolution_7/convolution1",
+      "type": "CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 571,
+      "execution_cycles": 854632
+    },
+    {
+      "name": "model_2/tf.compat.v1.nn.depthwise_conv2d_3/depthwise",
+      "type": "DEPTHWISE_CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 870,
+      "execution_cycles": 1302518
+    },
+    {
+      "name": "model_2/tf.nn.convolution_8/convolution",
+      "type": "CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 399,
+      "execution_cycles": 597337
+    },
+    {
+      "name": "model_2/tf.math.multiply_17/Mul",
+      "type": "MUL",
+      "compute_unit": "NPU",
+      "execution_time": 2071,
+      "execution_cycles": 3101942
+    },
+    {
+      "name": "model_2/tf.math.add_3/Add",
+      "type": "ADD",
+      "compute_unit": "NPU",
+      "execution_time": 4861,
+      "execution_cycles": 7279337
+    },
+    {
+      "name": "model_2/tf.nn.convolution_9/convolution1",
+      "type": "CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 4584,
+      "execution_cycles": 6865047
+    },
+    {
+      "name": "model_2/tf.compat.v1.nn.depthwise_conv2d_4/depthwise",
+      "type": "DEPTHWISE_CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 822,
+      "execution_cycles": 1230760
+    },
+    {
+      "name": "model_2/tf.nn.convolution_10/convolution",
+      "type": "CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 1431,
+      "execution_cycles": 2142329
+    },
+    {
+      "name": "model_2/tf.math.multiply_22/Mul",
+      "type": "MUL",
+      "compute_unit": "NPU",
+      "execution_time": 2244,
+      "execution_cycles": 3360531
+    },
+    {
+      "name": "model_2/tf.math.add_4/Add",
+      "type": "ADD",
+      "compute_unit": "NPU",
+      "execution_time": 3043,
+      "execution_cycles": 4557132
+    },
+    {
+      "name": "model_2/tf.nn.convolution_11/convolution1",
+      "type": "CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 571,
+      "execution_cycles": 855435
+    },
+    {
+      "name": "model_2/tf.compat.v1.nn.depthwise_conv2d_5/depthwise",
+      "type": "DEPTHWISE_CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 865,
+      "execution_cycles": 1295321
+    },
+    {
+      "name": "model_2/tf.nn.convolution_12/convolution",
+      "type": "CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 406,
+      "execution_cycles": 608388
+    },
+    {
+      "name": "model_2/tf.math.multiply_27/Mul",
+      "type": "MUL",
+      "compute_unit": "NPU",
+      "execution_time": 2112,
+      "execution_cycles": 3162667
+    },
+    {
+      "name": "model_2/tf.math.add_5/Add",
+      "type": "ADD",
+      "compute_unit": "NPU",
+      "execution_time": 5339,
+      "execution_cycles": 7995515
+    },
+    {
+      "name": "model_2/tf.nn.convolution_13/convolution1",
+      "type": "CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 4370,
+      "execution_cycles": 6544535
+    },
+    {
+      "name": "model_2/tf.compat.v1.nn.depthwise_conv2d_6/depthwise",
+      "type": "DEPTHWISE_CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 822,
+      "execution_cycles": 1231427
+    },
+    {
+      "name": "model_2/tf.nn.convolution_14/convolution",
+      "type": "CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 1970,
+      "execution_cycles": 2950332
+    },
+    {
+      "name": "model_2/tf.math.multiply_32/Mul",
+      "type": "MUL",
+      "compute_unit": "NPU",
+      "execution_time": 2551,
+      "execution_cycles": 3819740
+    },
+    {
+      "name": "model_2/tf.math.add_6/Add",
+      "type": "ADD",
+      "compute_unit": "NPU",
+      "execution_time": 4188,
+      "execution_cycles": 6272042
+    },
+    {
+      "name": "model_2/tf.nn.convolution_15/convolution1",
+      "type": "CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 582,
+      "execution_cycles": 871093
+    },
+    {
+      "name": "model_2/tf.compat.v1.nn.depthwise_conv2d_7/depthwise",
+      "type": "DEPTHWISE_CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 862,
+      "execution_cycles": 1290751
+    },
+    {
+      "name": "model_2/tf.nn.convolution_16/convolution",
+      "type": "CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 3194,
+      "execution_cycles": 4784022
+    },
+    {
+      "name": "model_2/tf.math.multiply_37/Mul",
+      "type": "MUL",
+      "compute_unit": "NPU",
+      "execution_time": 2534,
+      "execution_cycles": 3795246
+    },
+    {
+      "name": "model_2/tf.math.add_7/Add",
+      "type": "ADD",
+      "compute_unit": "NPU",
+      "execution_time": 3191,
+      "execution_cycles": 4778770
+    },
+    {
+      "name": "model_2/tf.nn.convolution_17/convolution2",
+      "type": "CONV_2D",
+      "compute_unit": "NPU",
+      "execution_time": 240,
+      "execution_cycles": 359810
+    },
+    {
+      "name": "model_2/tf.compat.v1.transpose_2/transpose",
+      "type": "TRANSPOSE",
+      "compute_unit": "NPU",
+      "execution_time": 3646,
+      "execution_cycles": 5460055
+    },
+    {
+      "name": "model_2/tf.reshape/Reshape",
+      "type": "RESHAPE",
+      "compute_unit": "CPU",
+      "execution_time": 1097,
+      "execution_cycles": 0
+    },
+    {
+      "name": "model_2/tf.compat.v1.transpose_3/transpose",
+      "type": "TRANSPOSE",
+      "compute_unit": "CPU",
+      "execution_time": 4896,
+      "execution_cycles": 0
+    },
+    {
+      "name": "model_2/tf.reshape_1/Reshape",
+      "type": "RESHAPE",
+      "compute_unit": "CPU",
+      "execution_time": 995,
+      "execution_cycles": 0
+    },
+    {
+      "name": "model_2/tf.compat.v1.transpose_6/transpose",
+      "type": "TRANSPOSE",
+      "compute_unit": "NPU",
+      "execution_time": 3004,
+      "execution_cycles": 4499460
+    },
+    {
+      "name": "model_2/tf.math.add_8/Add",
+      "type": "ADD",
+      "compute_unit": "NPU",
+      "execution_time": 1597,
+      "execution_cycles": 2391834
+    },
+    {
+      "name": "model_2/output/clip_by_value/Minimum",
+      "type": "MINIMUM",
+      "compute_unit": "NPU",
+      "execution_time": 0,
+      "execution_cycles": 0
+    },
+    {
+      "name": "PartitionedCall:0",
+      "type": "RELU",
+      "compute_unit": "NPU",
+      "execution_time": 4335,
+      "execution_cycles": 6492300
+    }
+  ]
+}

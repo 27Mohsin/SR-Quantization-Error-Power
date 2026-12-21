@@ -1,0 +1,599 @@
+{
+  "model_id": "TitanV12_DepthB2_FreshControl",
+  "blocks": 2,
+  "parameters": 38528,
+  "training": {
+    "model_id": "TitanV12_DepthB2_FreshControl",
+    "blocks": 2,
+    "parameters": 38528,
+    "seed": 42,
+    "epochs_trained": 100,
+    "best_epoch": 99,
+    "best_validation_metric_y_psnr_div48": 0.5309328508772407,
+    "duration_seconds": 2168.77,
+    "nan_inf_status": "None (Clean Run)",
+    "warning_status": "None",
+    "checkpoint_path": "RESEARCH_HOME/work/thesis/nn-dataset/out/ckpt/TitanV12_DepthB2_FreshControl/best_model.pth",
+    "checkpoint_sha256": "85396ccfd5385b18b2843d48f066d195b55a82550326f49eb408a63d1a201674"
+  },
+  "fp32_eval": {
+    "mean_rgb_psnr_db": 28.9459,
+    "mean_rgb_ssim": 0.811693,
+    "csv_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/eval_div2k_100_fp32.csv",
+    "csv_sha256": "4b8d3bc1d28d40e576e6e410649e8c37cc4f56f0b34bac2c511172189e7aa75b"
+  },
+  "int8_export": {
+    "model_id": "TitanV12_DepthB2_FreshControl",
+    "onnx_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/model_720p.onnx",
+    "onnx_sha256": "4949f094d4e2d74b7825d54c1583d4da410ff777b360ccc7d9335524a060974d",
+    "fp32_tflite_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/model_fp32.tflite",
+    "fp32_tflite_sha256": "aaa0c3c941b9a06cefbe9a8c5e3a871b4012ee0b14a645014164bdab61c3068c",
+    "int8_tflite_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/model_int8.tflite",
+    "int8_tflite_sha256": "0272c312a722cec4e2177df0aff933c15d7bc6285904e5f0f4ab33a88d5c50d8",
+    "int8_tflite_size_bytes": 64960,
+    "io_metadata": {
+      "in_shape": [
+        1,
+        720,
+        1280,
+        3
+      ],
+      "out_shape": [
+        1,
+        2160,
+        3840,
+        3
+      ],
+      "in_scale": 0.003921568859368563,
+      "in_zp": -128,
+      "out_scale": 0.003921568859368563,
+      "out_zp": -128
+    },
+    "graph_audit": {
+      "total_operators": 21,
+      "operator_counts": {
+        "RESIZE_BILINEAR": 1,
+        "CONV_2D": 6,
+        "DEPTHWISE_CONV_2D": 2,
+        "MUL": 2,
+        "ADD": 3,
+        "TRANSPOSE": 3,
+        "RESHAPE": 2,
+        "MINIMUM": 1,
+        "RELU": 1
+      },
+      "total_tensors": 46,
+      "tensor_type_counts": {
+        "INT8": 32,
+        "INT32": 14
+      }
+    }
+  },
+  "int8_eval": {
+    "int8_mean_psnr_db": 28.9183,
+    "int8_mean_ssim": 0.808928,
+    "fp32_mean_psnr_db": 28.9459,
+    "fp32_mean_ssim": 0.811693,
+    "ptq_psnr_loss_db": -0.0277,
+    "ptq_ssim_loss": -0.002765,
+    "csv_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/eval_div2k_100_int8.csv",
+    "csv_sha256": "4a498428f012709b07b1b7c48ffb1c9dbc9d27acfde0ddffdfcf6c5095d651e7"
+  },
+  "aihub_jobs": {
+    "SM8650": {
+      "device_name": "Samsung Galaxy S24 (Family)",
+      "classification": "CANONICAL",
+      "job_id": "jp3od8qlp",
+      "job_url": "https://workbench.aihub.qualcomm.com/jobs/jp3od8qlp/",
+      "profile": {
+        "status": "SUCCESS",
+        "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/profiler_raw_sm8650.json",
+        "raw_json_sha256": "cae4b23e743cedb70ff7ed9b1058c105a04f52dfa1b896afc6d1bb3ebb344d01",
+        "latency": {
+          "mean_ms": 45.955,
+          "median_ms": 45.686,
+          "std_ms": 2.204,
+          "min_ms": 42.414,
+          "max_ms": 54.303,
+          "sample_count": 100
+        },
+        "peak_memory_mb": 234.95,
+        "operator_counts": {
+          "total": 21,
+          "npu": 18,
+          "cpu": 3,
+          "gpu": 0,
+          "npu_percentage": 85.71
+        },
+        "cpu_fallback_operators": [
+          {
+            "index": 14,
+            "name": "model_4/tf.reshape_2/Reshape",
+            "type": "RESHAPE",
+            "compute_unit": "CPU",
+            "time_us": 1098
+          },
+          {
+            "index": 15,
+            "name": "model_4/tf.compat.v1.transpose_5/transpose",
+            "type": "TRANSPOSE",
+            "compute_unit": "CPU",
+            "time_us": 3936
+          },
+          {
+            "index": 16,
+            "name": "model_4/tf.reshape_5/Reshape",
+            "type": "RESHAPE",
+            "compute_unit": "CPU",
+            "time_us": 1007
+          }
+        ],
+        "partitions": [
+          {
+            "partition_index": 0,
+            "backend": "NPU",
+            "start_index": 0,
+            "end_index": 13,
+            "count": 14,
+            "total_time_us": 85943,
+            "operators": [
+              "RESIZE_BILINEAR",
+              "CONV_2D",
+              "CONV_2D",
+              "DEPTHWISE_CONV_2D",
+              "CONV_2D",
+              "MUL",
+              "ADD",
+              "CONV_2D",
+              "DEPTHWISE_CONV_2D",
+              "CONV_2D",
+              "MUL",
+              "ADD",
+              "CONV_2D",
+              "TRANSPOSE"
+            ]
+          },
+          {
+            "partition_index": 1,
+            "backend": "CPU",
+            "start_index": 14,
+            "end_index": 16,
+            "count": 3,
+            "total_time_us": 6041,
+            "operators": [
+              "RESHAPE",
+              "TRANSPOSE",
+              "RESHAPE"
+            ]
+          },
+          {
+            "partition_index": 2,
+            "backend": "NPU",
+            "start_index": 17,
+            "end_index": 20,
+            "count": 4,
+            "total_time_us": 6549,
+            "operators": [
+              "TRANSPOSE",
+              "ADD",
+              "MINIMUM",
+              "RELU"
+            ]
+          }
+        ]
+      }
+    },
+    "SM8550": {
+      "device_name": "Samsung Galaxy S23 (Family)",
+      "classification": "CANONICAL",
+      "job_id": "jgodxmex5",
+      "job_url": "https://workbench.aihub.qualcomm.com/jobs/jgodxmex5/",
+      "profile": {
+        "status": "SUCCESS",
+        "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/profiler_raw_sm8550.json",
+        "raw_json_sha256": "33fd87441500d2cdbf9d99c63bdef2ce815eadb2e98164968abd73153af6d470",
+        "latency": {
+          "mean_ms": 62.182,
+          "median_ms": 62.409,
+          "std_ms": 2.571,
+          "min_ms": 56.649,
+          "max_ms": 69.878,
+          "sample_count": 100
+        },
+        "peak_memory_mb": 203.77,
+        "operator_counts": {
+          "total": 21,
+          "npu": 18,
+          "cpu": 3,
+          "gpu": 0,
+          "npu_percentage": 85.71
+        },
+        "cpu_fallback_operators": [
+          {
+            "index": 14,
+            "name": "model_4/tf.reshape_2/Reshape",
+            "type": "RESHAPE",
+            "compute_unit": "CPU",
+            "time_us": 1164
+          },
+          {
+            "index": 15,
+            "name": "model_4/tf.compat.v1.transpose_5/transpose",
+            "type": "TRANSPOSE",
+            "compute_unit": "CPU",
+            "time_us": 4632
+          },
+          {
+            "index": 16,
+            "name": "model_4/tf.reshape_5/Reshape",
+            "type": "RESHAPE",
+            "compute_unit": "CPU",
+            "time_us": 1088
+          }
+        ],
+        "partitions": [
+          {
+            "partition_index": 0,
+            "backend": "NPU",
+            "start_index": 0,
+            "end_index": 13,
+            "count": 14,
+            "total_time_us": 122705,
+            "operators": [
+              "RESIZE_BILINEAR",
+              "CONV_2D",
+              "CONV_2D",
+              "DEPTHWISE_CONV_2D",
+              "CONV_2D",
+              "MUL",
+              "ADD",
+              "CONV_2D",
+              "DEPTHWISE_CONV_2D",
+              "CONV_2D",
+              "MUL",
+              "ADD",
+              "CONV_2D",
+              "TRANSPOSE"
+            ]
+          },
+          {
+            "partition_index": 1,
+            "backend": "CPU",
+            "start_index": 14,
+            "end_index": 16,
+            "count": 3,
+            "total_time_us": 6884,
+            "operators": [
+              "RESHAPE",
+              "TRANSPOSE",
+              "RESHAPE"
+            ]
+          },
+          {
+            "partition_index": 2,
+            "backend": "NPU",
+            "start_index": 17,
+            "end_index": 20,
+            "count": 4,
+            "total_time_us": 8943,
+            "operators": [
+              "TRANSPOSE",
+              "ADD",
+              "MINIMUM",
+              "RELU"
+            ]
+          }
+        ]
+      }
+    },
+    "SM8450": {
+      "device_name": "Samsung Galaxy S22 (Family)",
+      "classification": "CANONICAL",
+      "job_id": "jpv284zjg",
+      "job_url": "https://workbench.aihub.qualcomm.com/jobs/jpv284zjg/",
+      "profile": {
+        "status": "SUCCESS",
+        "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/profiler_raw_sm8450.json",
+        "raw_json_sha256": "ad97f2c06f2ad84986a6a890951d65e4f254688de6a677ceea6b14b167ecc30e",
+        "latency": {
+          "mean_ms": 68.328,
+          "median_ms": 67.964,
+          "std_ms": 2.481,
+          "min_ms": 64.173,
+          "max_ms": 83.098,
+          "sample_count": 100
+        },
+        "peak_memory_mb": 229.15,
+        "operator_counts": {
+          "total": 21,
+          "npu": 18,
+          "cpu": 3,
+          "gpu": 0,
+          "npu_percentage": 85.71
+        },
+        "cpu_fallback_operators": [
+          {
+            "index": 14,
+            "name": "model_4/tf.reshape_2/Reshape",
+            "type": "RESHAPE",
+            "compute_unit": "CPU",
+            "time_us": 1272
+          },
+          {
+            "index": 15,
+            "name": "model_4/tf.compat.v1.transpose_5/transpose",
+            "type": "TRANSPOSE",
+            "compute_unit": "CPU",
+            "time_us": 5234
+          },
+          {
+            "index": 16,
+            "name": "model_4/tf.reshape_5/Reshape",
+            "type": "RESHAPE",
+            "compute_unit": "CPU",
+            "time_us": 1159
+          }
+        ],
+        "partitions": [
+          {
+            "partition_index": 0,
+            "backend": "NPU",
+            "start_index": 0,
+            "end_index": 13,
+            "count": 14,
+            "total_time_us": 125825,
+            "operators": [
+              "RESIZE_BILINEAR",
+              "CONV_2D",
+              "CONV_2D",
+              "DEPTHWISE_CONV_2D",
+              "CONV_2D",
+              "MUL",
+              "ADD",
+              "CONV_2D",
+              "DEPTHWISE_CONV_2D",
+              "CONV_2D",
+              "MUL",
+              "ADD",
+              "CONV_2D",
+              "TRANSPOSE"
+            ]
+          },
+          {
+            "partition_index": 1,
+            "backend": "CPU",
+            "start_index": 14,
+            "end_index": 16,
+            "count": 3,
+            "total_time_us": 7665,
+            "operators": [
+              "RESHAPE",
+              "TRANSPOSE",
+              "RESHAPE"
+            ]
+          },
+          {
+            "partition_index": 2,
+            "backend": "NPU",
+            "start_index": 17,
+            "end_index": 20,
+            "count": 4,
+            "total_time_us": 9061,
+            "operators": [
+              "TRANSPOSE",
+              "ADD",
+              "MINIMUM",
+              "RELU"
+            ]
+          }
+        ]
+      }
+    },
+    "SM8750": {
+      "device_name": "Samsung Galaxy S25 (Family)",
+      "classification": "PROXY",
+      "job_id": "jgj391kxp",
+      "job_url": "https://workbench.aihub.qualcomm.com/jobs/jgj391kxp/",
+      "profile": {
+        "status": "SUCCESS",
+        "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/profiler_raw_sm8750.json",
+        "raw_json_sha256": "aea3231abfe7111d0c960e2609b083ad7122f146dcae8f355dad2ed4088940cb",
+        "latency": {
+          "mean_ms": 43.239,
+          "median_ms": 42.752,
+          "std_ms": 4.881,
+          "min_ms": 36.016,
+          "max_ms": 53.789,
+          "sample_count": 100
+        },
+        "peak_memory_mb": 311.36,
+        "operator_counts": {
+          "total": 21,
+          "npu": 18,
+          "cpu": 3,
+          "gpu": 0,
+          "npu_percentage": 85.71
+        },
+        "cpu_fallback_operators": [
+          {
+            "index": 14,
+            "name": "model_4/tf.reshape_2/Reshape",
+            "type": "RESHAPE",
+            "compute_unit": "CPU",
+            "time_us": 1189
+          },
+          {
+            "index": 15,
+            "name": "model_4/tf.compat.v1.transpose_5/transpose",
+            "type": "TRANSPOSE",
+            "compute_unit": "CPU",
+            "time_us": 4947
+          },
+          {
+            "index": 16,
+            "name": "model_4/tf.reshape_5/Reshape",
+            "type": "RESHAPE",
+            "compute_unit": "CPU",
+            "time_us": 1038
+          }
+        ],
+        "partitions": [
+          {
+            "partition_index": 0,
+            "backend": "NPU",
+            "start_index": 0,
+            "end_index": 13,
+            "count": 14,
+            "total_time_us": 99097,
+            "operators": [
+              "RESIZE_BILINEAR",
+              "CONV_2D",
+              "CONV_2D",
+              "DEPTHWISE_CONV_2D",
+              "CONV_2D",
+              "MUL",
+              "ADD",
+              "CONV_2D",
+              "DEPTHWISE_CONV_2D",
+              "CONV_2D",
+              "MUL",
+              "ADD",
+              "CONV_2D",
+              "TRANSPOSE"
+            ]
+          },
+          {
+            "partition_index": 1,
+            "backend": "CPU",
+            "start_index": 14,
+            "end_index": 16,
+            "count": 3,
+            "total_time_us": 7174,
+            "operators": [
+              "RESHAPE",
+              "TRANSPOSE",
+              "RESHAPE"
+            ]
+          },
+          {
+            "partition_index": 2,
+            "backend": "NPU",
+            "start_index": 17,
+            "end_index": 20,
+            "count": 4,
+            "total_time_us": 7088,
+            "operators": [
+              "TRANSPOSE",
+              "ADD",
+              "MINIMUM",
+              "RELU"
+            ]
+          }
+        ]
+      }
+    },
+    "SM8850": {
+      "device_name": "Samsung Galaxy S26 (Family)",
+      "classification": "PROXY",
+      "job_id": "jpe6q241g",
+      "job_url": "https://workbench.aihub.qualcomm.com/jobs/jpe6q241g/",
+      "profile": {
+        "status": "SUCCESS",
+        "raw_json_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_Depth_B1_B2_study/TitanV12_DepthB2_FreshControl/profiler_raw_sm8850.json",
+        "raw_json_sha256": "dec14852407834e95bc590907715ca389cb6930dd4747f8a88af6e7133baae8d",
+        "latency": {
+          "mean_ms": 30.406,
+          "median_ms": 29.417,
+          "std_ms": 1.925,
+          "min_ms": 28.018,
+          "max_ms": 39.855,
+          "sample_count": 100
+        },
+        "peak_memory_mb": 296.91,
+        "operator_counts": {
+          "total": 21,
+          "npu": 18,
+          "cpu": 3,
+          "gpu": 0,
+          "npu_percentage": 85.71
+        },
+        "cpu_fallback_operators": [
+          {
+            "index": 14,
+            "name": "model_4/tf.reshape_2/Reshape",
+            "type": "RESHAPE",
+            "compute_unit": "CPU",
+            "time_us": 740
+          },
+          {
+            "index": 15,
+            "name": "model_4/tf.compat.v1.transpose_5/transpose",
+            "type": "TRANSPOSE",
+            "compute_unit": "CPU",
+            "time_us": 5199
+          },
+          {
+            "index": 16,
+            "name": "model_4/tf.reshape_5/Reshape",
+            "type": "RESHAPE",
+            "compute_unit": "CPU",
+            "time_us": 760
+          }
+        ],
+        "partitions": [
+          {
+            "partition_index": 0,
+            "backend": "NPU",
+            "start_index": 0,
+            "end_index": 13,
+            "count": 14,
+            "total_time_us": 80197,
+            "operators": [
+              "RESIZE_BILINEAR",
+              "CONV_2D",
+              "CONV_2D",
+              "DEPTHWISE_CONV_2D",
+              "CONV_2D",
+              "MUL",
+              "ADD",
+              "CONV_2D",
+              "DEPTHWISE_CONV_2D",
+              "CONV_2D",
+              "MUL",
+              "ADD",
+              "CONV_2D",
+              "TRANSPOSE"
+            ]
+          },
+          {
+            "partition_index": 1,
+            "backend": "CPU",
+            "start_index": 14,
+            "end_index": 16,
+            "count": 3,
+            "total_time_us": 6699,
+            "operators": [
+              "RESHAPE",
+              "TRANSPOSE",
+              "RESHAPE"
+            ]
+          },
+          {
+            "partition_index": 2,
+            "backend": "NPU",
+            "start_index": 17,
+            "end_index": 20,
+            "count": 4,
+            "total_time_us": 7380,
+            "operators": [
+              "TRANSPOSE",
+              "ADD",
+              "MINIMUM",
+              "RELU"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

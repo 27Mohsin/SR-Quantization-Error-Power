@@ -1,0 +1,70 @@
+{
+  "protocol": {
+    "dataset": "Urban100",
+    "n_cells": 12,
+    "n_images": 100,
+    "cells": [
+      "B1|seed42",
+      "B1|seed123",
+      "B1|seed2026",
+      "B2|seed42",
+      "B2|seed123",
+      "B2|seed2026",
+      "Baseline|seed42",
+      "Baseline|seed123",
+      "Baseline|seed2026",
+      "GlobalSkip|seed42",
+      "GlobalSkip|seed123",
+      "GlobalSkip|seed2026"
+    ],
+    "quantity": "per-image LPIPS-Alex, INT8 minus FP32; negative means the INT8 output is preferred to its own FP32 output",
+    "source": "multiseed_evidence/cross_dataset_fixed_720p_lpips_v1/"
+  },
+  "reproducibility": {
+    "seed_pairs": {
+      "n_pairs": 12,
+      "spearman_median": 0.95,
+      "spearman_min": 0.923,
+      "spearman_max": 0.977,
+      "sign_agreement_mean": 0.863
+    },
+    "graph_pairs": {
+      "n_pairs": 18,
+      "spearman_median": 0.889,
+      "spearman_min": 0.734,
+      "spearman_max": 0.98
+    }
+  },
+  "leave_one_cell_out": {
+    "spearman_median": 0.939,
+    "spearman_min": 0.848,
+    "spearman_max": 0.981,
+    "r2_median": 0.906,
+    "r2_min": 0.79,
+    "n_held_out_cells": 12
+  },
+  "sign_consistency": {
+    "improving_in_all_cells": 31,
+    "degrading_in_all_cells": 9,
+    "consistent": 40,
+    "mixed": 60,
+    "independent_sign_null_p_per_image": 0.00048828125,
+    "binomial_p": 4.705108566154636e-105
+  },
+  "index_table": {
+    "path": "results/perceptual_image_index.csv",
+    "n_rows": 100,
+    "index_min": -0.02391,
+    "index_max": 0.018845,
+    "index_mean": -0.001195,
+    "image_spread_over_mean": 35.8,
+    "spearman_against_fp32_lpips_level": -0.314,
+    "spearman_against_fp32_lpips_level_p": 0.001443833146408717
+  },
+  "transfer_check": {
+    "dataset": "Set5",
+    "n_images": 5,
+    "seed_pair_spearman_median": 1.0,
+    "caution": "five images only; reported as a consistency check and not as a second measurement"
+  }
+}

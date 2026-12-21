@@ -1,0 +1,246 @@
+{
+  "workload": {
+    "output_width": 3840,
+    "output_height": 2160,
+    "output_pixels": 8294400,
+    "channels": 3
+  },
+  "n_jobs": 40,
+  "per_target": [
+    {
+      "soc": "SM8450",
+      "generation_index": 1,
+      "n_jobs": 8,
+      "nominal_clock_ghz": 1.4976,
+      "resize_cycles_mean": 154379129.0,
+      "resize_cycles_cv": 0.0022348927971232776,
+      "resize_model_to_model_spread": 1.0027558868544064,
+      "resize_cycles_per_output_pixel": 18.612452859760804,
+      "exit_add_cycles_per_output_pixel": 0.26628547574266975,
+      "clip_relu_cycles_per_output_pixel": 0.7843151403356482,
+      "resize_over_exit_add": 69.896613053531,
+      "resize_over_clip_relu": 23.7308345874792,
+      "one_pass_add_ms": 1.4748118656517093,
+      "one_pass_clip_ms": 4.343899238782051,
+      "resize_ms": 103.08435430021368
+    },
+    {
+      "soc": "SM8550",
+      "generation_index": 2,
+      "n_jobs": 8,
+      "nominal_clock_ghz": 1.4976,
+      "resize_cycles_mean": 152277624.25,
+      "resize_cycles_cv": 0.004505415272722059,
+      "resize_model_to_model_spread": 1.0104127864922043,
+      "resize_cycles_per_output_pixel": 18.359088571807483,
+      "exit_add_cycles_per_output_pixel": 0.28810946240837193,
+      "clip_relu_cycles_per_output_pixel": 0.7813480480806327,
+      "resize_over_exit_add": 63.72261576672882,
+      "resize_over_clip_relu": 23.496684501748295,
+      "one_pass_add_ms": 1.5956831764155983,
+      "one_pass_clip_ms": 4.327466112446581,
+      "resize_ms": 101.68110593616453
+    },
+    {
+      "soc": "SM8650",
+      "generation_index": 3,
+      "n_jobs": 8,
+      "nominal_clock_ghz": 1.8432,
+      "resize_cycles_mean": 130982160.75,
+      "resize_cycles_cv": 0.004620593288276379,
+      "resize_model_to_model_spread": 1.0073563831088268,
+      "resize_cycles_per_output_pixel": 15.791637821903935,
+      "exit_add_cycles_per_output_pixel": 0.24260154441550927,
+      "clip_relu_cycles_per_output_pixel": 0.7243337673611111,
+      "resize_over_exit_add": 65.09289897535538,
+      "resize_over_clip_relu": 21.80160380957517,
+      "one_pass_add_ms": 1.0917069498697916,
+      "one_pass_clip_ms": 3.259501953125,
+      "resize_ms": 71.0623701985677
+    },
+    {
+      "soc": "SM8750",
+      "generation_index": 4,
+      "n_jobs": 8,
+      "nominal_clock_ghz": 1.8432,
+      "resize_cycles_mean": 154320796.0,
+      "resize_cycles_cv": 0.003588242970414469,
+      "resize_model_to_model_spread": 1.0068272122573203,
+      "resize_cycles_per_output_pixel": 18.605420042438272,
+      "exit_add_cycles_per_output_pixel": 0.28894908010223763,
+      "clip_relu_cycles_per_output_pixel": 0.7255999831211419,
+      "resize_over_exit_add": 64.38996115113152,
+      "resize_over_clip_relu": 25.64142843885929,
+      "one_pass_add_ms": 1.3002708604600695,
+      "one_pass_clip_ms": 3.265199924045139,
+      "resize_ms": 83.72439019097222
+    },
+    {
+      "soc": "SM8850",
+      "generation_index": 5,
+      "n_jobs": 8,
+      "nominal_clock_ghz": 2.112,
+      "resize_cycles_mean": 137184424.0,
+      "resize_cycles_cv": 0.006580946802079441,
+      "resize_model_to_model_spread": 1.0046843427012084,
+      "resize_cycles_per_output_pixel": 16.539402970679014,
+      "exit_add_cycles_per_output_pixel": 0.2920609989872685,
+      "clip_relu_cycles_per_output_pixel": 0.8093263677903163,
+      "resize_over_exit_add": 56.629960960312935,
+      "resize_over_clip_relu": 20.43601151391636,
+      "one_pass_add_ms": 1.1470031960227274,
+      "one_pass_clip_ms": 3.1784453716856063,
+      "resize_ms": 64.95474621212122
+    }
+  ],
+  "resize_over_exit_add_range": [
+    56.629960960312935,
+    69.896613053531
+  ],
+  "resize_over_clip_relu_range": [
+    20.43601151391636,
+    25.64142843885929
+  ],
+  "one_full_tensor_pass_ms_range": [
+    1.0917069498697916,
+    4.343899238782051
+  ],
+  "resize_model_to_model_spread_max": 1.0104127864922043,
+  "resize_cycles_cv_range": [
+    0.0022348927971232776,
+    0.006580946802079441
+  ],
+  "frame_budget_shares": [
+    {
+      "frame_budget": "30 fps",
+      "budget_ms": 33.333333333333336,
+      "floor_share_min": 0.032751208496093746,
+      "floor_share_max": 0.13031697716346152,
+      "resize_share_min": 1.9486423863636366,
+      "resize_share_max": 3.09253062900641
+    },
+    {
+      "frame_budget": "24 fps",
+      "budget_ms": 41.666666666666664,
+      "floor_share_min": 0.026200966796875,
+      "floor_share_max": 0.10425358173076923,
+      "resize_share_min": 1.5589139090909094,
+      "resize_share_max": 2.4740245032051282
+    },
+    {
+      "frame_budget": "15 fps",
+      "budget_ms": 66.66666666666667,
+      "floor_share_min": 0.016375604248046873,
+      "floor_share_max": 0.06515848858173076,
+      "resize_share_min": 0.9743211931818183,
+      "resize_share_max": 1.546265314503205
+    }
+  ],
+  "memory_per_output_pixel": [
+    {
+      "model": "B1",
+      "params": 20992,
+      "n_profiles": 10,
+      "inference_peak_mib": 257.402734375,
+      "bytes_per_output_pixel": 32.540790123456794,
+      "output_tensors_held": 10.846930041152264
+    },
+    {
+      "model": "B2",
+      "params": 38528,
+      "n_profiles": 10,
+      "inference_peak_mib": 264.486328125,
+      "bytes_per_output_pixel": 33.4362962962963,
+      "output_tensors_held": 11.145432098765433
+    },
+    {
+      "model": "Baseline",
+      "params": 143744,
+      "n_profiles": 10,
+      "inference_peak_mib": 291.2296875,
+      "bytes_per_output_pixel": 36.81718518518519,
+      "output_tensors_held": 12.272395061728396
+    },
+    {
+      "model": "GlobalSkip",
+      "params": 143744,
+      "n_profiles": 10,
+      "inference_peak_mib": 301.928125,
+      "bytes_per_output_pixel": 38.16967901234568,
+      "output_tensors_held": 12.72322633744856
+    }
+  ],
+  "bytes_per_output_pixel_range": [
+    32.540790123456794,
+    38.16967901234568
+  ],
+  "bytes_per_output_pixel_spread": 1.1729794779884999,
+  "parameter_range_covered": 6.847560975609756,
+  "output_size_screening": [
+    {
+      "output_size": "1280x720",
+      "output_pixels": 921600,
+      "measured": false,
+      "inference_peak_mib_min": 28.60030381944445,
+      "inference_peak_mib_max": 33.54756944444445
+    },
+    {
+      "output_size": "1920x1080",
+      "output_pixels": 2073600,
+      "measured": false,
+      "inference_peak_mib_min": 64.35068359375,
+      "inference_peak_mib_max": 75.48203125
+    },
+    {
+      "output_size": "2560x1440",
+      "output_pixels": 3686400,
+      "measured": false,
+      "inference_peak_mib_min": 114.4012152777778,
+      "inference_peak_mib_max": 134.1902777777778
+    },
+    {
+      "output_size": "3840x2160",
+      "output_pixels": 8294400,
+      "measured": true,
+      "inference_peak_mib_min": 257.402734375,
+      "inference_peak_mib_max": 301.928125
+    },
+    {
+      "output_size": "7680x4320",
+      "output_pixels": 33177600,
+      "measured": false,
+      "inference_peak_mib_min": 1029.6109375,
+      "inference_peak_mib_max": 1207.7125
+    }
+  ],
+  "generational_cycle_by_class": [
+    {
+      "operator_class": "Bilinear resize",
+      "cycles_oldest_target": 154379129.0,
+      "cycles_newest_target": 137184424.0,
+      "compiled_cycle_ratio_oldest_over_newest": 1.1253400677616288,
+      "share_of_cycles_oldest_target": 0.6132609355474578
+    },
+    {
+      "operator_class": "Element-wise",
+      "cycles_oldest_target": 53789444.875,
+      "cycles_newest_target": 56301153.375,
+      "compiled_cycle_ratio_oldest_over_newest": 0.9553879743231815,
+      "share_of_cycles_oldest_target": 0.21367503172414523
+    },
+    {
+      "operator_class": "Convolution",
+      "cycles_oldest_target": 34098080.625,
+      "cycles_newest_target": 13213688.5,
+      "compiled_cycle_ratio_oldest_over_newest": 2.5805119157304186,
+      "share_of_cycles_oldest_target": 0.1354523824555335
+    },
+    {
+      "operator_class": "Layout",
+      "cycles_oldest_target": 9468161.875,
+      "cycles_newest_target": 14064842.25,
+      "compiled_cycle_ratio_oldest_over_newest": 0.6731793863525203,
+      "share_of_cycles_oldest_target": 0.03761165027286345
+    }
+  ]
+}

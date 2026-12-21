@@ -1,0 +1,281 @@
+{
+  "fitted_eps": {
+    "B1": 4.388000581795052e-06,
+    "B2": 5.359492110875854e-06,
+    "Baseline": 9.59430119606565e-06,
+    "GlobalSkip": 8.3186417718391e-06
+  },
+  "level_prediction": {
+    "B1": {
+      "eps": 4.388000581795052e-06,
+      "observed_mean_int8_psnr": 28.934762999999997,
+      "predicted_mean_int8_psnr": 28.933255430916738,
+      "error_db": -0.0015075690832588862,
+      "per_image_mae_db": 0.00560130260782266,
+      "per_image_spearman": 0.9999999999999999
+    },
+    "B2": {
+      "eps": 5.359492110875854e-06,
+      "observed_mean_int8_psnr": 28.918259,
+      "predicted_mean_int8_psnr": 28.915060167282654,
+      "error_db": -0.0031988327173451125,
+      "per_image_mae_db": 0.008092431395020298,
+      "per_image_spearman": 0.9999999999999999
+    },
+    "Baseline": {
+      "eps": 9.59430119606565e-06,
+      "observed_mean_int8_psnr": 28.91670912,
+      "predicted_mean_int8_psnr": 28.921370535678214,
+      "error_db": 0.004661415678214098,
+      "per_image_mae_db": 0.008443039450610961,
+      "per_image_spearman": 0.9999039903990398
+    },
+    "GlobalSkip": {
+      "eps": 8.3186417718391e-06,
+      "observed_mean_int8_psnr": 28.92944444,
+      "predicted_mean_int8_psnr": 28.934133065735132,
+      "error_db": 0.004688625735131069,
+      "per_image_mae_db": 0.008047695567081412,
+      "per_image_spearman": 0.9999399939993997
+    }
+  },
+  "level_prediction_summary": {
+    "mean_abs_error_db": 0.0035141108034872914,
+    "max_abs_error_db": 0.004688625735131069
+  },
+  "contrasts": [
+    {
+      "contrast": "B1 - B2",
+      "fp32_difference_db": 0.012732999999997219,
+      "delta_eps": -9.714915290808019e-07,
+      "predicted_int8_difference_db": 0.018195263634083858,
+      "observed_int8_difference_db": 0.01650399999999763,
+      "prediction_error_db": 0.0016912636340862264,
+      "predicted_retention": 1.428984813797835,
+      "observed_retention": 1.296159585329556,
+      "sign_agrees": true,
+      "observed_sign_change": false,
+      "predicted_sign_change": false
+    },
+    {
+      "contrast": "GlobalSkip - Baseline",
+      "fp32_difference_db": 0.005597999999999104,
+      "delta_eps": -1.2756594242265497e-06,
+      "predicted_int8_difference_db": 0.012762530056917853,
+      "observed_int8_difference_db": 0.012735320000000883,
+      "prediction_error_db": 2.721005691697087e-05,
+      "predicted_retention": 2.27983745211145,
+      "observed_retention": 2.2749767774210294,
+      "sign_agrees": true,
+      "observed_sign_change": false,
+      "predicted_sign_change": false
+    },
+    {
+      "contrast": "B1 - Baseline",
+      "fp32_difference_db": -0.018247000000002345,
+      "delta_eps": -5.2063006142705986e-06,
+      "predicted_int8_difference_db": 0.01188489523852354,
+      "observed_int8_difference_db": 0.018053879999996525,
+      "prediction_error_db": 0.006168984761472984,
+      "predicted_retention": -0.6513342049938079,
+      "observed_retention": -0.9894163424121338,
+      "sign_agrees": true,
+      "observed_sign_change": true,
+      "predicted_sign_change": true
+    },
+    {
+      "contrast": "B1 - GlobalSkip",
+      "fp32_difference_db": -0.02384500000000145,
+      "delta_eps": -3.930641190044049e-06,
+      "predicted_int8_difference_db": -0.0008776348183943128,
+      "observed_int8_difference_db": 0.005318559999995642,
+      "prediction_error_db": 0.006196194818389955,
+      "predicted_retention": 0.03680582169822854,
+      "observed_retention": -0.22304717970204735,
+      "sign_agrees": false,
+      "observed_sign_change": true,
+      "predicted_sign_change": false
+    },
+    {
+      "contrast": "B2 - Baseline",
+      "fp32_difference_db": -0.030979999999999563,
+      "delta_eps": -4.234809085189797e-06,
+      "predicted_int8_difference_db": -0.006310368395560317,
+      "observed_int8_difference_db": 0.0015498799999988933,
+      "prediction_error_db": 0.00786024839555921,
+      "predicted_retention": 0.2036916848147323,
+      "observed_retention": -0.05002840542281843,
+      "sign_agrees": false,
+      "observed_sign_change": true,
+      "predicted_sign_change": false
+    },
+    {
+      "contrast": "B2 - GlobalSkip",
+      "fp32_difference_db": -0.03657799999999867,
+      "delta_eps": -2.959149660963247e-06,
+      "predicted_int8_difference_db": -0.01907289845247817,
+      "observed_int8_difference_db": -0.01118544000000199,
+      "prediction_error_db": 0.007887458452476181,
+      "predicted_retention": 0.5214308724500756,
+      "observed_retention": 0.3057969271147246,
+      "sign_agrees": true,
+      "observed_sign_change": false,
+      "predicted_sign_change": false
+    }
+  ],
+  "retention": {
+    "pearson_r": 0.9999490135565527,
+    "pearson_p": 3.899359850476879e-09,
+    "spearman_rho": 1.0,
+    "regression": {
+      "slope": 1.1104473384196538,
+      "intercept": -0.27113657627517584,
+      "r_squared": 0.9998980297127231
+    },
+    "n_contrasts": 6,
+    "sign_agreement": 4,
+    "mean_abs_prediction_error_db": 0.0049718933531502545,
+    "reading": "the floors predict how much of each FP32 margin survives conversion across all six contrasts; what they do not resolve is the final ordering, because the surviving margins are smaller than the model's own per-image residual"
+  },
+  "per_image_flips": {
+    "per_contrast": [
+      {
+        "contrast": "B1 - B2",
+        "predicted_flips": 0,
+        "observed_flips": 1,
+        "images_with_matching_preference": 99
+      },
+      {
+        "contrast": "GlobalSkip - Baseline",
+        "predicted_flips": 9,
+        "observed_flips": 9,
+        "images_with_matching_preference": 94
+      },
+      {
+        "contrast": "B1 - Baseline",
+        "predicted_flips": 12,
+        "observed_flips": 18,
+        "images_with_matching_preference": 94
+      },
+      {
+        "contrast": "B1 - GlobalSkip",
+        "predicted_flips": 15,
+        "observed_flips": 20,
+        "images_with_matching_preference": 95
+      },
+      {
+        "contrast": "B2 - Baseline",
+        "predicted_flips": 27,
+        "observed_flips": 38,
+        "images_with_matching_preference": 87
+      },
+      {
+        "contrast": "B2 - GlobalSkip",
+        "predicted_flips": 23,
+        "observed_flips": 36,
+        "images_with_matching_preference": 87
+      }
+    ],
+    "summary": {
+      "pearson_r": 0.98696417198044,
+      "pearson_p": 0.000253791610776246,
+      "spearman_rho": 1.0,
+      "spearman_p": 0.0,
+      "image_preference_agreement": 556,
+      "image_preference_total": 600,
+      "note": "the predicted counts are systematically the lower, because one floor per graph carries no per-image variation in the floor itself"
+    }
+  },
+  "rank_recovery": {
+    "order": [
+      "B1",
+      "B2",
+      "Baseline",
+      "GlobalSkip"
+    ],
+    "fp32_rank": [
+      3,
+      4,
+      2,
+      1
+    ],
+    "observed_int8_rank": [
+      1,
+      3,
+      4,
+      2
+    ],
+    "predicted_int8_rank": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "kendall_tau_fp32_vs_observed_int8": 0.0,
+    "kendall_tau_predicted_vs_observed_int8": 0.3333333333333334,
+    "ordering_by_eps_best_first": [
+      "B1",
+      "B2",
+      "GlobalSkip",
+      "Baseline"
+    ],
+    "observed_int8_ordering_best_first": [
+      "B1",
+      "GlobalSkip",
+      "B2",
+      "Baseline"
+    ]
+  },
+  "equal_floor_null": {
+    "pooled_eps": 6.915108915143915e-06,
+    "kendall_tau_vs_fp32": 1.0,
+    "sign_changes": 0,
+    "reading": "with one floor shared by all four graphs the FP32 ordering is preserved exactly and no contrast changes sign, so the measured inversion is attributable to the floors differing between topologies rather than to quantization loss as such"
+  },
+  "bootstrap": {
+    "n_resamples": 20000,
+    "unit": "the 100 paired locked-protocol images, resampled with replacement",
+    "kendall_tau": {
+      "point_estimate": 0.0,
+      "mean": 0.20948333333333338,
+      "ci95": [
+        0.0,
+        0.6666666666666669
+      ],
+      "p_at_most_zero": 0.61005,
+      "p_at_least_half": 0.24085,
+      "distribution": {
+        "-0.333": 0.0164,
+        "+0.000": 0.59365,
+        "+0.333": 0.1491,
+        "+0.667": 0.2268,
+        "+1.000": 0.01405
+      }
+    },
+    "spearman_rho": {
+      "mean": 0.24541,
+      "ci95": [
+        0.0,
+        0.7999999999999999
+      ]
+    },
+    "sign_changes_among_six_contrasts": {
+      "point_estimate": 3,
+      "mean": 2.37155,
+      "ci95": [
+        1,
+        3
+      ],
+      "p_none": 0.01405,
+      "p_at_least_one": 0.98595,
+      "distribution": {
+        "0": 0.01405,
+        "1": 0.2268,
+        "2": 0.1491,
+        "3": 0.59365,
+        "4": 0.0164
+      }
+    },
+    "reading": "the number of contrasts that change sign is firmly established and the rank-correlation point estimate is not: at least one sign change in 98.6% of resamples, while tau itself ranges over [+0.000, +0.667]. Four configurations give tau five possible values, so the sign changes and the per-image flip rates are the statistics that carry the claim"
+  }
+}

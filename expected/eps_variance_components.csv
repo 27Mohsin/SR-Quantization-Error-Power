@@ -1,0 +1,3 @@
+quantity,graph_share,eval_set_share,residual_share,decomposition
+log eps,0.9430,0.0207,0.0363,"two-way, seeds pooled; the paper reports eps_variance_three_way.csv"
+log PTQ loss (dB),0.2439,0.7464,0.0096,"two-way, seeds pooled; the paper reports eps_variance_three_way.csv"

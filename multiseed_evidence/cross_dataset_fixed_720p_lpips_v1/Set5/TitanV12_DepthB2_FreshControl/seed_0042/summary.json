@@ -1,0 +1,16 @@
+{
+  "dataset": "Set5",
+  "model": "TitanV12_DepthB2_FreshControl",
+  "seed": 42,
+  "num_images": 5,
+  "protocol": "fixed_720p_resized_bicubic_RGB_shave3",
+  "metric": "LPIPS_alex_v0.1",
+  "lower_is_better": true,
+  "standard_native_benchmark": false,
+  "mean_fp32_lpips": 0.23855348527431489,
+  "mean_int8_lpips": 0.26979741752147673,
+  "checkpoint_sha256": "85396ccfd5385b18b2843d48f066d195b55a82550326f49eb408a63d1a201674",
+  "tflite_sha256": "0272c312a722cec4e2177df0aff933c15d7bc6285904e5f0f4ab33a88d5c50d8",
+  "source_psnr_ssim_csv_sha256": "729bdac91c4eb418515f7977fccff1ac46e17ed77e01dd9456a83f9c9a3108d3",
+  "lpips_csv_sha256": "8595a993fe08056116fe337646c44603e07e1a42ae98460cdf69d2c532ba750d"
+}

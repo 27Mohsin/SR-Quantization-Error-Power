@@ -1,0 +1,17 @@
+estimator,k_images,n_draws,exact_four_way_agreement,class_level_agreement,mean_kendall_tau
+moment-on-means,5,4000,0.8045,0.9485,+0.9223
+moment-on-means,10,4000,0.9173,0.9910,+0.9703
+moment-on-means,20,4000,0.9802,1.0000,+0.9934
+moment-on-means,50,4000,0.9998,1.0000,+0.9999
+mean-of-differences,5,4000,0.5695,0.9490,+0.8415
+mean-of-differences,10,4000,0.5653,0.9925,+0.8527
+mean-of-differences,20,4000,0.5530,1.0000,+0.8510
+mean-of-differences,50,4000,0.5603,1.0000,+0.8534
+median-of-differences,5,4000,0.5927,0.8427,+0.8381
+median-of-differences,10,4000,0.7097,0.9307,+0.8936
+median-of-differences,20,4000,0.8093,0.9828,+0.9345
+median-of-differences,50,4000,0.9483,1.0000,+0.9828
+least-squares-dB,5,4000,0.7762,0.7870,+0.9241
+least-squares-dB,10,4000,0.7123,0.7127,+0.9040
+least-squares-dB,20,4000,0.5783,0.5783,+0.8594
+least-squares-dB,50,4000,0.7765,0.7765,+0.9255

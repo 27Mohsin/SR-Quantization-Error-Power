@@ -1,0 +1,314 @@
+{
+  "protocol": {
+    "dataset": "DIV2K validation 0801-0900, locked RGB fixed-720p protocol",
+    "n_images": 100,
+    "seed": 42,
+    "multiplicity": "Holm-Bonferroni across all 12 tests (6 pairs x 2 precisions)",
+    "alpha": 0.05,
+    "note": "FP32 and INT8 values are the same checkpoints evaluated with the same quality code, so the comparison isolates the effect of post-training quantization."
+  },
+  "set_means": {
+    "fp32_psnr_db": {
+      "B1": 28.958644999999997,
+      "B2": 28.945912,
+      "Baseline": 28.976892,
+      "GlobalSkip": 28.98249
+    },
+    "int8_psnr_db": {
+      "B1": 28.934762999999997,
+      "B2": 28.918259,
+      "Baseline": 28.91670912,
+      "GlobalSkip": 28.92944444
+    }
+  },
+  "rank_agreement": {
+    "kendall_tau": 0.0,
+    "spearman_rho": 0.0,
+    "fp32_order_best_first": [
+      "GlobalSkip",
+      "Baseline",
+      "B1",
+      "B2"
+    ],
+    "int8_order_best_first": [
+      "B1",
+      "GlobalSkip",
+      "B2",
+      "Baseline"
+    ],
+    "rank_fp32_then_int8": {
+      "B1": [
+        3,
+        1
+      ],
+      "B2": [
+        4,
+        3
+      ],
+      "Baseline": [
+        2,
+        4
+      ],
+      "GlobalSkip": [
+        1,
+        2
+      ]
+    }
+  },
+  "pairwise_contrasts": {
+    "B1-B2": {
+      "fp32": {
+        "n_images": 100,
+        "mean_difference_db": 0.012732999999999741,
+        "sd_db": 0.02710464962535303,
+        "ci95_low_db": 0.007354849474656149,
+        "ci95_high_db": 0.018111150525343334,
+        "cohens_dz": 0.46977179841829064,
+        "paired_t_p_raw": 8.49188834209164e-06,
+        "wilcoxon_p_raw": 3.8805310292584985e-06,
+        "images_favouring_a": 82,
+        "pair": "B1-B2",
+        "model_a": "B1",
+        "model_b": "B2",
+        "precision": "FP32",
+        "paired_t_p_holm": 5.9443218394641476e-05,
+        "wilcoxon_p_holm": 2.716371720480949e-05
+      },
+      "int8": {
+        "n_images": 100,
+        "mean_difference_db": 0.01650400000000026,
+        "sd_db": 0.029048454539116635,
+        "ci95_low_db": 0.010740156408609997,
+        "ci95_high_db": 0.022267843591390526,
+        "cohens_dz": 0.5681541500865729,
+        "paired_t_p_raw": 1.3441839123967726e-07,
+        "wilcoxon_p_raw": 2.479785625847363e-07,
+        "images_favouring_a": 83,
+        "pair": "B1-B2",
+        "model_a": "B1",
+        "model_b": "B2",
+        "precision": "INT8",
+        "paired_t_p_holm": 1.2097655211570954e-06,
+        "wilcoxon_p_holm": 1.9838285006778902e-06
+      },
+      "signed_retention": 1.2961595853295058,
+      "image_preference_flips": 1,
+      "image_preference_flip_rate": 0.01,
+      "per_image_corr_fp32_vs_int8_difference": 0.9236248045391833,
+      "verdict": "amplified"
+    },
+    "B1-Baseline": {
+      "fp32": {
+        "n_images": 100,
+        "mean_difference_db": -0.018247000000000034,
+        "sd_db": 0.07972245726850948,
+        "ci95_low_db": -0.034065665113430066,
+        "ci95_high_db": -0.0024283348865700057,
+        "cohens_dz": -0.22888155515005223,
+        "paired_t_p_raw": 0.02421496147091799,
+        "wilcoxon_p_raw": 0.9138375248385529,
+        "images_favouring_a": 57,
+        "pair": "B1-Baseline",
+        "model_a": "B1",
+        "model_b": "Baseline",
+        "precision": "FP32",
+        "paired_t_p_holm": 0.12107480735458995,
+        "wilcoxon_p_holm": 1.0
+      },
+      "int8": {
+        "n_images": 100,
+        "mean_difference_db": 0.01805388000000022,
+        "sd_db": 0.07946658522523331,
+        "ci95_low_db": 0.002285985451140754,
+        "ci95_high_db": 0.033821774548859686,
+        "cohens_dz": 0.227188320082332,
+        "paired_t_p_raw": 0.025257173732795096,
+        "wilcoxon_p_raw": 0.0002045007015103931,
+        "images_favouring_a": 75,
+        "pair": "B1-Baseline",
+        "model_a": "B1",
+        "model_b": "Baseline",
+        "precision": "INT8",
+        "paired_t_p_holm": 0.12107480735458995,
+        "wilcoxon_p_holm": 0.0012270042090623586
+      },
+      "signed_retention": -0.9894163424124616,
+      "image_preference_flips": 18,
+      "image_preference_flip_rate": 0.18,
+      "per_image_corr_fp32_vs_int8_difference": 0.8790684983843312,
+      "verdict": "unresolved in both"
+    },
+    "B1-GlobalSkip": {
+      "fp32": {
+        "n_images": 100,
+        "mean_difference_db": -0.02384500000000024,
+        "sd_db": 0.08206419681560269,
+        "ci95_low_db": -0.040128317043984535,
+        "ci95_high_db": -0.007561682956015944,
+        "cohens_dz": -0.29056520291765825,
+        "paired_t_p_raw": 0.004521539537765108,
+        "wilcoxon_p_raw": 0.29829621530642925,
+        "images_favouring_a": 50,
+        "pair": "B1-GlobalSkip",
+        "model_a": "B1",
+        "model_b": "GlobalSkip",
+        "precision": "FP32",
+        "paired_t_p_holm": 0.02712923722659065,
+        "wilcoxon_p_holm": 0.8948886459192877
+      },
+      "int8": {
+        "n_images": 100,
+        "mean_difference_db": 0.005318560000000154,
+        "sd_db": 0.08010941087307223,
+        "ci95_low_db": -0.010576885103594962,
+        "ci95_high_db": 0.021214005103595272,
+        "cohens_dz": 0.06639120100916784,
+        "paired_t_p_raw": 0.5082898686271821,
+        "wilcoxon_p_raw": 0.0033955941508962877,
+        "images_favouring_a": 70,
+        "pair": "B1-GlobalSkip",
+        "model_a": "B1",
+        "model_b": "GlobalSkip",
+        "precision": "INT8",
+        "paired_t_p_holm": 1.0,
+        "wilcoxon_p_holm": 0.016977970754481438
+      },
+      "signed_retention": -0.22304717970224788,
+      "image_preference_flips": 20,
+      "image_preference_flip_rate": 0.2,
+      "per_image_corr_fp32_vs_int8_difference": 0.9404908709051532,
+      "verdict": "reversed in sign, lost significance"
+    },
+    "B2-Baseline": {
+      "fp32": {
+        "n_images": 100,
+        "mean_difference_db": -0.030979999999999775,
+        "sd_db": 0.05828507614312654,
+        "ci95_low_db": -0.04254502361076945,
+        "ci95_high_db": -0.0194149763892301,
+        "cohens_dz": -0.5315254272624502,
+        "paired_t_p_raw": 6.590633179657059e-07,
+        "wilcoxon_p_raw": 8.395724540438335e-11,
+        "images_favouring_a": 27,
+        "pair": "B2-Baseline",
+        "model_a": "B2",
+        "model_b": "Baseline",
+        "precision": "FP32",
+        "paired_t_p_holm": 5.272506543725647e-06,
+        "wilcoxon_p_holm": 7.556152086394502e-10
+      },
+      "int8": {
+        "n_images": 100,
+        "mean_difference_db": 0.001549879999999959,
+        "sd_db": 0.05704203508281859,
+        "ci95_low_db": -0.00976849729643162,
+        "ci95_high_db": 0.012868257296431537,
+        "cohens_dz": 0.02717083985081718,
+        "paired_t_p_raw": 0.7864120444162453,
+        "wilcoxon_p_raw": 0.038143449744005256,
+        "images_favouring_a": 65,
+        "pair": "B2-Baseline",
+        "model_a": "B2",
+        "model_b": "Baseline",
+        "precision": "INT8",
+        "paired_t_p_holm": 1.0,
+        "wilcoxon_p_holm": 0.15257379897602102
+      },
+      "signed_retention": -0.050028405422852494,
+      "image_preference_flips": 38,
+      "image_preference_flip_rate": 0.38,
+      "per_image_corr_fp32_vs_int8_difference": 0.8574536188861646,
+      "verdict": "reversed in sign, lost significance"
+    },
+    "B2-GlobalSkip": {
+      "fp32": {
+        "n_images": 100,
+        "mean_difference_db": -0.03657799999999998,
+        "sd_db": 0.06109293066941361,
+        "ci95_low_db": -0.0487001628656344,
+        "ci95_high_db": -0.024455837134365555,
+        "cohens_dz": -0.5987272111388967,
+        "paired_t_p_raw": 3.437786744758734e-08,
+        "wilcoxon_p_raw": 4.427582103609221e-14,
+        "images_favouring_a": 14,
+        "pair": "B2-GlobalSkip",
+        "model_a": "B2",
+        "model_b": "GlobalSkip",
+        "precision": "FP32",
+        "paired_t_p_holm": 3.437786744758734e-07,
+        "wilcoxon_p_holm": 4.870340313970143e-13
+      },
+      "int8": {
+        "n_images": 100,
+        "mean_difference_db": -0.011185440000000107,
+        "sd_db": 0.05935752664575363,
+        "ci95_low_db": -0.022963261057474788,
+        "ci95_high_db": 0.0005923810574745749,
+        "cohens_dz": -0.18844181407279545,
+        "paired_t_p_raw": 0.062442033274107314,
+        "wilcoxon_p_raw": 0.7335597164128502,
+        "images_favouring_a": 50,
+        "pair": "B2-GlobalSkip",
+        "model_a": "B2",
+        "model_b": "GlobalSkip",
+        "precision": "INT8",
+        "paired_t_p_holm": 0.18732609982232196,
+        "wilcoxon_p_holm": 1.0
+      },
+      "signed_retention": 0.3057969271146622,
+      "image_preference_flips": 36,
+      "image_preference_flip_rate": 0.36,
+      "per_image_corr_fp32_vs_int8_difference": 0.9416177758602274,
+      "verdict": "annihilated"
+    },
+    "GlobalSkip-Baseline": {
+      "fp32": {
+        "n_images": 100,
+        "mean_difference_db": 0.005598000000000205,
+        "sd_db": 0.006827587828476718,
+        "ci95_low_db": 0.004243258449229345,
+        "ci95_high_db": 0.006952741550771065,
+        "cohens_dz": 0.8199088961773425,
+        "paired_t_p_raw": 8.973312899107464e-13,
+        "wilcoxon_p_raw": 5.621619922616499e-13,
+        "images_favouring_a": 87,
+        "pair": "GlobalSkip-Baseline",
+        "model_a": "GlobalSkip",
+        "model_b": "Baseline",
+        "precision": "FP32",
+        "paired_t_p_holm": 1.0767975478928957e-11,
+        "wilcoxon_p_holm": 5.621619922616499e-12
+      },
+      "int8": {
+        "n_images": 100,
+        "mean_difference_db": 0.012735320000000066,
+        "sd_db": 0.0161304394843156,
+        "ci95_low_db": 0.009534690853868277,
+        "ci95_high_db": 0.015935949146131854,
+        "cohens_dz": 0.7895209558538828,
+        "paired_t_p_raw": 4.021669337936816e-12,
+        "wilcoxon_p_raw": 2.6856063057638546e-15,
+        "images_favouring_a": 92,
+        "pair": "GlobalSkip-Baseline",
+        "model_a": "GlobalSkip",
+        "model_b": "Baseline",
+        "precision": "INT8",
+        "paired_t_p_holm": 4.4238362717304976e-11,
+        "wilcoxon_p_holm": 3.2227275669166255e-14
+      },
+      "signed_retention": 2.2749767774204357,
+      "image_preference_flips": 9,
+      "image_preference_flip_rate": 0.09,
+      "per_image_corr_fp32_vs_int8_difference": 0.556062210047414,
+      "verdict": "amplified"
+    }
+  },
+  "summary": {
+    "pairs_tested": 6,
+    "significant_in_fp32": 5,
+    "significant_in_int8": 2,
+    "sign_changes": 3,
+    "significant_in_fp32_but_not_int8": 3,
+    "max_image_preference_flip_rate": 0.38
+  }
+}

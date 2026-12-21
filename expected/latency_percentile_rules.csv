@@ -1,0 +1,6 @@
+rule,mae_ms,mape_pct,max_abs_err_ms,max_abs_err_pct
+mean only (p99 = mean),7.0740,10.783,14.7826,17.319
+"normal quantile, 1+2.3263*CV",1.4188,2.117,5.1343,6.506
+lognormal quantile,1.6260,2.507,5.0752,7.938
+"fitted, 1.549*CV+1.039",1.3293,1.891,5.3608,6.793
+"median CV, 1.110*mean",2.2995,3.299,7.0283,8.234

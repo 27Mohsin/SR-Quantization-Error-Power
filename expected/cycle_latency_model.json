@@ -1,0 +1,73 @@
+{
+  "protocol": {
+    "n_jobs": 40,
+    "n_cells": 20,
+    "model": "latency = cycles / (clock x k), clock recovered per target in results/cycle_cost_model.json",
+    "source": "multiseed_evidence/aihub_multiseed_v1/.../profiler_raw_*.json"
+  },
+  "cycle_portability": {
+    "B1": {
+      "mean_cycles": 178655582.0,
+      "cycles_max_over_min": 1.1529,
+      "cycles_cv_pct": 6.1,
+      "latency_max_over_min": 2.1037
+    },
+    "B2": {
+      "mean_cycles": 190180054.0,
+      "cycles_max_over_min": 1.1835,
+      "cycles_cv_pct": 6.54,
+      "latency_max_over_min": 2.1973
+    },
+    "Baseline": {
+      "mean_cycles": 277089161.0,
+      "cycles_max_over_min": 1.3122,
+      "cycles_cv_pct": 11.23,
+      "latency_max_over_min": 2.8865
+    },
+    "GlobalSkip": {
+      "mean_cycles": 274443829.0,
+      "cycles_max_over_min": 1.2074,
+      "cycles_cv_pct": 7.12,
+      "latency_max_over_min": 2.2987
+    }
+  },
+  "overlap_factor": {
+    "SM8450": 1.8702,
+    "SM8550": 2.0811,
+    "SM8650": 2.0231,
+    "SM8750": 2.5263,
+    "SM8850": 2.7601
+  },
+  "overlap_against_release_order": {
+    "spearman_rho": 0.9,
+    "p": 0.03738607346849874
+  },
+  "within_target_loo": {
+    "mean_abs_error_pct": 3.21,
+    "median_abs_error_pct": 2.66,
+    "max_abs_error_pct": 12.08,
+    "n_held_out_cells": 20,
+    "kendall_tau_of_ordering_per_target": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mean_kendall_tau": 1.0
+  },
+  "cross_target": {
+    "mean_abs_error_pct": 9.68,
+    "median_abs_error_pct": 8.38,
+    "max_abs_error_pct": 30.98,
+    "n_predictions": 80,
+    "mean_kendall_tau": 0.8,
+    "penalty_over_within_target": 3.0
+  },
+  "unprofiled_target": {
+    "mean_abs_error_pct": 17.52,
+    "max_abs_error_pct": 32.83,
+    "reading": "k from the other four targets, i.e. a target on which nothing was profiled at all"
+  },
+  "boundary": "the within-target error is of the order of the smallest latency contrasts this paper resolves, so the free screen ranks candidates that differ by more than a few per cent and must not settle a near-tie"
+}

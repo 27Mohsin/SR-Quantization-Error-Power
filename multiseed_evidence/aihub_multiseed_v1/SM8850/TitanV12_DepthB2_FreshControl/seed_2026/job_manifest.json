@@ -1,0 +1,17 @@
+{
+  "model": "TitanV12_DepthB2_FreshControl",
+  "seed": 2026,
+  "soc": "SM8850",
+  "device": "Samsung Galaxy S26 (Family)",
+  "model_sha256": "d4ec1c199017c35ca79057e5b5d56f008ecdf346f021da27c3d916be4e37d756",
+  "aihub_model_id": "mn41lyvo0",
+  "options": "",
+  "state": "profile_collected",
+  "created_utc": "2026-11-14T10:27:59.852265+00:00",
+  "job_id": "jgkkoozwg",
+  "job_url": "https://workbench.aihub.qualcomm.com/jobs/jgkkoozwg/",
+  "submitted_utc": "2026-11-14T10:28:00.519515+00:00",
+  "raw_profile_sha256": "be70bf55e10ea0bfd92e341112fa82d0f4d00d2c703e16d5290b86ba0cc1d094",
+  "raw_profile_path": "results/controlled_search/multi_seed_experiments/aihub_multiseed_v1/SM8850/TitanV12_DepthB2_FreshControl/seed_2026/profiler_raw_sm8850.json",
+  "collected_utc": "2026-11-15T14:47:14.237413+00:00"
+}

@@ -1,0 +1,6 @@
+cost,exponent_in_parameter_count,r2
+latency_sm8650_ms,0.212,0.925
+inference_peak_memory,0.066,0.989
+first_load_peak_memory,0.321,0.976
+first_load_time,0.347,0.978
+warm_load_time,0.131,0.964

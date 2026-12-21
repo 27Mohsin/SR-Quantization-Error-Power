@@ -1,0 +1,5 @@
+model,params,n_profiles,inference_peak_mib,bytes_per_output_pixel,output_tensors_held
+B1,20992,10,257.4,32.54,10.8
+B2,38528,10,264.5,33.44,11.1
+Baseline,143744,10,291.2,36.82,12.3
+GlobalSkip,143744,10,301.9,38.17,12.7

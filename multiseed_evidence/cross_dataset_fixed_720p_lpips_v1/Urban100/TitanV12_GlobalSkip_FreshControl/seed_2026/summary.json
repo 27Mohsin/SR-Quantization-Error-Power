@@ -1,0 +1,16 @@
+{
+  "dataset": "Urban100",
+  "model": "TitanV12_GlobalSkip_FreshControl",
+  "seed": 2026,
+  "num_images": 100,
+  "protocol": "fixed_720p_resized_bicubic_RGB_shave3",
+  "metric": "LPIPS_alex_v0.1",
+  "lower_is_better": true,
+  "standard_native_benchmark": false,
+  "mean_fp32_lpips": 0.44129586338996885,
+  "mean_int8_lpips": 0.441829322129488,
+  "checkpoint_sha256": "f7f31da57336c783224b05deb8cd9d6d5468994b2f92490be802509816f2c052",
+  "tflite_sha256": "a6d304ea4b49aaf30d1922eef9d3002ab3e36929873c96d6736cc8c3176d9e81",
+  "source_psnr_ssim_csv_sha256": "0e70062aa0f18e6c94d785ab6718b90bf3af2f9672fbeecb4eaba05691883c03",
+  "lpips_csv_sha256": "f343de5b5da660f031826b3fa5182ba7a45f03c636029042ad8bb2719382cf38"
+}

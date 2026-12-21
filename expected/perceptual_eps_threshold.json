@@ -1,0 +1,302 @@
+{
+  "eps_unit": 1e-06,
+  "n_bootstrap": 20000,
+  "sets": [
+    {
+      "eval_set": "Set5",
+      "n_cells": 12,
+      "eps_min": 5.650185309856275e-06,
+      "eps_max": 2.0173543999948236e-05,
+      "slope_per_1e6": 0.00517427605657444,
+      "intercept": -0.005846500333056871,
+      "r2": 0.7659491288888113,
+      "p_value": 0.00019276524895287875,
+      "spearman": 0.9440559440559443,
+      "spearman_p": 3.927261080965947e-06,
+      "threshold_eps": 1.1299165852638075e-06,
+      "threshold_ci95": [
+        -2.5660011841944895e-06,
+        4.7109426844036e-06
+      ],
+      "threshold_inside_measured_range": 0,
+      "n_improving_cells": 0,
+      "n_classified_correctly": 12,
+      "n_classified_correctly_loo": 12
+    },
+    {
+      "eval_set": "Urban100",
+      "n_cells": 12,
+      "eps_min": 5.106997311814243e-06,
+      "eps_max": 2.1655171838026212e-05,
+      "slope_per_1e6": 0.0005096560232547339,
+      "intercept": -0.0066876693244226106,
+      "r2": 0.7588412382881204,
+      "p_value": 0.00022470693640611666,
+      "spearman": 0.8461538461538463,
+      "spearman_p": 0.0005211337004810047,
+      "threshold_eps": 1.3121927377045853e-05,
+      "threshold_ci95": [
+        1.1483136745936741e-05,
+        1.4390454660060915e-05
+      ],
+      "threshold_inside_measured_range": 1,
+      "n_improving_cells": 8,
+      "n_classified_correctly": 10,
+      "n_classified_correctly_loo": 10
+    }
+  ],
+  "urban100_threshold_eps": 1.3121927377045853e-05,
+  "urban100_threshold_ci95": [
+    1.1483136745936741e-05,
+    1.4390454660060915e-05
+  ],
+  "urban100_r2": 0.7588412382881204,
+  "urban100_p_value": 0.00022470693640611666,
+  "urban100_classified": 10,
+  "urban100_classified_loo": 10,
+  "set5_threshold_eps": 1.1299165852638075e-06,
+  "set5_threshold_below_every_graph": 1,
+  "threshold_ratio_set5_to_urban100": 11.613182378398498,
+  "cells": [
+    {
+      "eval_set": "Set5",
+      "model": "B1",
+      "seed": "2026",
+      "eps": 5.650185309856275e-06,
+      "lpips_delta": 0.020760557055473326,
+      "measured_direction": 1,
+      "predicted_direction": 1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Set5",
+      "model": "B1",
+      "seed": "42",
+      "eps": 6.620320848174785e-06,
+      "lpips_delta": 0.02075512856245041,
+      "measured_direction": 1,
+      "predicted_direction": 1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Set5",
+      "model": "B2",
+      "seed": "123",
+      "eps": 7.5075056251247985e-06,
+      "lpips_delta": 0.0333854466676712,
+      "measured_direction": 1,
+      "predicted_direction": 1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Set5",
+      "model": "B1",
+      "seed": "123",
+      "eps": 8.059490906385134e-06,
+      "lpips_delta": 0.02091662585735321,
+      "measured_direction": 1,
+      "predicted_direction": 1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Set5",
+      "model": "B2",
+      "seed": "42",
+      "eps": 8.155027822062287e-06,
+      "lpips_delta": 0.031243932247161866,
+      "measured_direction": 1,
+      "predicted_direction": 1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Set5",
+      "model": "GlobalSkip",
+      "seed": "123",
+      "eps": 9.38858557903181e-06,
+      "lpips_delta": 0.053974398970603944,
+      "measured_direction": 1,
+      "predicted_direction": 1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Set5",
+      "model": "B2",
+      "seed": "2026",
+      "eps": 1.0248912530851475e-05,
+      "lpips_delta": 0.03726226538419723,
+      "measured_direction": 1,
+      "predicted_direction": 1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Set5",
+      "model": "GlobalSkip",
+      "seed": "42",
+      "eps": 1.0910167672676567e-05,
+      "lpips_delta": 0.059909066557884215,
+      "measured_direction": 1,
+      "predicted_direction": 1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Set5",
+      "model": "Baseline",
+      "seed": "42",
+      "eps": 1.183601686299894e-05,
+      "lpips_delta": 0.06977166533470154,
+      "measured_direction": 1,
+      "predicted_direction": 1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Set5",
+      "model": "Baseline",
+      "seed": "2026",
+      "eps": 1.2590974769395233e-05,
+      "lpips_delta": 0.07725339680910111,
+      "measured_direction": 1,
+      "predicted_direction": 1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Set5",
+      "model": "GlobalSkip",
+      "seed": "2026",
+      "eps": 1.3675621280025358e-05,
+      "lpips_delta": 0.0671367198228836,
+      "measured_direction": 1,
+      "predicted_direction": 1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Set5",
+      "model": "Baseline",
+      "seed": "123",
+      "eps": 2.0173543999948236e-05,
+      "lpips_delta": 0.08330706059932709,
+      "measured_direction": 1,
+      "predicted_direction": 1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Urban100",
+      "model": "B1",
+      "seed": "42",
+      "eps": 5.106997311814243e-06,
+      "lpips_delta": -0.00472137525677681,
+      "measured_direction": -1,
+      "predicted_direction": -1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Urban100",
+      "model": "B2",
+      "seed": "123",
+      "eps": 6.0113744726726995e-06,
+      "lpips_delta": -0.0010311360657215118,
+      "measured_direction": -1,
+      "predicted_direction": -1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Urban100",
+      "model": "B2",
+      "seed": "42",
+      "eps": 7.122360930532021e-06,
+      "lpips_delta": -0.004420192241668701,
+      "measured_direction": -1,
+      "predicted_direction": -1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Urban100",
+      "model": "B1",
+      "seed": "2026",
+      "eps": 8.234830698581296e-06,
+      "lpips_delta": -0.00430651843547821,
+      "measured_direction": -1,
+      "predicted_direction": -1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Urban100",
+      "model": "B1",
+      "seed": "123",
+      "eps": 8.855447171198828e-06,
+      "lpips_delta": -0.0027165980637073516,
+      "measured_direction": -1,
+      "predicted_direction": -1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Urban100",
+      "model": "B2",
+      "seed": "2026",
+      "eps": 9.416334415889016e-06,
+      "lpips_delta": -0.001995958238840103,
+      "measured_direction": -1,
+      "predicted_direction": -1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Urban100",
+      "model": "GlobalSkip",
+      "seed": "123",
+      "eps": 9.486516241343466e-06,
+      "lpips_delta": -0.0017977143824100495,
+      "measured_direction": -1,
+      "predicted_direction": -1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Urban100",
+      "model": "Baseline",
+      "seed": "2026",
+      "eps": 1.255419902025743e-05,
+      "lpips_delta": 0.0018456263840198517,
+      "measured_direction": 1,
+      "predicted_direction": -1,
+      "agrees": 0
+    },
+    {
+      "eval_set": "Urban100",
+      "model": "GlobalSkip",
+      "seed": "42",
+      "eps": 1.262151982637811e-05,
+      "lpips_delta": -0.0006965743005275726,
+      "measured_direction": -1,
+      "predicted_direction": -1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Urban100",
+      "model": "Baseline",
+      "seed": "42",
+      "eps": 1.3064335961919873e-05,
+      "lpips_delta": 0.0010974915325641633,
+      "measured_direction": 1,
+      "predicted_direction": -1,
+      "agrees": 0
+    },
+    {
+      "eval_set": "Urban100",
+      "model": "GlobalSkip",
+      "seed": "2026",
+      "eps": 1.5201721380610905e-05,
+      "lpips_delta": 0.0005334587395191192,
+      "measured_direction": 1,
+      "predicted_direction": 1,
+      "agrees": 1
+    },
+    {
+      "eval_set": "Urban100",
+      "model": "Baseline",
+      "seed": "123",
+      "eps": 2.1655171838026212e-05,
+      "lpips_delta": 0.0038716843724250793,
+      "measured_direction": 1,
+      "predicted_direction": 1,
+      "agrees": 1
+    }
+  ]
+}

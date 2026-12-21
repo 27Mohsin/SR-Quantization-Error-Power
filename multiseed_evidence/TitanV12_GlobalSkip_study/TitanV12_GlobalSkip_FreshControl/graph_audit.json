@@ -1,0 +1,1034 @@
+{
+  "total_operators": 52,
+  "operator_counts": {
+    "RESIZE_BILINEAR": 1,
+    "CONV_2D": 18,
+    "DEPTHWISE_CONV_2D": 8,
+    "MUL": 8,
+    "ADD": 10,
+    "TRANSPOSE": 3,
+    "RESHAPE": 2,
+    "MINIMUM": 1,
+    "RELU": 1
+  },
+  "total_tensors": 113,
+  "tensor_type_counts": {
+    "INT8": 81,
+    "INT32": 32
+  },
+  "head_output": {
+    "index": 62,
+    "name": "model_2/tf.nn.convolution/convolution1"
+  },
+  "exit_input": {
+    "index": 103,
+    "name": "model_2/tf.math.add_8/Add"
+  },
+  "global_skip_add_verified": true,
+  "global_skip_add_details": {
+    "index": 42,
+    "op": "ADD",
+    "in_indices": [
+      102,
+      62
+    ],
+    "out_indices": [
+      103
+    ],
+    "in_names": [
+      "model_2/tf.math.add_7/Add",
+      "model_2/tf.nn.convolution/convolution1"
+    ],
+    "out_names": [
+      "model_2/tf.math.add_8/Add"
+    ]
+  },
+  "operators": [
+    {
+      "index": 0,
+      "op": "RESIZE_BILINEAR",
+      "in_indices": [
+        0,
+        1
+      ],
+      "out_indices": [
+        61
+      ],
+      "in_names": [
+        "serving_default_input:0",
+        "model_2/tf.compat.v1.image.resize_bilinear/ResizeBilinear/size"
+      ],
+      "out_names": [
+        "model_2/tf.compat.v1.image.resize_bilinear/ResizeBilinear"
+      ]
+    },
+    {
+      "index": 1,
+      "op": "CONV_2D",
+      "in_indices": [
+        0,
+        60,
+        51
+      ],
+      "out_indices": [
+        62
+      ],
+      "in_names": [
+        "serving_default_input:0",
+        "model_2/tf.nn.convolution/convolution",
+        "arith.constant19"
+      ],
+      "out_names": [
+        "model_2/tf.nn.convolution/convolution1"
+      ]
+    },
+    {
+      "index": 2,
+      "op": "CONV_2D",
+      "in_indices": [
+        62,
+        50,
+        34
+      ],
+      "out_indices": [
+        63
+      ],
+      "in_names": [
+        "model_2/tf.nn.convolution/convolution1",
+        "model_2/tf.nn.convolution_1/convolution",
+        "arith.constant"
+      ],
+      "out_names": [
+        "model_2/tf.nn.convolution_1/convolution1"
+      ]
+    },
+    {
+      "index": 3,
+      "op": "DEPTHWISE_CONV_2D",
+      "in_indices": [
+        63,
+        33,
+        35
+      ],
+      "out_indices": [
+        64
+      ],
+      "in_names": [
+        "model_2/tf.nn.convolution_1/convolution1",
+        "model_2/tf.compat.v1.nn.depthwise_conv2d/depthwise",
+        "arith.constant1"
+      ],
+      "out_names": [
+        "model_2/tf.nn.relu/Relu;model_2/tf.compat.v1.nn.depthwise_conv2d/depthwise"
+      ]
+    },
+    {
+      "index": 4,
+      "op": "CONV_2D",
+      "in_indices": [
+        64,
+        32,
+        52
+      ],
+      "out_indices": [
+        65
+      ],
+      "in_names": [
+        "model_2/tf.nn.relu/Relu;model_2/tf.compat.v1.nn.depthwise_conv2d/depthwise",
+        "model_2/tf.nn.convolution_2/convolution",
+        "arith.constant110"
+      ],
+      "out_names": [
+        "model_2/tf.nn.relu_1/Relu;model_2/tf.nn.convolution_2/convolution"
+      ]
+    },
+    {
+      "index": 5,
+      "op": "MUL",
+      "in_indices": [
+        65,
+        31
+      ],
+      "out_indices": [
+        66
+      ],
+      "in_names": [
+        "model_2/tf.nn.relu_1/Relu;model_2/tf.nn.convolution_2/convolution",
+        "arith.constant2"
+      ],
+      "out_names": [
+        "model_2/tf.math.multiply_2/Mul"
+      ]
+    },
+    {
+      "index": 6,
+      "op": "ADD",
+      "in_indices": [
+        66,
+        62
+      ],
+      "out_indices": [
+        67
+      ],
+      "in_names": [
+        "model_2/tf.math.multiply_2/Mul",
+        "model_2/tf.nn.convolution/convolution1"
+      ],
+      "out_names": [
+        "model_2/tf.math.add/Add"
+      ]
+    },
+    {
+      "index": 7,
+      "op": "CONV_2D",
+      "in_indices": [
+        67,
+        30,
+        36
+      ],
+      "out_indices": [
+        68
+      ],
+      "in_names": [
+        "model_2/tf.math.add/Add",
+        "model_2/tf.nn.convolution_3/convolution",
+        "arith.constant5"
+      ],
+      "out_names": [
+        "model_2/tf.nn.convolution_3/convolution1"
+      ]
+    },
+    {
+      "index": 8,
+      "op": "DEPTHWISE_CONV_2D",
+      "in_indices": [
+        68,
+        29,
+        37
+      ],
+      "out_indices": [
+        69
+      ],
+      "in_names": [
+        "model_2/tf.nn.convolution_3/convolution1",
+        "model_2/tf.compat.v1.nn.depthwise_conv2d_1/depthwise",
+        "arith.constant6"
+      ],
+      "out_names": [
+        "model_2/tf.nn.relu_2/Relu;model_2/tf.compat.v1.nn.depthwise_conv2d_1/depthwise"
+      ]
+    },
+    {
+      "index": 9,
+      "op": "CONV_2D",
+      "in_indices": [
+        69,
+        28,
+        53
+      ],
+      "out_indices": [
+        70
+      ],
+      "in_names": [
+        "model_2/tf.nn.relu_2/Relu;model_2/tf.compat.v1.nn.depthwise_conv2d_1/depthwise",
+        "model_2/tf.nn.convolution_4/convolution",
+        "arith.constant111"
+      ],
+      "out_names": [
+        "model_2/tf.nn.relu_3/Relu;model_2/tf.nn.convolution_4/convolution"
+      ]
+    },
+    {
+      "index": 10,
+      "op": "MUL",
+      "in_indices": [
+        70,
+        31
+      ],
+      "out_indices": [
+        71
+      ],
+      "in_names": [
+        "model_2/tf.nn.relu_3/Relu;model_2/tf.nn.convolution_4/convolution",
+        "arith.constant2"
+      ],
+      "out_names": [
+        "model_2/tf.math.multiply_7/Mul"
+      ]
+    },
+    {
+      "index": 11,
+      "op": "ADD",
+      "in_indices": [
+        71,
+        67
+      ],
+      "out_indices": [
+        72
+      ],
+      "in_names": [
+        "model_2/tf.math.multiply_7/Mul",
+        "model_2/tf.math.add/Add"
+      ],
+      "out_names": [
+        "model_2/tf.math.add_1/Add"
+      ]
+    },
+    {
+      "index": 12,
+      "op": "CONV_2D",
+      "in_indices": [
+        72,
+        27,
+        38
+      ],
+      "out_indices": [
+        73
+      ],
+      "in_names": [
+        "model_2/tf.math.add_1/Add",
+        "model_2/tf.nn.convolution_5/convolution",
+        "arith.constant7"
+      ],
+      "out_names": [
+        "model_2/tf.nn.convolution_5/convolution1"
+      ]
+    },
+    {
+      "index": 13,
+      "op": "DEPTHWISE_CONV_2D",
+      "in_indices": [
+        73,
+        26,
+        39
+      ],
+      "out_indices": [
+        74
+      ],
+      "in_names": [
+        "model_2/tf.nn.convolution_5/convolution1",
+        "model_2/tf.compat.v1.nn.depthwise_conv2d_2/depthwise",
+        "arith.constant8"
+      ],
+      "out_names": [
+        "model_2/tf.nn.relu_4/Relu;model_2/tf.compat.v1.nn.depthwise_conv2d_2/depthwise"
+      ]
+    },
+    {
+      "index": 14,
+      "op": "CONV_2D",
+      "in_indices": [
+        74,
+        25,
+        54
+      ],
+      "out_indices": [
+        75
+      ],
+      "in_names": [
+        "model_2/tf.nn.relu_4/Relu;model_2/tf.compat.v1.nn.depthwise_conv2d_2/depthwise",
+        "model_2/tf.nn.convolution_6/convolution",
+        "arith.constant112"
+      ],
+      "out_names": [
+        "model_2/tf.nn.relu_5/Relu;model_2/tf.nn.convolution_6/convolution"
+      ]
+    },
+    {
+      "index": 15,
+      "op": "MUL",
+      "in_indices": [
+        75,
+        31
+      ],
+      "out_indices": [
+        76
+      ],
+      "in_names": [
+        "model_2/tf.nn.relu_5/Relu;model_2/tf.nn.convolution_6/convolution",
+        "arith.constant2"
+      ],
+      "out_names": [
+        "model_2/tf.math.multiply_12/Mul"
+      ]
+    },
+    {
+      "index": 16,
+      "op": "ADD",
+      "in_indices": [
+        76,
+        72
+      ],
+      "out_indices": [
+        77
+      ],
+      "in_names": [
+        "model_2/tf.math.multiply_12/Mul",
+        "model_2/tf.math.add_1/Add"
+      ],
+      "out_names": [
+        "model_2/tf.math.add_2/Add"
+      ]
+    },
+    {
+      "index": 17,
+      "op": "CONV_2D",
+      "in_indices": [
+        77,
+        24,
+        40
+      ],
+      "out_indices": [
+        78
+      ],
+      "in_names": [
+        "model_2/tf.math.add_2/Add",
+        "model_2/tf.nn.convolution_7/convolution",
+        "arith.constant9"
+      ],
+      "out_names": [
+        "model_2/tf.nn.convolution_7/convolution1"
+      ]
+    },
+    {
+      "index": 18,
+      "op": "DEPTHWISE_CONV_2D",
+      "in_indices": [
+        78,
+        23,
+        41
+      ],
+      "out_indices": [
+        79
+      ],
+      "in_names": [
+        "model_2/tf.nn.convolution_7/convolution1",
+        "model_2/tf.compat.v1.nn.depthwise_conv2d_3/depthwise",
+        "arith.constant10"
+      ],
+      "out_names": [
+        "model_2/tf.nn.relu_6/Relu;model_2/tf.compat.v1.nn.depthwise_conv2d_3/depthwise"
+      ]
+    },
+    {
+      "index": 19,
+      "op": "CONV_2D",
+      "in_indices": [
+        79,
+        22,
+        55
+      ],
+      "out_indices": [
+        80
+      ],
+      "in_names": [
+        "model_2/tf.nn.relu_6/Relu;model_2/tf.compat.v1.nn.depthwise_conv2d_3/depthwise",
+        "model_2/tf.nn.convolution_8/convolution",
+        "arith.constant113"
+      ],
+      "out_names": [
+        "model_2/tf.nn.relu_7/Relu;model_2/tf.nn.convolution_8/convolution"
+      ]
+    },
+    {
+      "index": 20,
+      "op": "MUL",
+      "in_indices": [
+        80,
+        31
+      ],
+      "out_indices": [
+        81
+      ],
+      "in_names": [
+        "model_2/tf.nn.relu_7/Relu;model_2/tf.nn.convolution_8/convolution",
+        "arith.constant2"
+      ],
+      "out_names": [
+        "model_2/tf.math.multiply_17/Mul"
+      ]
+    },
+    {
+      "index": 21,
+      "op": "ADD",
+      "in_indices": [
+        81,
+        77
+      ],
+      "out_indices": [
+        82
+      ],
+      "in_names": [
+        "model_2/tf.math.multiply_17/Mul",
+        "model_2/tf.math.add_2/Add"
+      ],
+      "out_names": [
+        "model_2/tf.math.add_3/Add"
+      ]
+    },
+    {
+      "index": 22,
+      "op": "CONV_2D",
+      "in_indices": [
+        82,
+        21,
+        42
+      ],
+      "out_indices": [
+        83
+      ],
+      "in_names": [
+        "model_2/tf.math.add_3/Add",
+        "model_2/tf.nn.convolution_9/convolution",
+        "arith.constant11"
+      ],
+      "out_names": [
+        "model_2/tf.nn.convolution_9/convolution1"
+      ]
+    },
+    {
+      "index": 23,
+      "op": "DEPTHWISE_CONV_2D",
+      "in_indices": [
+        83,
+        20,
+        43
+      ],
+      "out_indices": [
+        84
+      ],
+      "in_names": [
+        "model_2/tf.nn.convolution_9/convolution1",
+        "model_2/tf.compat.v1.nn.depthwise_conv2d_4/depthwise",
+        "arith.constant12"
+      ],
+      "out_names": [
+        "model_2/tf.nn.relu_8/Relu;model_2/tf.compat.v1.nn.depthwise_conv2d_4/depthwise"
+      ]
+    },
+    {
+      "index": 24,
+      "op": "CONV_2D",
+      "in_indices": [
+        84,
+        19,
+        56
+      ],
+      "out_indices": [
+        85
+      ],
+      "in_names": [
+        "model_2/tf.nn.relu_8/Relu;model_2/tf.compat.v1.nn.depthwise_conv2d_4/depthwise",
+        "model_2/tf.nn.convolution_10/convolution",
+        "arith.constant114"
+      ],
+      "out_names": [
+        "model_2/tf.nn.relu_9/Relu;model_2/tf.nn.convolution_10/convolution"
+      ]
+    },
+    {
+      "index": 25,
+      "op": "MUL",
+      "in_indices": [
+        85,
+        31
+      ],
+      "out_indices": [
+        86
+      ],
+      "in_names": [
+        "model_2/tf.nn.relu_9/Relu;model_2/tf.nn.convolution_10/convolution",
+        "arith.constant2"
+      ],
+      "out_names": [
+        "model_2/tf.math.multiply_22/Mul"
+      ]
+    },
+    {
+      "index": 26,
+      "op": "ADD",
+      "in_indices": [
+        86,
+        82
+      ],
+      "out_indices": [
+        87
+      ],
+      "in_names": [
+        "model_2/tf.math.multiply_22/Mul",
+        "model_2/tf.math.add_3/Add"
+      ],
+      "out_names": [
+        "model_2/tf.math.add_4/Add"
+      ]
+    },
+    {
+      "index": 27,
+      "op": "CONV_2D",
+      "in_indices": [
+        87,
+        18,
+        44
+      ],
+      "out_indices": [
+        88
+      ],
+      "in_names": [
+        "model_2/tf.math.add_4/Add",
+        "model_2/tf.nn.convolution_11/convolution",
+        "arith.constant13"
+      ],
+      "out_names": [
+        "model_2/tf.nn.convolution_11/convolution1"
+      ]
+    },
+    {
+      "index": 28,
+      "op": "DEPTHWISE_CONV_2D",
+      "in_indices": [
+        88,
+        17,
+        45
+      ],
+      "out_indices": [
+        89
+      ],
+      "in_names": [
+        "model_2/tf.nn.convolution_11/convolution1",
+        "model_2/tf.compat.v1.nn.depthwise_conv2d_5/depthwise",
+        "arith.constant14"
+      ],
+      "out_names": [
+        "model_2/tf.nn.relu_10/Relu;model_2/tf.compat.v1.nn.depthwise_conv2d_5/depthwise"
+      ]
+    },
+    {
+      "index": 29,
+      "op": "CONV_2D",
+      "in_indices": [
+        89,
+        16,
+        57
+      ],
+      "out_indices": [
+        90
+      ],
+      "in_names": [
+        "model_2/tf.nn.relu_10/Relu;model_2/tf.compat.v1.nn.depthwise_conv2d_5/depthwise",
+        "model_2/tf.nn.convolution_12/convolution",
+        "arith.constant115"
+      ],
+      "out_names": [
+        "model_2/tf.nn.relu_11/Relu;model_2/tf.nn.convolution_12/convolution"
+      ]
+    },
+    {
+      "index": 30,
+      "op": "MUL",
+      "in_indices": [
+        90,
+        31
+      ],
+      "out_indices": [
+        91
+      ],
+      "in_names": [
+        "model_2/tf.nn.relu_11/Relu;model_2/tf.nn.convolution_12/convolution",
+        "arith.constant2"
+      ],
+      "out_names": [
+        "model_2/tf.math.multiply_27/Mul"
+      ]
+    },
+    {
+      "index": 31,
+      "op": "ADD",
+      "in_indices": [
+        91,
+        87
+      ],
+      "out_indices": [
+        92
+      ],
+      "in_names": [
+        "model_2/tf.math.multiply_27/Mul",
+        "model_2/tf.math.add_4/Add"
+      ],
+      "out_names": [
+        "model_2/tf.math.add_5/Add"
+      ]
+    },
+    {
+      "index": 32,
+      "op": "CONV_2D",
+      "in_indices": [
+        92,
+        15,
+        46
+      ],
+      "out_indices": [
+        93
+      ],
+      "in_names": [
+        "model_2/tf.math.add_5/Add",
+        "model_2/tf.nn.convolution_13/convolution",
+        "arith.constant15"
+      ],
+      "out_names": [
+        "model_2/tf.nn.convolution_13/convolution1"
+      ]
+    },
+    {
+      "index": 33,
+      "op": "DEPTHWISE_CONV_2D",
+      "in_indices": [
+        93,
+        14,
+        47
+      ],
+      "out_indices": [
+        94
+      ],
+      "in_names": [
+        "model_2/tf.nn.convolution_13/convolution1",
+        "model_2/tf.compat.v1.nn.depthwise_conv2d_6/depthwise",
+        "arith.constant16"
+      ],
+      "out_names": [
+        "model_2/tf.nn.relu_12/Relu;model_2/tf.compat.v1.nn.depthwise_conv2d_6/depthwise"
+      ]
+    },
+    {
+      "index": 34,
+      "op": "CONV_2D",
+      "in_indices": [
+        94,
+        13,
+        58
+      ],
+      "out_indices": [
+        95
+      ],
+      "in_names": [
+        "model_2/tf.nn.relu_12/Relu;model_2/tf.compat.v1.nn.depthwise_conv2d_6/depthwise",
+        "model_2/tf.nn.convolution_14/convolution",
+        "arith.constant116"
+      ],
+      "out_names": [
+        "model_2/tf.nn.relu_13/Relu;model_2/tf.nn.convolution_14/convolution"
+      ]
+    },
+    {
+      "index": 35,
+      "op": "MUL",
+      "in_indices": [
+        95,
+        31
+      ],
+      "out_indices": [
+        96
+      ],
+      "in_names": [
+        "model_2/tf.nn.relu_13/Relu;model_2/tf.nn.convolution_14/convolution",
+        "arith.constant2"
+      ],
+      "out_names": [
+        "model_2/tf.math.multiply_32/Mul"
+      ]
+    },
+    {
+      "index": 36,
+      "op": "ADD",
+      "in_indices": [
+        96,
+        92
+      ],
+      "out_indices": [
+        97
+      ],
+      "in_names": [
+        "model_2/tf.math.multiply_32/Mul",
+        "model_2/tf.math.add_5/Add"
+      ],
+      "out_names": [
+        "model_2/tf.math.add_6/Add"
+      ]
+    },
+    {
+      "index": 37,
+      "op": "CONV_2D",
+      "in_indices": [
+        97,
+        12,
+        48
+      ],
+      "out_indices": [
+        98
+      ],
+      "in_names": [
+        "model_2/tf.math.add_6/Add",
+        "model_2/tf.nn.convolution_15/convolution",
+        "arith.constant17"
+      ],
+      "out_names": [
+        "model_2/tf.nn.convolution_15/convolution1"
+      ]
+    },
+    {
+      "index": 38,
+      "op": "DEPTHWISE_CONV_2D",
+      "in_indices": [
+        98,
+        11,
+        49
+      ],
+      "out_indices": [
+        99
+      ],
+      "in_names": [
+        "model_2/tf.nn.convolution_15/convolution1",
+        "model_2/tf.compat.v1.nn.depthwise_conv2d_7/depthwise",
+        "arith.constant18"
+      ],
+      "out_names": [
+        "model_2/tf.nn.relu_14/Relu;model_2/tf.compat.v1.nn.depthwise_conv2d_7/depthwise"
+      ]
+    },
+    {
+      "index": 39,
+      "op": "CONV_2D",
+      "in_indices": [
+        99,
+        10,
+        59
+      ],
+      "out_indices": [
+        100
+      ],
+      "in_names": [
+        "model_2/tf.nn.relu_14/Relu;model_2/tf.compat.v1.nn.depthwise_conv2d_7/depthwise",
+        "model_2/tf.nn.convolution_16/convolution",
+        "arith.constant117"
+      ],
+      "out_names": [
+        "model_2/tf.nn.relu_15/Relu;model_2/tf.nn.convolution_16/convolution"
+      ]
+    },
+    {
+      "index": 40,
+      "op": "MUL",
+      "in_indices": [
+        100,
+        31
+      ],
+      "out_indices": [
+        101
+      ],
+      "in_names": [
+        "model_2/tf.nn.relu_15/Relu;model_2/tf.nn.convolution_16/convolution",
+        "arith.constant2"
+      ],
+      "out_names": [
+        "model_2/tf.math.multiply_37/Mul"
+      ]
+    },
+    {
+      "index": 41,
+      "op": "ADD",
+      "in_indices": [
+        101,
+        97
+      ],
+      "out_indices": [
+        102
+      ],
+      "in_names": [
+        "model_2/tf.math.multiply_37/Mul",
+        "model_2/tf.math.add_6/Add"
+      ],
+      "out_names": [
+        "model_2/tf.math.add_7/Add"
+      ]
+    },
+    {
+      "index": 42,
+      "op": "ADD",
+      "in_indices": [
+        102,
+        62
+      ],
+      "out_indices": [
+        103
+      ],
+      "in_names": [
+        "model_2/tf.math.add_7/Add",
+        "model_2/tf.nn.convolution/convolution1"
+      ],
+      "out_names": [
+        "model_2/tf.math.add_8/Add"
+      ]
+    },
+    {
+      "index": 43,
+      "op": "CONV_2D",
+      "in_indices": [
+        103,
+        9,
+        8
+      ],
+      "out_indices": [
+        104
+      ],
+      "in_names": [
+        "model_2/tf.math.add_8/Add",
+        "model_2/tf.nn.convolution_17/convolution",
+        "model_2/tf.nn.convolution_17/convolution1"
+      ],
+      "out_names": [
+        "model_2/tf.nn.convolution_17/convolution2"
+      ]
+    },
+    {
+      "index": 44,
+      "op": "TRANSPOSE",
+      "in_indices": [
+        104,
+        2
+      ],
+      "out_indices": [
+        105
+      ],
+      "in_names": [
+        "model_2/tf.nn.convolution_17/convolution2",
+        "model_2/tf.compat.v1.transpose_2/transpose/perm"
+      ],
+      "out_names": [
+        "model_2/tf.compat.v1.transpose_2/transpose"
+      ]
+    },
+    {
+      "index": 45,
+      "op": "RESHAPE",
+      "in_indices": [
+        105,
+        3
+      ],
+      "out_indices": [
+        106
+      ],
+      "in_names": [
+        "model_2/tf.compat.v1.transpose_2/transpose",
+        "arith.constant4"
+      ],
+      "out_names": [
+        "model_2/tf.reshape/Reshape"
+      ]
+    },
+    {
+      "index": 46,
+      "op": "TRANSPOSE",
+      "in_indices": [
+        106,
+        4
+      ],
+      "out_indices": [
+        107
+      ],
+      "in_names": [
+        "model_2/tf.reshape/Reshape",
+        "model_2/tf.compat.v1.transpose_3/transpose/perm"
+      ],
+      "out_names": [
+        "model_2/tf.compat.v1.transpose_3/transpose"
+      ]
+    },
+    {
+      "index": 47,
+      "op": "RESHAPE",
+      "in_indices": [
+        107,
+        5
+      ],
+      "out_indices": [
+        108
+      ],
+      "in_names": [
+        "model_2/tf.compat.v1.transpose_3/transpose",
+        "arith.constant3"
+      ],
+      "out_names": [
+        "model_2/tf.reshape_1/Reshape"
+      ]
+    },
+    {
+      "index": 48,
+      "op": "TRANSPOSE",
+      "in_indices": [
+        108,
+        6
+      ],
+      "out_indices": [
+        109
+      ],
+      "in_names": [
+        "model_2/tf.reshape_1/Reshape",
+        "model_2/tf.compat.v1.transpose_6/transpose/perm"
+      ],
+      "out_names": [
+        "model_2/tf.compat.v1.transpose_6/transpose"
+      ]
+    },
+    {
+      "index": 49,
+      "op": "ADD",
+      "in_indices": [
+        109,
+        61
+      ],
+      "out_indices": [
+        110
+      ],
+      "in_names": [
+        "model_2/tf.compat.v1.transpose_6/transpose",
+        "model_2/tf.compat.v1.image.resize_bilinear/ResizeBilinear"
+      ],
+      "out_names": [
+        "model_2/tf.math.add_9/Add"
+      ]
+    },
+    {
+      "index": 50,
+      "op": "MINIMUM",
+      "in_indices": [
+        110,
+        7
+      ],
+      "out_indices": [
+        111
+      ],
+      "in_names": [
+        "model_2/tf.math.add_9/Add",
+        "Const_1"
+      ],
+      "out_names": [
+        "model_2/output/clip_by_value/Minimum"
+      ]
+    },
+    {
+      "index": 51,
+      "op": "RELU",
+      "in_indices": [
+        111
+      ],
+      "out_indices": [
+        112
+      ],
+      "in_names": [
+        "model_2/output/clip_by_value/Minimum"
+      ],
+      "out_names": [
+        "PartitionedCall:0"
+      ]
+    }
+  ]
+}

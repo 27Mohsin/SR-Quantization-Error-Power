@@ -1,0 +1,4 @@
+frame_budget,budget_ms,n_jobs_partial,p_miss,p_miss_given_previous_miss,clustering_ratio,n_bursts,mean_burst_length,independent_mean_burst_length,burst_length_excess,max_burst_length,fraction_bursts_at_least_two
+30 fps,33.33,4,0.1175,0.3617,3.078,30,1.57,1.13,1.38,5,0.267
+24 fps,41.67,13,0.4938,0.8375,1.696,111,5.78,1.98,2.93,46,0.676
+15 fps,66.67,15,0.2047,0.5066,2.475,154,1.99,1.26,1.59,37,0.364

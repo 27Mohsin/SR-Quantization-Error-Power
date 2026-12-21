@@ -1,0 +1,70 @@
+{
+  "experiment_name": "titanv12_controlled_global_skip_study_fp32",
+  "timestamp_iso": "2026-10-14T23:51:45Z",
+  "hyperparameters": {
+    "seed": 42,
+    "learning_rate": 0.0008125272540593433,
+    "batch_size": 64,
+    "epochs": 100,
+    "optimizer": "Adam",
+    "scheduler": "CosineAnnealingLR(T_max=100, eta_min=1e-6)",
+    "loss": "CharbonnierLoss(eps=1e-3)",
+    "gradient_clipping": 1.0,
+    "dataset": "DIV2K_x3",
+    "train_patch_lr": "128x128",
+    "train_patch_hr": "384x384",
+    "val_patch_lr": "256x256_center_crop",
+    "val_patch_hr": "768x768_center_crop",
+    "full_eval_lr": "1280x720_bicubic_no_padding",
+    "full_eval_hr": "3840x2160_bicubic_no_padding",
+    "border_shave_pixels": 3
+  },
+  "models": {
+    "baseline": {
+      "model_name": "TitanV12NoKD_FreshSkipControl",
+      "source_path": "ab/nn/nn/TitanV12NoKD_FreshSkipControl.py",
+      "source_sha256": "643d21f3ff350aa2e7b30b8f7d700573c07e6b542d6db79b323502a17cbe9cb1",
+      "parameters": 143744,
+      "global_skip": false,
+      "training": {
+        "model_name": "TitanV12NoKD_FreshSkipControl",
+        "duration_seconds": 2143.06,
+        "best_score": 0.5366408219397288,
+        "best_epoch": 100,
+        "checkpoint_path": "RESEARCH_HOME/work/thesis/nn-dataset/out/ckpt/TitanV12NoKD_FreshSkipControl/best_model.pth",
+        "checkpoint_sha256": "73a41c01b7bcc986e3182ca09c1598e8aa80e5ededf149eaffdfead8550f75ca"
+      },
+      "fp32_evaluation": {
+        "mean_rgb_psnr_db": 28.9769,
+        "mean_rgb_ssim": 0.812312,
+        "csv_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_GlobalSkip_study/TitanV12NoKD_FreshSkipControl/eval_div2k_100_fp32.csv",
+        "csv_sha256": "98a7084fe8f9376088b07c23d098657ba09949f67f76c73b1c6d2018c365091f"
+      }
+    },
+    "global_skip": {
+      "model_name": "TitanV12_GlobalSkip_FreshControl",
+      "source_path": "ab/nn/nn/TitanV12_GlobalSkip_FreshControl.py",
+      "source_sha256": "738fe90cd2309e3d4b2159beaab279cd6add7596167040462a2209b92a1c1f24",
+      "parameters": 143744,
+      "global_skip": true,
+      "training": {
+        "model_name": "TitanV12_GlobalSkip_FreshControl",
+        "duration_seconds": 2138.52,
+        "best_score": 0.5362991500733307,
+        "best_epoch": 100,
+        "checkpoint_path": "RESEARCH_HOME/work/thesis/nn-dataset/out/ckpt/TitanV12_GlobalSkip_FreshControl/best_model.pth",
+        "checkpoint_sha256": "262e9b8bdb85b9c3c9e27fc0a17ce58bfeb635860b99f4ac6e054c30094281b7"
+      },
+      "fp32_evaluation": {
+        "mean_rgb_psnr_db": 28.9825,
+        "mean_rgb_ssim": 0.812365,
+        "csv_path": "RESEARCH_HOME/work/thesis/nn-dataset/results/controlled_search/TitanV12_GlobalSkip_study/TitanV12_GlobalSkip_FreshControl/eval_div2k_100_fp32.csv",
+        "csv_sha256": "a04713495fcfe8f4e1cecf749dbb5a981a1ed4b0b59b6b7ba97f860b62798509"
+      }
+    }
+  },
+  "comparison_delta_skip_minus_baseline": {
+    "psnr_delta_db": 0.0056,
+    "ssim_delta": 5.3e-05
+  }
+}

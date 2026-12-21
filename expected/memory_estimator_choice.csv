@@ -1,0 +1,6 @@
+estimator,split_half_r,median_half_to_half_rel_diff_pct,max_half_to_half_rel_diff_pct
+minimum,0.9866,0.713,4.609
+p25,0.7789,0.487,36.443
+median,0.5218,2.102,37.778
+mean,0.7992,4.502,25.661
+maximum,0.7553,4.106,22.887

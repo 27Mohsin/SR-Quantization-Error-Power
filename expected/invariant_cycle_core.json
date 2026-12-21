@@ -1,0 +1,142 @@
+{
+  "protocol": {
+    "n_jobs": 40,
+    "n_cells": 20,
+    "quantity": "accelerator execution cycles per operator type, averaged over the jobs of a configuration-by-target cell",
+    "source": "multiseed_evidence/aihub_multiseed_v1/.../profiler_raw_*.json",
+    "invariance_threshold": 1.05,
+    "parameter_range_covered": 6.848
+  },
+  "types": {
+    "ADD": {
+      "class": "Element-wise",
+      "spread_min": 8.802,
+      "spread_median": 9.3683,
+      "spread_max": 10.061,
+      "verdict": "architectural"
+    },
+    "CONV_2D": {
+      "class": "Convolution",
+      "spread_min": 2.1652,
+      "spread_median": 3.2492,
+      "spread_max": 13.9619,
+      "verdict": "architectural"
+    },
+    "DEPTHWISE_CONV_2D": {
+      "class": "Convolution",
+      "spread_min": 7.8516,
+      "spread_median": 8.011,
+      "spread_max": 8.1738,
+      "verdict": "architectural"
+    },
+    "MUL": {
+      "class": "Element-wise",
+      "spread_min": 8.1736,
+      "spread_median": 8.786,
+      "spread_max": 9.7652,
+      "verdict": "architectural"
+    },
+    "RELU": {
+      "class": "Element-wise",
+      "spread_min": 1.0013,
+      "spread_median": 1.0024,
+      "spread_max": 1.0049,
+      "verdict": "invariant"
+    },
+    "RESIZE_BILINEAR": {
+      "class": "Bilinear resize",
+      "spread_min": 1.0028,
+      "spread_median": 1.0068,
+      "spread_max": 1.0104,
+      "verdict": "invariant"
+    },
+    "TRANSPOSE": {
+      "class": "Layout",
+      "spread_min": 1.008,
+      "spread_median": 1.0134,
+      "spread_max": 1.0165,
+      "verdict": "invariant"
+    }
+  },
+  "split": {
+    "invariant": [
+      "RELU",
+      "RESIZE_BILINEAR",
+      "TRANSPOSE"
+    ],
+    "architectural": [
+      "ADD",
+      "CONV_2D",
+      "DEPTHWISE_CONV_2D",
+      "MUL"
+    ],
+    "largest_invariant_spread": 1.0165,
+    "smallest_architectural_spread": 8.1738,
+    "smallest_architectural_spread_definition": "the smallest per-type MAXIMUM spread among the architectural types, i.e. the worst-case spread of the steadiest of them; it is not a lower bound on how little an architectural type can vary -- for that, read architectural_spread_min below",
+    "architectural_spread_min": 2.1652,
+    "architectural_spread_max": 13.9619,
+    "architectural_spread_range_definition": "the full range of spreads over the architectural types and the five targets; this is the range the paper and the supplement quote against the invariant group",
+    "gap_factor": 8.0,
+    "reading": "the two groups are separated by a wide margin, so the threshold does not decide the split"
+  },
+  "core_share_pct": {
+    "per_target_per_model": {
+      "SM8450": {
+        "B1": 91.34,
+        "B2": 84.37,
+        "Baseline": 53.53,
+        "GlobalSkip": 56.76
+      },
+      "SM8550": {
+        "B1": 90.43,
+        "B2": 85.58,
+        "Baseline": 56.56,
+        "GlobalSkip": 59.2
+      },
+      "SM8650": {
+        "B1": 90.46,
+        "B2": 85.99,
+        "Baseline": 60.58,
+        "GlobalSkip": 58.54
+      },
+      "SM8750": {
+        "B1": 91.89,
+        "B2": 86.84,
+        "Baseline": 64.28,
+        "GlobalSkip": 62.52
+      },
+      "SM8850": {
+        "B1": 90.97,
+        "B2": 84.9,
+        "Baseline": 61.19,
+        "GlobalSkip": 59.57
+      }
+    },
+    "min": 53.53,
+    "max": 91.89,
+    "mean": 73.78,
+    "most_compact_configuration": {
+      "SM8450": 91.34,
+      "SM8550": 90.43,
+      "SM8650": 90.46,
+      "SM8750": 91.89,
+      "SM8850": 90.97
+    },
+    "reading": "the complement is all that a choice among these four topologies moved"
+  },
+  "core_cycles_compact_graph": {
+    "SM8450": 170187068.0,
+    "SM8550": 168298902.0,
+    "SM8650": 146204874.0,
+    "SM8750": 170443164.0,
+    "SM8850": 158038188.0
+  },
+  "generational": {
+    "oldest": "SM8450",
+    "newest": "SM8850",
+    "core_share_pct_oldest": 71.5,
+    "core_share_pct_newest": 74.16,
+    "core_share_change_pts": 2.66,
+    "reading": "four generations of compiler gain went to the group an architecture can move, so the immovable share is rising"
+  }
+}

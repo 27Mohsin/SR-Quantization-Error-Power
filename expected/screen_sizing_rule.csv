@@ -1,0 +1,7 @@
+pair,eps_ratio,mean_difference_1e6,sd_difference_1e6,k_for_90,k_for_95,k_for_99
+B1 vs GlobalSkip,3.170,6.6976,2.7575,0.28,0.46,0.92
+B1 vs Baseline,3.626,8.1040,3.5953,0.32,0.53,1.07
+B2 vs Baseline,3.588,8.0715,4.3709,0.48,0.79,1.59
+B2 vs GlobalSkip,3.137,6.6651,4.0425,0.60,1.00,1.99
+Baseline vs GlobalSkip,1.144,1.4064,2.0477,3.48,5.74,11.47
+B1 vs B2,1.011,0.0325,1.7920,4996.85,8231.50,16465.46

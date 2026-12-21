@@ -1,0 +1,4 @@
+budget,n_jobs_mixed,marginal_miss_rate,conditional_miss_rate,conditional_over_marginal,n_runs,run_length_mean,run_length_mean_if_independent,run_length_max,share_runs_at_least_10,share_runs_at_least_10_if_independent
+30 fps,22,0.1864,0.2196,1.1782,170,2.4118,1.2291,91,0.017647,0.00000027
+24 fps,63,0.5646,0.6734,1.1928,624,5.7003,2.2968,69,0.131410,0.00583029
+15 fps,72,0.2578,0.3091,1.1989,697,2.6628,1.3473,44,0.051650,0.00000503

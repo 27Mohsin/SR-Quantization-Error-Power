@@ -1,0 +1,5 @@
+model,mean_cycles,cycles_max_over_min,cycles_cv_pct,latency_max_over_min
+B1,178655582,1.1529,6.10,2.1037
+B2,190180054,1.1835,6.54,2.1973
+Baseline,277089161,1.3122,11.23,2.8865
+GlobalSkip,274443829,1.2074,7.12,2.2987
