@@ -66,9 +66,7 @@ factorial: no cell holds both modifications at once, so no interaction is
 estimable. The global-skip contrast is parameter-matched exactly (143,744 both
 arms, one added ADD operator). The depth contrast is *not*: 1 -> 2 blocks also
 moves parameters 20,992 -> 38,528, so its effect is the effect of the block and
-of the capacity it carries, and the two cannot be separated here. No
-distillation factor exists in the evidence despite the baseline's ``NoKD``
-name. ``ablation_dose_response.py`` carries the archived multi-level sweeps,
+of the capacity it carries, and the two cannot be separated here. The design does not vary knowledge distillation. ``ablation_dose_response.py`` carries the archived multi-level sweeps,
 which are single-seed and on a different PSNR scale.
 
 Usage:  python3 -I analysis/ablation_study.py <project_root> <out_dir>
@@ -829,8 +827,7 @@ def main(root, out_dir):
             "the depth contrast is confounded with parameter count "
             "(20,992 -> 38,528), so its effect is the block and its capacity "
             "together",
-            "no distillation arm exists in the evidence, so the baseline's "
-            "NoKD name cannot be ablated",
+            "The design includes no distilled counterpart to the NoKD baseline, so it cannot isolate the effect of distillation.",
             "the latency, memory and score axes are the seed-42 checkpoints "
             "repeated on one vendor's profiling service, so they bound the "
             "reproducibility of a profile and not variation across retrainings",

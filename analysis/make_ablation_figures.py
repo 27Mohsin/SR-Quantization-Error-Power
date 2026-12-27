@@ -30,8 +30,8 @@ fig_ablation_dose_response.(pdf|png)
     gap is the erosion. (b) the parameter-matched nested-skip sweep, where the
     error floor rises geometrically in the number of skips while the parameter
     count does not move at all. (c) the completion rate of a full-frame profile
-    against capacity, with the fitted logistic: above about two and a half
-    million parameters the ablation row cannot be filled.
+    against capacity, with the fitted logistic: the fitted completion probability
+    is 50% at approximately 2.57 million parameters.
 
 fig_ablation_power.(pdf|png)
     A single-column panel of the observed effect against the smallest effect
@@ -377,7 +377,7 @@ def fig_ablation_dose_response(results):
     recessive(ax, axis="both")
     panel_letter(ax, "b")
 
-    # (c) the ablation row that cannot be filled
+    # (c) Full-frame completion across capacities
     ax = axes[2]
     p = np.array([num(r, "parameters") for r in att])
     rate = np.array([num(r, "completion_rate") for r in att])
@@ -409,7 +409,7 @@ def fig_ablation_dose_response(results):
     ax.set_xlabel("parameters (millions)")
     ax.set_ylabel("full-frame profiles\ncompleted (%)")
     ax.set_ylim(-8, 118)
-    ax.set_title("above a capacity, the ablation\nrow cannot be filled",
+    ax.set_title("Full-frame profiling completion\nby model capacity",
                  loc="left")
     recessive(ax, axis="both")
     panel_letter(ax, "c")

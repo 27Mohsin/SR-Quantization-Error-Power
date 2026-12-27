@@ -3754,7 +3754,7 @@
     "one factor at a time: no cell carries both modifications, so no interaction is estimable",
     "two levels per factor in the confirmatory tier; the multi-level sweeps are archived, single-seed and on a different PSNR scale (ablation_dose_response.py)",
     "the depth contrast is confounded with parameter count (20,992 -> 38,528), so its effect is the block and its capacity together",
-    "no distillation arm exists in the evidence, so the baseline's NoKD name cannot be ablated",
+    "The design includes no distilled counterpart to the NoKD baseline, so it cannot isolate the effect of distillation.",
     "the latency, memory and score axes are the seed-42 checkpoints repeated on one vendor's profiling service, so they bound the reproducibility of a profile and not variation across retrainings",
     "the perceptual axis is one metric on one evaluation set"
   ]

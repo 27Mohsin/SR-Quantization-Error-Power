@@ -169,7 +169,7 @@
         "separation_warning": 0
       },
       "parameters_at_half_completion": 2570481.83324085,
-      "failure_mode": "the ablation row cannot be filled: the profile does not complete at full frame size"
+      "failure_mode": "Full-frame profiling completed on 4 of 5 targets at the smallest capacity, 1 of 5 at the next and 0 of 5 at each larger capacity."
     }
   },
   "levels": [

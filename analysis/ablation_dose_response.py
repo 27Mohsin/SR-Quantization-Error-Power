@@ -22,12 +22,10 @@ what this file separates.
     so the error floor rises geometrically. This is the one sweep in the project
     where the modification is unambiguously a mistake on every axis, and it is
     also the sweep that falsifies the free structural proxy for the floor.
-3.  **A modification that does not reach a measurement at all.** The archived
+3.  **Full-frame profiling across model capacities.** The archived
     hierarchy sweep raised capacity from 1.9 M to 13.0 M parameters and the
     full-frame profiles stopped completing: 4 of 5 targets at the smallest
-    level, 1 of 5 at the next, none above. An ablation row that cannot be
-    filled is itself a result, and the trend is tested here rather than
-    described.
+    level, 1 of 5 at the next, none above. We test the trend in completion rates across capacity levels.
 
 What these numbers are not
 --------------------------
@@ -322,8 +320,7 @@ def main(root, out_dir):
         "parameters_at_half_completion": (
             float(10.0 ** logit["score_at_half_success"])
             if np.isfinite(logit["score_at_half_success"]) else None),
-        "failure_mode": "the ablation row cannot be filled: the profile does "
-                        "not complete at full frame size",
+        "failure_mode": "Full-frame profiling completed on 4 of 5 targets at the smallest capacity, 1 of 5 at the next and 0 of 5 at each larger capacity.",
     }
 
     # ---------------- 5. what the tier says across sweeps -----------------
